@@ -5,7 +5,7 @@ import * as styles from "./styles.css";
 
 export const About = () => {
   return (
-    <Section.Root id="about">
+    <Section.Root id="about" backgroundColor="linen">
       <Section.Title text="Sobre nós" />
 
       <div className={styles.grid}>

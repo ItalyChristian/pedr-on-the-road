@@ -1,4 +1,4 @@
-import { style } from "@vanilla-extract/css";
+import { style, styleVariants } from "@vanilla-extract/css";
 import { colors } from "../../styles/colors.css";
 import { flexColumnCenter } from "../../styles/grid-system.css";
 
@@ -31,4 +31,13 @@ export const underline = style({
 
   background: colors.terracota,
   borderRadius: "2px",
+});
+
+export const bgVariants = styleVariants({
+  linen: {
+    backgroundColor: colors.linen,
+  },
+  white: {
+    backgroundColor: "white",
+  },
 });
