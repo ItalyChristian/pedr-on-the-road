@@ -3,8 +3,6 @@ import { colors } from "@/src/shared/styles/colors.css";
 import { style } from "@vanilla-extract/css";
 
 export const grid = style({
-  maxWidth: "1180px",
-
   display: "grid",
   gridTemplateColumns: "1fr 1fr",
   alignItems: "center",

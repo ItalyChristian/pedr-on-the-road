@@ -1,5 +1,5 @@
 import clsx from "clsx";
-import { bgVariants, wrapper } from "./styles.css";
+import { bgVariants, container, wrapper } from "./styles.css";
 
 interface SectionRootProps {
   id: string;
@@ -14,7 +14,7 @@ export const SectionRoot = ({
 }: SectionRootProps) => {
   return (
     <section id={id} className={clsx(wrapper, bgVariants[backgroundColor])}>
-      <div>{children}</div>
+      <div className={container}>{children}</div>
     </section>
   );
 };

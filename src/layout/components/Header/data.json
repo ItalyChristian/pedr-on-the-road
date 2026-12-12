@@ -1,0 +1,18 @@
+{
+  "menuAttributes": [
+    { "id": 1, "children": "Início", "link": "#", "newTab": false },
+    {
+      "id": 2,
+      "children": "Próximos Eventos",
+      "link": "#proximos",
+      "newTab": false
+    },
+    { "id": 3, "children": "Sobre Nós", "link": "#sobre", "newTab": false },
+    {
+      "id": 4,
+      "children": "Eventos Realizados",
+      "link": "#galeria",
+      "newTab": false
+    }
+  ]
+}
