@@ -1,0 +1,76 @@
+import { mediaQueries } from "@/src/shared/styles/breakpoints";
+import { colors } from "@/src/shared/styles/colors.css";
+import { typography } from "@/src/shared/styles/typography";
+import { style } from "@vanilla-extract/css";
+
+export const subheading = style({
+  color: colors.darkGreen,
+  fontWeight: 800,
+  fontSize: "1.9rem",
+
+  "@media": {
+    [mediaQueries.smartphone]: {
+      maxWidth: "100%",
+      textAlign: "center",
+    },
+  },
+});
+
+export const imageContainer = style({
+  width: "75%",
+  height: "35rem",
+
+  position: "relative",
+  overflow: "hidden",
+  boxShadow: "0 8px 30px rgba(0,0,0,.15)",
+  borderRadius: "1rem",
+  aspectRatio: "4/3",
+});
+
+export const business = style({
+  color: colors.terracotaDark,
+  fontSize: ".9rem",
+  fontWeight: 600,
+});
+
+export const brands = style({
+  display: "flex",
+  flexWrap: "wrap",
+  gap: "14px",
+
+  margin: " 20px 0",
+});
+
+export const brandTag = style({
+  padding: "8px 18px",
+
+  color: colors.darkGreen,
+  fontSize: " .85rem",
+  fontWeight: 600,
+  fontFamily: typography.title,
+
+  border: "1px solid #e0d8c8",
+  borderRadius: "50px",
+  backgroundColor: colors.linen,
+});
+
+export const cardCta = style({
+  padding: "22px",
+
+  borderLeft: `5px solid ${colors.terracota}`,
+  borderRadius: "10px",
+  backgroundColor: colors.linen,
+});
+
+export const cardCtaTitle = style({
+  color: colors.darkGreen,
+  fontFamily: typography.title,
+  fontWeight: 800,
+  marginBottom: "8px",
+});
+
+export const cardCtaText = style({
+  color: colors.graffiti,
+  fontSize: ".92rem",
+  marginBottom: "1rem",
+});

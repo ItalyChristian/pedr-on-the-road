@@ -1,4 +1,5 @@
 import { About } from "@/src/features/about";
+import { FamilyMember } from "@/src/features/family-member";
 import { Hero } from "@/src/features/hero";
 import { Subscribe } from "@/src/features/subscribe";
 import { UpcomingEvents } from "@/src/features/upcoming-events";
@@ -15,6 +16,7 @@ export default function Home() {
         <UpcomingEvents />
         <Subscribe />
         <About />
+        <FamilyMember />
         <Footer />
       </main>
     </div>
