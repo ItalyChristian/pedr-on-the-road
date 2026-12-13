@@ -8,7 +8,7 @@ import * as styles from "./styles.css";
 
 export const Hero = () => {
   return (
-    <div className={styles.wrapper}>
+    <div id="hero" className={styles.wrapper}>
       <div className={styles.content}>
         <h1 className={styles.title}>
           Encontros que movem histórias sobre rodas
