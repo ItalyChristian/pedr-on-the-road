@@ -30,3 +30,13 @@ export const underline = style({
   background: colors.terracota,
   borderRadius: "2px",
 });
+
+export const description = style({
+  maxWidth: "560px",
+
+  marginBottom: "1rem",
+
+  color: "white",
+  textAlign: "center",
+  opacity: 0.9,
+});

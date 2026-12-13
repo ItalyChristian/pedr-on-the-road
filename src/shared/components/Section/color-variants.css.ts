@@ -20,4 +20,7 @@ export const txtVariants = styleVariants({
   white: {
     color: "white",
   },
+  grey: {
+    color: colors.smokeyGrey,
+  },
 });
