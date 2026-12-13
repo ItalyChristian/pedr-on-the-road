@@ -15,7 +15,7 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "Pedron the Road — Encontros de Motorhome",
+  title: "Pedron the Road — Eventos de Motorhome",
   description: "Encontros e eventos gerais de Motorhome em todo Sul do Brasil",
 };
 
