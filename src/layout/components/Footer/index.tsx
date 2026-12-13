@@ -18,8 +18,8 @@ export const Footer = () => {
         </a> */}
       </div>
 
-      <p style={{ color: colors.quillGrey }}>
-        © 2026 Pedron the Road — Todos os direitos reservados
+      <p style={{ color: colors.quillGrey, opacity: 0.9 }}>
+        © 2026 Pedron Por Aí Eventos e Experiências · CNPJ: 00.000.000/0001-00
       </p>
     </footer>
   );
