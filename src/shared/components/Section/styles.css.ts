@@ -6,7 +6,7 @@ export const wrapper = style([
   flexColumnCenter,
   {
     // paddingBlock: "1rem"
-    padding: "1rem 2rem",
+    padding: "2rem 2rem",
   },
 ]);
 
@@ -19,7 +19,6 @@ export const titleContainer = style([flexColumnCenter]);
 export const title = style({
   fontSize: "2rem",
   fontWeight: 700,
-  marginBottom: "10px",
 });
 
 export const underline = style({

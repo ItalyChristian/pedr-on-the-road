@@ -10,7 +10,18 @@ export const Subscribe = () => {
   return (
     <Section.Root id="subscribe" backgroundColor="green">
       <Section.Title text="Quer garantir sua vaga?" txtColor="white" />
-      <p>Preencha o formulário de inscrição ou fale diretamente...</p>
+      <p
+        style={{
+          maxWidth: "560px",
+          color: "white",
+          opacity: 0.9,
+          textAlign: "center",
+          marginBottom: "1rem",
+        }}
+      >
+        Preencha o formulário de inscrição ou fale diretamente com a família
+        Pedron pelo WhatsApp. Respondemos em até 24h.
+      </p>
 
       <div className={flexCenter} style={{ gap: "1rem" }}>
         <Link href="#inscricao" className={linkButtonTerracota}>
