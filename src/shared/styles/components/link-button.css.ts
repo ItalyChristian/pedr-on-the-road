@@ -1,11 +1,12 @@
-import { style } from "@vanilla-extract/css";
+import { style, styleVariants } from "@vanilla-extract/css";
 import { colors } from "../colors.css";
 import { typography } from "../typography";
 
-export const button = style({
-  display: "inline-flex",
+export const linkButton = style({
+  display: "inline-block",
   alignItems: "center",
   justifyContent: "center",
+  padding: "0.75rem 1.5rem",
 
   color: "white",
   fontFamily: typography.title,
@@ -13,15 +14,39 @@ export const button = style({
   fontSize: "0.88rem",
   textDecoration: "none",
 
-  padding: "0.75rem 1.5rem",
-  border: "none",
-  borderRadius: "50px",
-  backgroundColor: colors.terracota,
   cursor: "pointer",
   transition: "background-color 0.2s ease, transform 0.2s ease",
 
-  ":hover": {
-    backgroundColor: colors.terracotaDark,
-    transform: "translateY(-2px)",
+  borderRadius: "50px",
+});
+
+export const linkButtonVariants = styleVariants({
+  terracota: {
+    border: "none",
+    backgroundColor: colors.terracota,
+
+    ":hover": {
+      backgroundColor: colors.terracotaDark,
+      transform: "translateY(-2px)",
+    },
+  },
+  witheOutlined: {
+    border: "2px solid #fff",
+    backgroundColor: "transparent",
+
+    ":hover": {
+      color: colors.darkGreen,
+      backgroundColor: "white",
+      transform: "translateY(-2px)",
+    },
   },
 });
+
+export const linkButtonTerracota = style([
+  linkButton,
+  linkButtonVariants.terracota,
+]);
+export const linkButtonOutlined = style([
+  linkButton,
+  linkButtonVariants.witheOutlined,
+]);
