@@ -11,7 +11,7 @@
     {
       "id": 4,
       "children": "Eventos Realizados",
-      "link": "#gallery",
+      "link": "#previous-events",
       "newTab": false
     }
   ]
