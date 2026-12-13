@@ -1,4 +1,5 @@
 import {
+  buttonsContainer,
   linkButtonOutlined,
   linkButtonTerracota,
 } from "@/src/shared/styles/components/link-button.css";
@@ -17,7 +18,7 @@ export const Hero = () => {
           em eventos memoráveis. Venha fazer parte dessa estrada.
         </p>
 
-        <div className={styles.buttonsContainer}>
+        <div className={buttonsContainer}>
           <Link href="#upcoming-events" className={linkButtonTerracota}>
             Ver próximos eventos
           </Link>

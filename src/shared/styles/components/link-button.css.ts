@@ -1,5 +1,7 @@
 import { style, styleVariants } from "@vanilla-extract/css";
+import { mediaQueries } from "../breakpoints";
 import { colors } from "../colors.css";
+import { flexCenter } from "../grid-system.css";
 import { typography } from "../typography";
 
 export const linkButton = style({
@@ -49,4 +51,17 @@ export const linkButtonTerracota = style([
 export const linkButtonOutlined = style([
   linkButton,
   linkButtonVariants.witheOutlined,
+]);
+
+export const buttonsContainer = style([
+  flexCenter,
+  {
+    gap: "1rem",
+
+    "@media": {
+      [mediaQueries.smartphone]: {
+        flexDirection: "column",
+      },
+    },
+  },
 ]);

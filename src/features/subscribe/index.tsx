@@ -1,9 +1,9 @@
 import { Section } from "@/src/shared/components/Section";
 import {
+  buttonsContainer,
   linkButtonOutlined,
   linkButtonTerracota,
 } from "@/src/shared/styles/components/link-button.css";
-import { flexCenter } from "@/src/shared/styles/grid-system.css";
 import Link from "next/link";
 
 export const Subscribe = () => {
@@ -15,7 +15,7 @@ export const Subscribe = () => {
         Pedron pelo WhatsApp. Respondemos em até 24h."
       />
 
-      <div className={flexCenter} style={{ gap: "1rem" }}>
+      <div className={buttonsContainer}>
         <Link href="#inscricao" className={linkButtonTerracota}>
           Inscrever-se agora
         </Link>
