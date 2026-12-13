@@ -2,7 +2,6 @@ import {
   linkButtonOutlined,
   linkButtonTerracota,
 } from "@/src/shared/styles/components/link-button.css";
-import { flexCenter } from "@/src/shared/styles/grid-system.css";
 import Link from "next/link";
 import * as styles from "./styles.css";
 
@@ -18,7 +17,7 @@ export const Hero = () => {
           em eventos memoráveis. Venha fazer parte dessa estrada.
         </p>
 
-        <div className={flexCenter} style={{ gap: "1rem" }}>
+        <div className={styles.buttonsContainer}>
           <Link href="#upcoming-events" className={linkButtonTerracota}>
             Ver próximos eventos
           </Link>

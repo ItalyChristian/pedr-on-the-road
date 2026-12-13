@@ -23,6 +23,13 @@ export const subheading = style({
   fontWeight: 800,
   fontSize: "1.9rem",
   marginBottom: "1rem",
+
+  "@media": {
+    [mediaQueries.smartphone]: {
+      maxWidth: "100%",
+      textAlign: "center",
+    },
+  },
 });
 
 export const imageContainer = style({

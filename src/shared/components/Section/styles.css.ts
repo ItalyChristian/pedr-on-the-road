@@ -1,4 +1,5 @@
 import { style } from "@vanilla-extract/css";
+import { mediaQueries } from "../../styles/breakpoints";
 import { colors } from "../../styles/colors.css";
 import { flexColumnCenter } from "../../styles/grid-system.css";
 
@@ -7,6 +8,12 @@ export const wrapper = style([
   {
     // paddingBlock: "1rem"
     padding: "2rem 2rem",
+
+    "@media": {
+      [mediaQueries.smartphone]: {
+        paddingInline: "1.5rem",
+      },
+    },
   },
 ]);
 
@@ -18,7 +25,16 @@ export const container = style([
   },
 ]);
 
-export const titleContainer = style([flexColumnCenter]);
+export const titleContainer = style([
+  flexColumnCenter,
+  {
+    "@media": {
+      [mediaQueries.smartphone]: {
+        textAlign: "center",
+      },
+    },
+  },
+]);
 
 export const title = style({
   fontSize: "2rem",

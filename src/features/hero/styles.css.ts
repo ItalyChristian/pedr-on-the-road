@@ -1,6 +1,9 @@
 import { mediaQueries } from "@/src/shared/styles/breakpoints";
 import { colors } from "@/src/shared/styles/colors.css";
-import { flexColumnCenter } from "@/src/shared/styles/grid-system.css";
+import {
+  flexCenter,
+  flexColumnCenter,
+} from "@/src/shared/styles/grid-system.css";
 import { style } from "@vanilla-extract/css";
 import heroBg from "./banner.avif";
 
@@ -38,6 +41,12 @@ export const title = style({
   fontWeight: 800,
   fontSize: "2.6rem",
   lineHeight: 1.2,
+
+  "@media": {
+    [mediaQueries.smartphone]: {
+      paddingInline: "0.5rem",
+    },
+  },
 });
 
 export const description = style({
@@ -47,3 +56,16 @@ export const description = style({
   fontSize: "1.12rem",
   opacity: 0.92,
 });
+
+export const buttonsContainer = style([
+  flexCenter,
+  {
+    gap: "1rem",
+
+    "@media": {
+      [mediaQueries.smartphone]: {
+        flexDirection: "column",
+      },
+    },
+  },
+]);
