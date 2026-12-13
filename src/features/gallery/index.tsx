@@ -5,7 +5,7 @@ import { cardWrapper, flexGrid } from "./styles.css";
 
 export const Gallery = () => {
   return (
-    <Section.Root id="previous-events">
+    <Section.Root id="previous-events" backgroundColor="linen">
       <Section.Title text="Eventos que já realizamos" />
 
       <div className={flexGrid}>
