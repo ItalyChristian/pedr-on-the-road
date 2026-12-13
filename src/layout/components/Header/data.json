@@ -4,14 +4,14 @@
     {
       "id": 2,
       "children": "Próximos Eventos",
-      "link": "#proximos",
+      "link": "#upcoming-events",
       "newTab": false
     },
-    { "id": 3, "children": "Sobre Nós", "link": "#sobre", "newTab": false },
+    { "id": 3, "children": "Sobre Nós", "link": "#about", "newTab": false },
     {
       "id": 4,
       "children": "Eventos Realizados",
-      "link": "#galeria",
+      "link": "#gallery",
       "newTab": false
     }
   ]
