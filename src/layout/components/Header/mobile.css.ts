@@ -30,12 +30,7 @@ export const buttonBurger = style({
 
 // ===== MENU MOBILE =====
 export const menuMobileContainer = style({
-  display: "flex",
-  flexDirection: "column",
-  justifyContent: "center",
-  alignItems: "center",
-  gap: "1.5rem",
-  padding: "2rem",
+  display: "none",
 
   position: "fixed",
   inset: 0,
@@ -45,7 +40,13 @@ export const menuMobileContainer = style({
 
   "@media": {
     [mediaQueries.smartphone]: {
-      display: "none",
+      display: "flex",
+      flexDirection: "column",
+      justifyContent: "center",
+      alignItems: "center",
+
+      gap: "1.5rem",
+      padding: "2rem",
     },
   },
 });
