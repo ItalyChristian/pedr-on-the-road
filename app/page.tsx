@@ -9,6 +9,7 @@ export default function Home() {
     <div>
       <Header links={data.menuAttributes} />
       <main>
+        <div>Hero</div>
         <Subscribe />
         <About />
         <Footer />
