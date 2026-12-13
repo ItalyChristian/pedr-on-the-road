@@ -10,9 +10,13 @@ export const wrapper = style([
   },
 ]);
 
-export const container = style({
-  maxWidth: "1180px",
-});
+export const container = style([
+  flexColumnCenter,
+  {
+    maxWidth: "1180px",
+    gap: "1.5rem",
+  },
+]);
 
 export const titleContainer = style([flexColumnCenter]);
 
@@ -36,7 +40,6 @@ export const description = style({
 
   marginBottom: "1rem",
 
-  color: "white",
   textAlign: "center",
   opacity: 0.9,
 });
