@@ -49,7 +49,7 @@ export const imageContainer = style({
 });
 
 export const business = style({
-  color: colors.terracotaDark,
+  color: colors.darkOrange,
   fontSize: ".9rem",
   fontWeight: 600,
 });

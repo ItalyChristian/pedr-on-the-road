@@ -43,25 +43,13 @@ export const logoLink = style({
   alignItems: "baseline",
   gap: "0.12em",
 
-  color: "white",
+  color: colors.platinum,
   fontFamily: typography.title,
   fontWeight: 800,
   fontSize: "1.35rem",
   letterSpacing: "-0.02em",
   lineHeight: 1,
   textDecoration: "none",
-});
-
-export const logoOn = style({
-  color: colors.terracota,
-});
-
-export const logoSub = style({
-  color: "white",
-  fontWeight: 600,
-  fontSize: "0.62em",
-  letterSpacing: "0.04em",
-  opacity: 0.9,
 });
 
 // ===== NAVEGAÇÃO DESKTOP =====
@@ -72,12 +60,13 @@ export const navContainer = style({
 });
 
 export const navLink = style({
-  color: "#E8E8E8",
+  color: colors.platinum,
   fontFamily: typography.body,
-  fontWeight: 500,
-  fontSize: "0.92rem",
+  fontWeight: 600,
+  fontSize: "1rem",
   textDecoration: "none",
   transition: "color 0.2s ease",
+  textShadow: "0px 0px 0px transparent",
 
   ":hover": {
     color: colors.terracota,
@@ -86,6 +75,7 @@ export const navLink = style({
   selectors: {
     "&[aria-current='page']": {
       color: colors.terracota,
+      fontWeight: 700,
     },
   },
 });

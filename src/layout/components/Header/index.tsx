@@ -45,17 +45,9 @@ export const Header = ({ links }: HeaderProps) => {
         aria-controls={menuId}
       >
         {visible ? (
-          <X
-            className={icon}
-            aria-hidden="true"
-            stroke="#2a3f35"
-          />
+          <X className={icon} aria-hidden="true" stroke="#2a3f35" />
         ) : (
-          <Menu
-            className={icon}
-            aria-hidden="true"
-            stroke={iconColor}
-          />
+          <Menu className={icon} aria-hidden="true" stroke={iconColor} />
         )}
       </button>
 
@@ -66,8 +58,7 @@ export const Header = ({ links }: HeaderProps) => {
           className={styles.logoLink}
           aria-label="Pedron the Road — página inicial"
         >
-          Pedr<span className={styles.logoOn}>on</span>{" "}
-          <span className={styles.logoSub}>the Road</span>
+          Pedron por aí
         </Link>
 
         <div className={styles.navContainer}>

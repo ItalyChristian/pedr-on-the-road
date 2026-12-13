@@ -10,7 +10,8 @@ export const card = style([
     backgroundColor: "white",
     borderRadius: "14px",
     overflow: "hidden",
-    boxShadow: "0 4px 18px rgba(0, 0, 0, 0.08)",
+    // boxShadow: "0 4px 18px rgba(0, 0, 0, 0.08)",
+    boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
     transition: "transform 0.25s ease, box-shadow 0.25s ease",
 
     ":hover": {
