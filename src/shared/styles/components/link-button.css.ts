@@ -3,7 +3,7 @@ import { colors } from "../colors.css";
 import { typography } from "../typography";
 
 export const linkButton = style({
-  display: "inline-block",
+  display: "inline-flex",
   alignItems: "center",
   justifyContent: "center",
   padding: "0.75rem 1.5rem",
