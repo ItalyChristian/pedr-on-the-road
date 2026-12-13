@@ -1,10 +1,11 @@
 import clsx from "clsx";
-import { bgVariants, container, wrapper } from "./styles.css";
+import { bgVariants } from "./color-variants.css";
+import { container, wrapper } from "./styles.css";
 
 interface SectionRootProps {
   id: string;
   children: React.ReactNode;
-  backgroundColor?: "linen" | "white";
+  backgroundColor?: "linen" | "white" | "green";
 }
 
 export const SectionRoot = ({

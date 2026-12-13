@@ -1,4 +1,4 @@
-import { style, styleVariants } from "@vanilla-extract/css";
+import { style } from "@vanilla-extract/css";
 import { colors } from "../../styles/colors.css";
 import { flexColumnCenter } from "../../styles/grid-system.css";
 
@@ -17,7 +17,6 @@ export const container = style({
 export const titleContainer = style([flexColumnCenter]);
 
 export const title = style({
-  color: colors.darkGreen,
   fontSize: "2rem",
   fontWeight: 700,
   marginBottom: "10px",
@@ -31,13 +30,4 @@ export const underline = style({
 
   background: colors.terracota,
   borderRadius: "2px",
-});
-
-export const bgVariants = styleVariants({
-  linen: {
-    backgroundColor: colors.linen,
-  },
-  white: {
-    backgroundColor: "white",
-  },
 });
