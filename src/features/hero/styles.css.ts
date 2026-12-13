@@ -2,7 +2,6 @@ import { mediaQueries } from "@/src/shared/styles/breakpoints";
 import { colors } from "@/src/shared/styles/colors.css";
 import { flexColumnCenter } from "@/src/shared/styles/grid-system.css";
 import { style } from "@vanilla-extract/css";
-import heroBg from "./banner.avif";
 
 export const wrapper = style({
   paddingTop: "10rem",
@@ -13,7 +12,7 @@ export const wrapper = style({
       color-mix(in srgb, ${colors.darkGreen} 78%, transparent),
       color-mix(in srgb, ${colors.darkGreen} 78%, transparent)
     ),
-     url(${heroBg.src})
+    url("/images/banner.avif")
   `,
   backgroundPosition: "center",
   backgroundSize: "cover",
