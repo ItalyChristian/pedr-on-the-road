@@ -13,7 +13,7 @@ export const wrapper = style({
       color-mix(in srgb, ${colors.darkGreen} 78%, transparent),
       color-mix(in srgb, ${colors.darkGreen} 78%, transparent)
     ),
-     url('${heroBg.src}')
+     url(${heroBg.src})
   `,
   backgroundPosition: "center",
   backgroundSize: "cover",
