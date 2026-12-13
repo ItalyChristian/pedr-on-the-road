@@ -63,3 +63,9 @@ export const navLinkMobile = style({
     color: colors.terracota,
   },
 });
+
+export const icon = style({
+  width: "1.75rem",
+  height: "1.75rem",
+  transition: "color 0.2s ease",
+});

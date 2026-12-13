@@ -4,12 +4,14 @@ import { Menu, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useId, useState } from "react";
 import { HeaderMobile } from "./HeaderMobile";
-import { buttonBurger } from "./mobile.css";
+import { buttonBurger, icon } from "./mobile.css";
 import * as styles from "./styles.css";
 import type { HeaderProps } from "./types";
+import { useMobileSectionIconColor } from "./useMobileSectionIconColor";
 
 export const Header = ({ links }: HeaderProps) => {
   const [visible, setVisible] = useState(false);
+  const iconColor = useMobileSectionIconColor();
   const menuId = useId();
 
   // Trava o scroll do body quando o menu mobile está aberto
@@ -43,9 +45,17 @@ export const Header = ({ links }: HeaderProps) => {
         aria-controls={menuId}
       >
         {visible ? (
-          <X className={styles.icon} aria-hidden="true" />
+          <X
+            className={icon}
+            aria-hidden="true"
+            stroke="#2a3f35"
+          />
         ) : (
-          <Menu className={styles.icon} aria-hidden="true" />
+          <Menu
+            className={icon}
+            aria-hidden="true"
+            stroke={iconColor}
+          />
         )}
       </button>
 
