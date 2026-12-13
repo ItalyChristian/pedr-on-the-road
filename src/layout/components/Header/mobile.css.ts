@@ -1,3 +1,4 @@
+import { mediaQueries } from "@/src/shared/styles/breakpoints";
 import { colors } from "@/src/shared/styles/colors.css";
 import { typography } from "@/src/shared/styles/typography";
 import { style } from "@vanilla-extract/css";
@@ -21,7 +22,7 @@ export const buttonBurger = style({
   color: "white",
 
   "@media": {
-    "screen and (max-width: 768px)": {
+    [mediaQueries.smartphone]: {
       display: "flex",
     },
   },
@@ -43,7 +44,7 @@ export const menuMobileContainer = style({
   backgroundColor: colors.linen,
 
   "@media": {
-    "screen and (min-width: 769px)": {
+    [mediaQueries.smartphone]: {
       display: "none",
     },
   },

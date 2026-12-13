@@ -1,3 +1,4 @@
+import { mediaQueries } from "@/src/shared/styles/breakpoints";
 import { colors } from "@/src/shared/styles/colors.css";
 import { typography } from "@/src/shared/styles/typography";
 import { style } from "@vanilla-extract/css";
@@ -30,7 +31,7 @@ export const content = style({
   padding: "0 1rem",
 
   "@media": {
-    "screen and (max-width: 768px)": {
+    [mediaQueries.smartphone]: {
       display: "none",
     },
   },
