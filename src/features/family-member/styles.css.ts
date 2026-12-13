@@ -3,6 +3,19 @@ import { colors } from "@/src/shared/styles/colors.css";
 import { typography } from "@/src/shared/styles/typography";
 import { style } from "@vanilla-extract/css";
 
+export const contentWrapper = style({
+  display: "flex",
+  gap: "2rem",
+
+  "@media": {
+    [mediaQueries.smartphone]: {
+      flexDirection: "column",
+      alignItems: "center",
+      gap: "1rem",
+    },
+  },
+});
+
 export const subheading = style({
   color: colors.darkGreen,
   fontWeight: 800,
@@ -25,6 +38,14 @@ export const imageContainer = style({
   boxShadow: "0 8px 30px rgba(0,0,0,.15)",
   borderRadius: "1rem",
   aspectRatio: "4/3",
+
+  "@media": {
+    [mediaQueries.smartphone]: {
+      width: "100%",
+      height: "auto",
+      aspectRatio: "4/3",
+    },
+  },
 });
 
 export const business = style({

@@ -9,7 +9,7 @@ export const FamilyMember = () => {
     <Section.Root id="father-section">
       <Section.Title text="Conheça Agnaldo Pedron" />
 
-      <div style={{ display: "flex", gap: "2rem" }}>
+      <div className={styles.contentWrapper}>
         <div className={styles.imageContainer}>
           <Image
             src="/images/pedron.avif"
