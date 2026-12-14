@@ -4,6 +4,7 @@ export const galleryItems = [
     title: "Expotrade",
     date: "Dezembro de 2026",
     imageUrl: "/images/camp1.avif",
+    href: "https://www.expotrade.com.br/",
   },
   {
     id: 2,

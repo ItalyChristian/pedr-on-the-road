@@ -3,6 +3,10 @@ import type { NextConfig } from "next";
 
 const withVanillaExtract = createVanillaExtractPlugin();
 
-const nextConfig: NextConfig = {};
+const nextConfig: NextConfig = {
+  experimental: {
+    inlineCss: true,
+  },
+};
 
 export default withVanillaExtract(nextConfig);
