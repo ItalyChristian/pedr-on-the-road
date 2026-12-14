@@ -16,8 +16,9 @@ export const contentWrapper = style({
     },
 
     "(min-width: 769px) and (max-width: 1024px)": {
-      maxWidth: "80%",
+      maxWidth: "750x",
       alignItems: "center",
+      gap: "1rem",
     },
   },
 });
@@ -82,6 +83,12 @@ export const brands = style({
   gap: "14px",
 
   margin: "20px 0",
+
+  // "@media": {
+  //   "(min-width: 769px) and (max-width: 1024px)": {
+  //     margin: 0,
+  //   },
+  // },
 });
 
 export const brandTag = style({
