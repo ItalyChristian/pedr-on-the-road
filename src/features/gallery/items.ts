@@ -4,21 +4,18 @@ export const galleryItems = [
     title: "Expotrade",
     date: "Dezembro de 2026",
     imageUrl: "/images/camp1.avif",
-    href: "#",
   },
   {
     id: 2,
     title: "Encontro Serra Azul",
     date: "Novembro de 2026",
     imageUrl: "/images/camp1.avif",
-    href: "#",
   },
   {
     id: 3,
     title: "Festival da Estrada",
     date: "Outubro de 2026",
     imageUrl: "/images/camp1.avif",
-    href: "#",
   },
   {
     id: 4,
