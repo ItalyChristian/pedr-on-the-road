@@ -13,6 +13,4 @@ export type HeaderProps = {
 
 export type HeaderMobileProps = {
   links: HeaderLinkProps[];
-  onClose: () => void;
-  isOpen: boolean;
 };

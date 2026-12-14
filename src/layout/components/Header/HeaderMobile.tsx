@@ -1,34 +1,47 @@
-"use client";
-
+import { X } from "lucide-react";
 import Link from "next/link";
-import { useEffect, useRef } from "react";
-import * as styles from "./mobile.css";
+import {
+  buttonClose,
+  icon,
+  menuMobileContainer,
+  navMobile,
+  navLinkMobile,
+} from "./mobile.css";
 import type { HeaderMobileProps } from "./types";
 
-export const HeaderMobile = ({ links, isOpen, onClose }: HeaderMobileProps) => {
-  const firstLinkRef = useRef<HTMLAnchorElement>(null);
-
-  useEffect(() => {
-    if (isOpen) firstLinkRef.current?.focus();
-  }, [isOpen]);
-
-  if (!isOpen) return null;
-
+export const HeaderMobile = ({ links }: HeaderMobileProps) => {
   return (
-    <nav className={styles.menuMobileContainer} aria-label="Navegação mobile">
-      {links.map((link, index) => (
-        <Link
-          key={link.id}
-          ref={index === 0 ? firstLinkRef : undefined}
-          href={link.link}
-          className={styles.navLinkMobile}
-          target={link.newTab ? "_blank" : "_self"}
-          rel={link.newTab ? "noopener noreferrer" : undefined}
-          onClick={onClose}
-        >
-          {link.children}
-        </Link>
-      ))}
-    </nav>
+    <div
+      id="mobile-menu"
+      className={menuMobileContainer}
+      popover="auto"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Menu mobile"
+    >
+      <button
+        type="button"
+        className={buttonClose}
+        aria-label="Fechar menu"
+        popoverTarget="mobile-menu"
+        popoverTargetAction="hide"
+      >
+        <X className={icon} aria-hidden="true" stroke="#2a3f35" />
+      </button>
+
+      <nav className={navMobile} aria-label="Navegação mobile">
+        {links.map((link) => (
+          <Link
+            key={link.id}
+            href={link.link}
+            className={navLinkMobile}
+            target={link.newTab ? "_blank" : "_self"}
+            rel={link.newTab ? "noopener noreferrer" : undefined}
+          >
+            {link.children}
+          </Link>
+        ))}
+      </nav>
+    </div>
   );
 };
