@@ -1,3 +1,5 @@
+"use client";
+
 import { X } from "lucide-react";
 import Link from "next/link";
 import {
@@ -37,6 +39,9 @@ export const HeaderMobile = ({ links }: HeaderMobileProps) => {
             className={navLinkMobile}
             target={link.newTab ? "_blank" : "_self"}
             rel={link.newTab ? "noopener noreferrer" : undefined}
+            onClick={() =>
+              document.getElementById("mobile-menu")?.hidePopover()
+            }
           >
             {link.children}
           </Link>
