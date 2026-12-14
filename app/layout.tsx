@@ -20,10 +20,10 @@ const montserrat = Montserrat({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Pedron the Road — Eventos de Motorhome",
+  title: "Pedron por aí — Eventos de Motorhome",
   description:
     "Encontros e eventos de motorhome para viajantes do Sul do Brasil.",
-  applicationName: "Pedron the Road",
+  applicationName: "Pedron por aí",
   alternates: {
     canonical: "/",
   },
@@ -31,8 +31,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "pt_BR",
     url: "/",
-    siteName: "Pedron the Road",
-    title: "Pedron the Road — Eventos de Motorhome",
+    siteName: "Pedron por aí",
+    title: "Pedron por aí — Eventos de Motorhome",
     description:
       "Encontros e eventos de motorhome para viajantes do Sul do Brasil.",
     images: [
@@ -43,17 +43,6 @@ export const metadata: Metadata = {
         alt: "Motorhomes reunidos em um encontro da família Pedron",
       },
     ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Pedron the Road — Eventos de Motorhome",
-    description:
-      "Encontros e eventos de motorhome para viajantes do Sul do Brasil.",
-    images: ["/images/banner.avif"],
-  },
-  robots: {
-    index: process.env.NODE_ENV === "production",
-    follow: process.env.NODE_ENV === "production",
   },
 };
 
