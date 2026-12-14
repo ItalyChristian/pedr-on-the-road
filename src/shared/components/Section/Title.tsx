@@ -1,6 +1,7 @@
 import clsx from "clsx";
 import { txtVariants } from "./color-variants.css";
 import { title, titleContainer, underline } from "./styles.css";
+import type { SectionTextProps } from "./types";
 
 export const SectionTitle = ({
   text,

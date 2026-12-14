@@ -3,7 +3,7 @@ import { colors } from "./colors.css";
 
 globalStyle("*", {
   color: colors.graffiti,
-  fontFamily: "Inter",
+  fontFamily: "var(--font-inter)",
   lineHeight: 1.6,
 });
 
@@ -13,5 +13,5 @@ globalStyle("body", {
 });
 
 globalStyle("h1, h2, h3", {
-  fontFamily: "Montserrat",
+  fontFamily: "var(--font-montserrat)",
 });
