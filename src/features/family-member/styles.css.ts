@@ -1,5 +1,6 @@
 import { mediaQueries } from "@/src/shared/styles/breakpoints";
 import { colors } from "@/src/shared/styles/colors.css";
+import { flexColumn } from "@/src/shared/styles/grid-system.css";
 import { typography } from "@/src/shared/styles/typography";
 import { style } from "@vanilla-extract/css";
 
@@ -54,12 +55,27 @@ export const business = style({
   fontWeight: 600,
 });
 
+export const descriptionContainer = style([
+  flexColumn,
+  {
+    gap: "1rem",
+    paddingTop: "1rem",
+
+    "@media": {
+      [mediaQueries.tablet]: {
+        gap: "0.5rem",
+        paddingTop: 0,
+      },
+    },
+  },
+]);
+
 export const brands = style({
   display: "flex",
   flexWrap: "wrap",
   gap: "14px",
 
-  margin: " 20px 0",
+  margin: "20px 0",
 });
 
 export const brandTag = style({
@@ -81,6 +97,12 @@ export const cardCta = style({
   borderLeft: `5px solid ${colors.terracota}`,
   borderRadius: "10px",
   backgroundColor: colors.linen,
+
+  "@media": {
+    "(min-width: 769px) and (max-width: 1024px)": {
+      maxWidth: "80%",
+    },
+  },
 });
 
 export const cardCtaTitle = style({
@@ -94,4 +116,12 @@ export const cardCtaText = style({
   color: colors.graffiti,
   fontSize: ".92rem",
   marginBottom: "1rem",
+});
+
+export const descriptionTxt = style({
+  "@media": {
+    "(min-width: 769px) and (max-width: 1024px)": {
+      maxWidth: "85%",
+    },
+  },
 });

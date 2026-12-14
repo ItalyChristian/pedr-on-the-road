@@ -16,7 +16,7 @@ export const Header = ({ links }: HeaderProps) => {
         <Link
           href="/"
           className={styles.logoLink}
-          aria-label="Pedron the Road — página inicial"
+          aria-label="Pedron por aí — página inicial"
         >
           Pedron por aí
         </Link>
