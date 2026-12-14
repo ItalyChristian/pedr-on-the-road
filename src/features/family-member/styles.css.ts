@@ -14,6 +14,11 @@ export const contentWrapper = style({
       alignItems: "center",
       gap: "1rem",
     },
+
+    "(min-width: 769px) and (max-width: 1024px)": {
+      maxWidth: "80%",
+      alignItems: "center",
+    },
   },
 });
 
@@ -50,6 +55,7 @@ export const imageContainer = style({
 });
 
 export const business = style({
+  paddingTop: "1rem",
   color: colors.darkOrange,
   fontSize: ".9rem",
   fontWeight: 600,
