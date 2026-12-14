@@ -4,7 +4,7 @@ import { typography } from "@/src/shared/styles/typography";
 import { style } from "@vanilla-extract/css";
 
 export const container = style({
-  width: "100%",
+  width: "100vw",
   position: "fixed",
   top: 0,
   left: 0,
@@ -33,6 +33,9 @@ export const content = style({
   "@media": {
     [mediaQueries.smartphone]: {
       display: "none",
+    },
+    "(min-width: 769px) and (max-width: 1420px)": {
+      maxWidth: "800px",
     },
   },
 });
