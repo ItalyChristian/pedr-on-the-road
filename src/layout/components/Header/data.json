@@ -1,6 +1,6 @@
 {
   "menuAttributes": [
-    { "id": 1, "children": "Início", "link": "#", "newTab": false },
+    { "id": 1, "children": "Início", "link": "/", "newTab": false },
     {
       "id": 2,
       "children": "Próximos Eventos",

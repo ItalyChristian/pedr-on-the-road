@@ -23,10 +23,9 @@ export const card = style([
 
 export const imageWrapper = style({
   height: "170px",
-  backgroundColor: "#ccc",
-  backgroundSize: "cover",
-  backgroundPosition: "center",
   position: "relative",
+  backgroundColor: "#ccc",
+  overflow: "hidden",
 });
 
 export const dataBadge = style({

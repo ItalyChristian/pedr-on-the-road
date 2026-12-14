@@ -11,10 +11,12 @@ export const About = () => {
       <div className={styles.grid}>
         <div className={styles.imageContainer}>
           <Image
-            width={0}
-            style={{ height: "100%" }}
             src={familia}
             alt="Família Pedron reunida na praia"
+            width={900}
+            height={600}
+            sizes="(max-width: 768px) 100vw, 50vw"
+            style={{ width: "100%", height: "100%", objectFit: "cover" }}
           />
         </div>
 

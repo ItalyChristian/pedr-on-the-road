@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import * as styles from "./card.css";
 import type { EventCardProps } from "./types";
@@ -14,12 +15,14 @@ export const EventCard = ({
 }: EventCardProps) => {
   return (
     <article className={styles.card}>
-      <div
-        className={styles.imageWrapper}
-        style={{ backgroundImage: `url('${imageUrl}')` }}
-        role="img"
-        aria-label={`Foto do evento ${title}`}
-      >
+      <div className={styles.imageWrapper}>
+        <Image
+          src={imageUrl}
+          alt={`Motorhomes reunidos no evento ${title}`}
+          fill
+          sizes="(max-width: 768px) 100vw, (max-width: 1180px) 50vw, 380px"
+          style={{ objectFit: "cover" }}
+        />
         <div className={styles.dataBadge} aria-hidden="true">
           <div className={styles.dataBadgeDay}>{day}</div>
           <div className={styles.dataBadgeMonth}>{monthYear}</div>

@@ -13,7 +13,7 @@ export const FamilyMember = () => {
         <div className={styles.imageContainer}>
           <Image
             src="/images/pedron.avif"
-            alt="Agnaldo Pedron"
+            alt="Agnaldo Pedron ao lado de um motorhome"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
             style={{ objectFit: "cover" }}

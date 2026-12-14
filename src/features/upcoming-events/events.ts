@@ -7,7 +7,7 @@ export const events = [
     day: "12",
     monthYear: "Dez 2026",
     imageUrl: "/images/camp1.avif",
-    href: "#inscricao",
+    href: "#subscribe",
     vacancies: "Vagas limitadas",
   },
   {
@@ -18,7 +18,7 @@ export const events = [
     day: "24",
     monthYear: "Jan 2027",
     imageUrl: "/images/camp2.avif",
-    href: "#inscricao",
+    href: "#subscribe",
     vacancies: "Últimas vagas",
   },
   {
@@ -29,7 +29,7 @@ export const events = [
     day: "08",
     monthYear: "Fev 2027",
     imageUrl: "/images/camp1.avif",
-    href: "#inscricao",
+    href: "#subscribe",
     vacancies: "Inscrições abertas",
   },
 ] as const;
