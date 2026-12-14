@@ -25,13 +25,13 @@ export const link = style({
   display: "flex",
   alignItems: "center",
 
-  color: colors.terracota,
+  color: colors.linen,
   textDecoration: "none",
   // margin-bottom:14px
 });
 
 export const icon = style({
-  color: colors.terracota,
-  fill: colors.terracota,
+  color: colors.linen,
+  fill: colors.linen,
   fontSize: "1.5rem",
 });

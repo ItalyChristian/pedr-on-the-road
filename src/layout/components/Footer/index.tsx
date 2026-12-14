@@ -1,6 +1,5 @@
 import { colors } from "@/src/shared/styles/colors.css";
-import { AiOutlineFacebook } from "react-icons/ai";
-import { CiInstagram } from "react-icons/ci";
+import { ImFacebook2, ImInstagram } from "react-icons/im";
 import * as styles from "./styles.css";
 
 export const Footer = () => {
@@ -8,10 +7,11 @@ export const Footer = () => {
     <footer className={styles.wrapper}>
       <div className={styles.links}>
         <a href="#" className={styles.link}>
-          <CiInstagram className={styles.icon} /> Instagram
+          <ImInstagram className={styles.icon} /> Instagram
         </a>
         <a href="#" className={styles.link}>
-          <AiOutlineFacebook className={styles.icon} /> Facebook
+          <ImFacebook2 className={styles.icon} />
+          Facebook
         </a>
         {/* <a href="#" className={styles.link}>
           💬 WhatsApp

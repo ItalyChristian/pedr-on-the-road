@@ -21,6 +21,6 @@ export const txtVariants = styleVariants({
     color: "white",
   },
   grey: {
-    color: colors.smokeyGrey,
+    color: colors.graffiti,
   },
 });

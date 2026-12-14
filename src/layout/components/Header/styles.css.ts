@@ -65,17 +65,35 @@ export const navLink = style({
   fontWeight: 600,
   fontSize: "1rem",
   textDecoration: "none",
+  position: "relative",
+  paddingBottom: "4px",
   transition: "color 0.2s ease",
-  textShadow: "0px 0px 0px transparent",
-
-  ":hover": {
-    color: colors.terracota,
-  },
 
   selectors: {
+    "&::after": {
+      content: '""',
+      position: "absolute",
+      bottom: 0,
+      left: 0,
+      width: "100%",
+      height: "2px",
+      backgroundColor: colors.terracota,
+      transform: "scaleX(0)",
+      transformOrigin: "center",
+      transition: "transform 0.3s ease",
+    },
+
+    "&:hover::after": {
+      transform: "scaleX(1)",
+    },
+
     "&[aria-current='page']": {
-      color: colors.terracota,
-      fontWeight: 700,
+      color: colors.platinum,
+      fontWeight: 500,
+    },
+
+    "&[aria-current='page']::after": {
+      transform: "scaleX(1)",
     },
   },
 });
