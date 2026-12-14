@@ -1,7 +1,6 @@
-import { Menu } from "lucide-react";
 import Link from "next/link";
 import { HeaderMobile } from "./HeaderMobile";
-import { buttonBurger, icon } from "./mobile.css";
+import { MobileMenuButton } from "./MobileMenuButton";
 import * as styles from "./styles.css";
 import type { HeaderProps } from "./types";
 
@@ -10,15 +9,7 @@ export const Header = ({ links }: HeaderProps) => {
 
   return (
     <header className={styles.container}>
-      <button
-        type="button"
-        className={buttonBurger}
-        aria-label="Abrir menu"
-        popoverTarget="mobile-menu"
-        popoverTargetAction="show"
-      >
-        <Menu className={icon} aria-hidden="true" stroke="white" />
-      </button>
+      <MobileMenuButton />
 
       {/* Nav desktop */}
       <nav className={styles.content} aria-label="Navegação principal">
