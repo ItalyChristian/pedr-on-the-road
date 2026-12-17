@@ -1,11 +1,8 @@
+import { siteUrl } from "@/src/shared/utils/constants";
 import type { Metadata } from "next";
 import { Inter, Montserrat } from "next/font/google";
 import "../src/shared/styles/globals.css";
 import "./globals.css";
-
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??
-  "http://localhost:3000";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -20,7 +17,10 @@ const montserrat = Montserrat({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Pedron por aí — Eventos de Motorhome",
+  title: {
+    default: "Pedron por aí — Eventos de Motorhome",
+    template: "%s | Pedron por aí",
+  },
   description:
     "Encontros e eventos de motorhome para viajantes do Sul do Brasil.",
   applicationName: "Pedron por aí",
@@ -43,6 +43,13 @@ export const metadata: Metadata = {
         alt: "Motorhomes reunidos em um encontro da família Pedron",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Pedron por aí — Eventos de Motorhome",
+    description:
+      "Encontros e eventos de motorhome para viajantes do Sul do Brasil.",
+    images: ["/images/banner.avif"],
   },
 };
 
