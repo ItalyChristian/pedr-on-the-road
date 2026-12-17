@@ -24,6 +24,7 @@ export const links = style([flexCenter, { gap: "1rem" }]);
 export const link = style({
   display: "flex",
   alignItems: "center",
+  gap: "0.5rem",
 
   color: colors.linen,
   textDecoration: "none",
