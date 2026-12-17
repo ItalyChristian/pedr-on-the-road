@@ -15,8 +15,8 @@ export function EventHero({ event }: Props) {
       <div className={styles.heroGrid}>
         <div className={styles.heroContent}>
           <div className={styles.eventBadge}>{event.badge}</div>
-          <h1 className={styles.titulo}>{event.titulo}</h1>
-          <p className={styles.descricao}>{event.descricaoRapida}</p>
+          <h1 className={styles.titulo}>{event.title}</h1>
+          <p className={styles.descricao}>{event.shortDescription}</p>
 
           <div className={styles.eventMeta}>
             <div className={styles.metaItem}>
@@ -25,7 +25,7 @@ export function EventHero({ event }: Props) {
               </div>
               <div>
                 <strong className={styles.metaTextStrong}>Quando</strong>
-                <span className={styles.metaTextSpan}>{event.quando}</span>
+                <span className={styles.metaTextSpan}>{event.when}</span>
               </div>
             </div>
             <div className={styles.metaItem}>
@@ -34,7 +34,7 @@ export function EventHero({ event }: Props) {
               </div>
               <div>
                 <strong className={styles.metaTextStrong}>Onde</strong>
-                <span className={styles.metaTextSpan}>{event.onde}</span>
+                <span className={styles.metaTextSpan}>{event.where}</span>
               </div>
             </div>
             <div className={styles.metaItem}>
@@ -44,7 +44,7 @@ export function EventHero({ event }: Props) {
               <div>
                 <strong className={styles.metaTextStrong}>Investimento</strong>
                 <span className={styles.metaTextSpan}>
-                  {event.investimento}
+                  {event.investment}
                 </span>
               </div>
             </div>
@@ -68,8 +68,8 @@ export function EventHero({ event }: Props) {
 
         <div className={styles.heroImageWrapper}>
           <Image
-            src={event.imagemUrl}
-            alt={event.imagemAlt}
+            src={event.imageUrl}
+            alt={event.imageAlt}
             fill
             priority
             sizes="(max-width: 900px) 100vw, 50vw"

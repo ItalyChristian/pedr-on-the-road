@@ -2,10 +2,10 @@ import * as styles from "./org-bar.css";
 import type { EventDetails } from "./types";
 
 interface Props {
-  organizacao: EventDetails["organizacao"];
+  organization: EventDetails["organization"];
 }
 
-export function OrgBar({ organizacao }: Props) {
+export function OrgBar({ organization }: Props) {
   return (
     <section className={styles.orgBar}>
       <div className={styles.orgBarContainer}>
@@ -17,14 +17,14 @@ export function OrgBar({ organizacao }: Props) {
           <div className={styles.orgLogoText}>Pedron por aí</div>
         </div>
 
-        {organizacao.parceiro && (
+        {organization.partner && (
           <div className={styles.orgItem}>
             <div className={styles.orgLabel}>
               Com a participação
               <br />
               especial de
             </div>
-            <div className={styles.orgParceiro}>{organizacao.parceiro}</div>
+            <div className={styles.orgParceiro}>{organization.partner}</div>
           </div>
         )}
       </div>
