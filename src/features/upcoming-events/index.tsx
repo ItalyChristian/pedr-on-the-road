@@ -1,44 +1,9 @@
 import { Section } from "@/src/shared/components/Section";
 import { EventCard } from "./Card";
 import { grid } from "./styles.css";
-import { readdir, readFile } from "node:fs/promises";
-import path from "node:path";
+import { events } from "@/src/features/event/data-events";
 
-type CmsEvent = {
-  title: string;
-  shortDescription: string;
-  badge: string;
-  when: string;
-  where: string;
-  investment: string;
-  imageUrl: string;
-  whatsappUrl: string;
-  imageAlt: string;
-  organization: { name: string; partner?: string };
-  card: {
-    location: string;
-    description: string;
-    day: string;
-    monthYear: string;
-    vacancies: string;
-  };
-  schedule: unknown[];
-};
-
-export const UpcomingEvents = async () => {
-  const directory = path.join(process.cwd(), "content/upcoming-events");
-  const filenames = (await readdir(directory))
-    .filter((filename) => filename.endsWith(".json"));
-  const events = await Promise.all(
-    filenames.map(async (filename) => {
-      const content = await readFile(path.join(directory, filename), "utf8");
-      return {
-        ...(JSON.parse(content) as CmsEvent),
-        slug: filename.replace(/\.json$/, ""),
-      };
-    }),
-  );
-
+export const UpcomingEvents = () => {
   return (
     <Section.Root id="upcoming-events" backgroundColor="linen">
       <Section.Title text="Próximos Eventos" />
