@@ -1,4 +1,7 @@
-import { getEventById } from "@/src/features/event/data-events";
+import {
+  events,
+  getEventBySlug,
+} from "@/src/features/event/data-events";
 import { EventHero } from "@/src/features/event/EventHero";
 import { OrgBar } from "@/src/features/event/OrgBar";
 import { Programacao } from "@/src/features/event/Schedule";
@@ -9,14 +12,18 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 interface EventPageProps {
-  params: Promise<{ eventId: string }>;
+  params: Promise<{ slug: string }>;
+}
+
+export function generateStaticParams() {
+  return Object.keys(events).map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({
   params,
 }: EventPageProps): Promise<Metadata> {
-  const { eventId } = await params;
-  const event = getEventById(eventId);
+  const { slug } = await params;
+  const event = getEventBySlug(slug);
 
   if (!event) {
     return {
@@ -26,7 +33,7 @@ export async function generateMetadata({
     };
   }
 
-  const eventUrl = `/evento/${eventId}`;
+  const eventUrl = `/evento/${slug}`;
   const eventTitle = `${event.titulo} — ${event.quando}`;
   const eventDescription = `${event.descricaoRapida} Local: ${event.onde}. Investimento: ${event.investimento}.`;
 
@@ -62,8 +69,8 @@ export async function generateMetadata({
 }
 
 export default async function EventPage({ params }: EventPageProps) {
-  const { eventId } = await params;
-  const event = getEventById(eventId);
+  const { slug } = await params;
+  const event = getEventBySlug(slug);
 
   if (!event) {
     notFound();
