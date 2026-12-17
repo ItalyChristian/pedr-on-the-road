@@ -26,7 +26,7 @@ export async function generateMetadata({
     };
   }
 
-  const eventUrl = `/event/${eventId}`;
+  const eventUrl = `/evento/${eventId}`;
   const eventTitle = `${event.titulo} — ${event.quando}`;
   const eventDescription = `${event.descricaoRapida} Local: ${event.onde}. Investimento: ${event.investimento}.`;
 
