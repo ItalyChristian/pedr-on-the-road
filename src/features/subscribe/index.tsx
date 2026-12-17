@@ -11,8 +11,7 @@ export const Subscribe = () => {
     <Section.Root id="subscribe" backgroundColor="green">
       <Section.Title text="Quer garantir sua vaga?" txtColor="white" />
       <Section.Description
-        text="Preencha o formulário de inscrição ou fale diretamente com a família
-        Pedron pelo WhatsApp. Respondemos em até 24h."
+        text="Preencha o formulário de inscrição ou fale diretamente com o Pedron por aí pelo WhatsApp. Respondemos em até 24h."
       />
 
       <div className={buttonsContainer}>
