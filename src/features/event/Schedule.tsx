@@ -5,7 +5,7 @@ interface Props {
   schedule: DaySchedule[];
 }
 
-export function Programacao({ schedule }: Props) {
+export function Schedule({ schedule }: Props) {
   return (
     <section className={styles.sectionProgramacao} id="programacao">
       <div className={styles.container}>

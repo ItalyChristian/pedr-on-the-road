@@ -98,7 +98,6 @@ export const events: Record<string, EventDetails> = {
       monthYear: "Dez 2026",
       vacancies: "Vagas limitadas",
     },
-    schedule: [],
   },
   "rota-do-lago": {
     id: 3,
@@ -122,7 +121,6 @@ export const events: Record<string, EventDetails> = {
       monthYear: "Jan 2027",
       vacancies: "Últimas vagas",
     },
-    schedule: [],
   },
   "festival-da-estrada": {
     id: 4,
@@ -146,7 +144,6 @@ export const events: Record<string, EventDetails> = {
       monthYear: "Fev 2027",
       vacancies: "Inscrições abertas",
     },
-    schedule: [],
   },
 };
 

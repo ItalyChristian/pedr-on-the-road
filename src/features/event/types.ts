@@ -27,7 +27,7 @@ export interface EventDetails {
     nome: string;
     parceiro?: string;
   };
-  schedule: DaySchedule[];
+  schedule?: DaySchedule[];
   card: {
     location: string;
     description: string;

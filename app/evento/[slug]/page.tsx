@@ -1,10 +1,7 @@
-import {
-  events,
-  getEventBySlug,
-} from "@/src/features/event/data-events";
+import { events, getEventBySlug } from "@/src/features/event/data-events";
 import { EventHero } from "@/src/features/event/EventHero";
 import { OrgBar } from "@/src/features/event/OrgBar";
-import { Programacao } from "@/src/features/event/Schedule";
+import { Schedule } from "@/src/features/event/Schedule";
 import { Footer } from "@/src/layout/components/Footer";
 import { Header } from "@/src/layout/components/Header";
 import data from "@/src/layout/components/Header/data.json";
@@ -82,7 +79,7 @@ export default async function EventPage({ params }: EventPageProps) {
       <main>
         <EventHero event={event} />
         <OrgBar organizacao={event.organizacao} />
-        <Programacao schedule={event.schedule} />
+        {event.schedule && <Schedule schedule={event.schedule} />}
       </main>
       <Footer />
     </>
