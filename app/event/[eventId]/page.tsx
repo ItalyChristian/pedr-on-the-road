@@ -5,13 +5,63 @@ import { Programacao } from "@/src/features/event/Schedule";
 import { Footer } from "@/src/layout/components/Footer";
 import { Header } from "@/src/layout/components/Header";
 import data from "@/src/layout/components/Header/data.json";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-export default async function EventPage({
-  params,
-}: {
+interface EventPageProps {
   params: Promise<{ eventId: string }>;
-}) {
+}
+
+export async function generateMetadata({
+  params,
+}: EventPageProps): Promise<Metadata> {
+  const { eventId } = await params;
+  const event = getEventById(eventId);
+
+  if (!event) {
+    return {
+      title: "Evento não encontrado",
+      description: "O evento que você procura não existe ou foi removido.",
+      robots: { index: false, follow: false },
+    };
+  }
+
+  const eventUrl = `/event/${eventId}`;
+  const eventTitle = `${event.titulo} — ${event.quando}`;
+  const eventDescription = `${event.descricaoRapida} Local: ${event.onde}. Investimento: ${event.investimento}.`;
+
+  return {
+    title: eventTitle,
+    description: eventDescription,
+    alternates: {
+      canonical: eventUrl,
+    },
+    openGraph: {
+      type: "article",
+      locale: "pt_BR",
+      url: eventUrl,
+      siteName: "Pedron por aí",
+      title: eventTitle,
+      description: eventDescription,
+      images: [
+        {
+          url: event.imagemUrl,
+          width: 1200,
+          height: 630,
+          alt: event.imagemAlt,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: eventTitle,
+      description: eventDescription,
+      images: [event.imagemUrl],
+    },
+  };
+}
+
+export default async function EventPage({ params }: EventPageProps) {
   const { eventId } = await params;
   const event = getEventById(eventId);
 
@@ -22,9 +72,11 @@ export default async function EventPage({
   return (
     <>
       <Header links={data.menuAttributes} />
-      <EventHero event={event} />
-      <OrgBar organizacao={event.organizacao} />
-      <Programacao schedule={event.schedule} />
+      <main>
+        <EventHero event={event} />
+        <OrgBar organizacao={event.organizacao} />
+        <Programacao schedule={event.schedule} />
+      </main>
       <Footer />
     </>
   );
