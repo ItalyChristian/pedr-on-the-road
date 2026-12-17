@@ -20,6 +20,7 @@ export interface EventDetails {
   onde: string;
   investimento: string;
   imagemUrl: string;
+  imagemAlt: string;
   whatsappUrl: string;
   organizacao: {
     nome: string;

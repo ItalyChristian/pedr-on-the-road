@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { FaTicket, FaWhatsapp } from "react-icons/fa6";
 import { ImCalendar } from "react-icons/im";
 import { MdLocationPin } from "react-icons/md";
@@ -65,10 +66,16 @@ export function EventHero({ event }: Props) {
           </div>
         </div>
 
-        <div
-          className={styles.heroImageWrapper}
-          style={{ backgroundImage: `url('${event.imagemUrl}')` }}
-        />
+        <div className={styles.heroImageWrapper}>
+          <Image
+            src={event.imagemUrl}
+            alt={event.imagemAlt}
+            fill
+            priority
+            sizes="(max-width: 900px) 100vw, 50vw"
+            className={styles.heroImage}
+          />
+        </div>
       </div>
     </section>
   );

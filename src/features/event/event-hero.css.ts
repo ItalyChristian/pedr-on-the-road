@@ -187,20 +187,23 @@ export const btnOutline = style([
 export const heroImageWrapper = style({
   height: "100%",
   minHeight: 400,
+  position: "relative",
 
   overflow: "hidden",
   boxShadow: "0 10px 30px rgba(0,0,0,0.1)",
-  backgroundSize: "cover",
-  backgroundPosition: "center",
+
   border: "8px solid #fff",
-  borderRadius: "24px 24px 0 0",
-  borderBottom: "none",
+  borderRadius: 24,
+
   "@media": {
     "(max-width: 900px)": {
       minHeight: 300,
-      borderRadius: 24,
-      borderBottom: "8px solid #fff",
       marginBottom: 24,
     },
   },
+});
+
+export const heroImage = style({
+  objectFit: "cover",
+  objectPosition: "center",
 });

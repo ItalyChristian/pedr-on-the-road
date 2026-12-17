@@ -10,9 +10,10 @@ export const events: Record<string, EventDetails> = {
     quando: "06, 07 e 08 de Novembro",
     onde: "Espaço Nova Estância - Campo Largo, PR",
     investimento: "R$ 240 por casal (Jantar Dançante Incluso)",
-    imagemUrl:
-      "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=1000&q=80",
+    imagemUrl: "/images/camp1.avif",
     whatsappUrl: "https://wa.me/5541996257276",
+    imagemAlt:
+      "Motorhome estacionado em área de camping arborizada durante o 1º Encontro de Motorhome em Campo Largo",
     organizacao: {
       nome: "Pedron the Road",
       parceiro: "Brilho do Sol",
