@@ -1,0 +1,23 @@
+{
+  "title": "1º Encontro de Motorhome",
+  "shortDescription": "Venha viver três dias de muita estrada, cultura local e convivência inesquecível em Campo Largo.",
+  "badge": "Evento em Parceria",
+  "when": "06, 07 e 08 de Novembro",
+  "where": "Espaço Nova Estância - Campo Largo, PR",
+  "investment": "R$ 240 por casal (Jantar Dançante Incluso)",
+  "imageUrl": "/images/camp1.avif",
+  "whatsappUrl": "https://wa.me/5541996257276",
+  "imageAlt": "Motorhome estacionado em área de camping arborizada durante o 1º Encontro de Motorhome em Campo Largo",
+  "organization": {
+    "name": "Pedron the Road",
+    "partner": "Brilho do Sol"
+  },
+  "card": {
+    "location": "Campo Largo • 3 dias",
+    "description": "Três dias de estrada, cultura local e convivência inesquecível em Campo Largo.",
+    "day": "06",
+    "monthYear": "Nov 2026",
+    "vacancies": "Inscrições abertas"
+  },
+  "schedule": []
+}
