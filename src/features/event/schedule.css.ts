@@ -1,3 +1,4 @@
+import { colors } from "@/src/shared/styles/colors.css";
 import { style } from "@vanilla-extract/css";
 
 export const sectionProgramacao = style({
@@ -16,7 +17,7 @@ export const tituloSecao = style({
 });
 
 export const eyebrow = style({
-  color: "#c1663f",
+  color: colors.terracota,
   fontFamily: "'Montserrat', sans-serif",
   fontSize: ".75rem",
   fontWeight: 700,
@@ -27,7 +28,7 @@ export const eyebrow = style({
 });
 
 export const titulo = style({
-  color: "#2a3f35",
+  color: colors.darkGreen,
   fontFamily: "'Montserrat', sans-serif",
   fontWeight: 800,
   fontSize: "2.2rem",
@@ -37,7 +38,7 @@ export const linha = style({
   width: 70,
   height: 4,
 
-  background: "#c1663f",
+  background: colors.terracota,
   margin: "5px auto 0",
   borderRadius: 2,
 });
@@ -106,7 +107,7 @@ export const diaNumero = style({
   fontFamily: "'Montserrat', sans-serif",
   fontWeight: 800,
   fontSize: "1.8rem",
-  color: "#2a3f35",
+  color: colors.darkGreen,
   lineHeight: 1,
 });
 
@@ -116,18 +117,21 @@ export const diaSemana = style({
   fontSize: ".75rem",
   textTransform: "uppercase",
   letterSpacing: ".1em",
-  color: "#c1663f",
+  color: colors.terracota,
 });
 
 export const diaMarcador = style({
   width: 16,
   height: 16,
-  borderRadius: "50%",
-  background: "#c1663f",
-  border: "4px solid #fff",
   flexShrink: 0,
-  zIndex: 1,
   position: "relative",
+
+  border: "4px solid #fff",
+  borderRadius: "50%",
+  background: colors.terracota,
+
+  zIndex: 1,
+
   "@media": {
     "(max-width: 900px)": {
       position: "absolute",
@@ -138,10 +142,11 @@ export const diaMarcador = style({
 });
 
 export const diaTitulo = style({
+  color: colors.darkGreen,
   fontFamily: "'Montserrat', sans-serif",
   fontWeight: 700,
   fontSize: "1.2rem",
-  color: "#2a3f35",
+
   "@media": {
     "(max-width: 900px)": {
       paddingLeft: 40,
@@ -152,6 +157,7 @@ export const diaTitulo = style({
 export const atividadesLista = style({
   listStyle: "none",
   paddingLeft: 144,
+
   "@media": {
     "(max-width: 900px)": {
       paddingLeft: 40,
@@ -174,15 +180,16 @@ export const atividade = style({
 });
 
 export const atividadeHora = style({
-  fontFamily: "'Montserrat', sans-serif",
-  fontWeight: 700,
-  color: "#c1663f",
   width: 50,
   flexShrink: 0,
+
+  color: colors.terracota,
+  fontFamily: "'Montserrat', sans-serif",
+  fontWeight: 700,
 });
 
 export const atividadeDesc = style({
-  color: "#444",
+  color: colors.graffiti,
 });
 
 export const avisoAtividade = style({
@@ -190,9 +197,9 @@ export const avisoAtividade = style({
   padding: 16,
 
   fontSize: ".9rem",
-  color: "#2a3f35",
+  color: colors.darkGreen,
   background: "rgba(193, 102, 63, 0.08)",
-  borderLeft: "4px solid #c1663f",
+  borderLeft: `4px solid  ${colors.smokeyGrey}`,
   borderRadius: 4,
 });
 
@@ -201,7 +208,7 @@ export const avisoSimples = style({
   marginTop: 8,
   paddingLeft: "0.2rem",
 
-  color: "#6b6b6b",
+  color: colors.smokeyGrey,
   background: "transparent",
-  borderLeftColor: "#6b6b6b",
+  borderLeftColor: colors.smokeyGrey,
 });

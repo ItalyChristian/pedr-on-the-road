@@ -1,3 +1,4 @@
+import { colors } from "@/src/shared/styles/colors.css";
 import { style } from "@vanilla-extract/css";
 
 export const heroEditorial = style({
@@ -45,7 +46,7 @@ export const eventBadge = style({
   fontSize: ".8rem",
   letterSpacing: ".1em",
   textTransform: "uppercase",
-  background: "#c1663f",
+  background: colors.terracota,
 
   borderRadius: 50,
 });
@@ -104,7 +105,7 @@ export const metaIcon = style({
 
   backgroundColor: "#fff",
   borderRadius: "50%",
-  color: "#c1663f",
+
   flexShrink: 0,
   boxShadow: "0 2px 8px rgba(0,0,0,0.05)",
 });
@@ -157,7 +158,7 @@ export const btnWhatsapp = style([
   btn,
   {
     background: "#25D366",
-    color: "#fff",
+    color: "black",
     boxShadow: "0 4px 14px rgba(37, 211, 102, 0.3)",
     selectors: {
       "&:hover": {

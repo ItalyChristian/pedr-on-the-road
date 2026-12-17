@@ -1,5 +1,6 @@
 import { Skeleton } from "@/src/shared/components/Skeleton";
 import * as styles from "@/src/shared/components/Skeleton/styles.css";
+import { colors } from "@/src/shared/styles/colors.css";
 
 export default function EventLoading() {
   return (
@@ -7,7 +8,9 @@ export default function EventLoading() {
       <span className={styles.srOnly}>Carregando página do evento…</span>
 
       {/* Header */}
-      <header style={{ background: "#2a3f35", padding: "0 24px", height: 74 }}>
+      <header
+        style={{ background: colors.darkGreen, padding: "0 24px", height: 74 }}
+      >
         <div
           style={{
             maxWidth: 1100,
@@ -18,8 +21,16 @@ export default function EventLoading() {
             justifyContent: "space-between",
           }}
         >
-          <Skeleton width={160} height={24} style={{ background: "#3d5a4c" }} />
-          <Skeleton width={140} height={14} style={{ background: "#3d5a4c" }} />
+          <Skeleton
+            width={160}
+            height={24}
+            style={{ background: colors.green }}
+          />
+          <Skeleton
+            width={140}
+            height={14}
+            style={{ background: colors.green }}
+          />
         </div>
       </header>
 
@@ -47,7 +58,7 @@ export default function EventLoading() {
               width={150}
               height={28}
               variant="pill"
-              style={{ background: "#c1663f", opacity: 0.6 }}
+              style={{ background: colors.terracota, opacity: 0.6 }}
             />
             <Skeleton width="90%" height={52} />
             <Skeleton width="70%" height={52} />
@@ -171,7 +182,7 @@ export default function EventLoading() {
                     width={16}
                     height={16}
                     variant="circle"
-                    style={{ background: "#c1663f", opacity: 0.6 }}
+                    style={{ background: colors.terracota, opacity: 0.6 }}
                   />
                   <Skeleton width="45%" height={22} />
                 </div>

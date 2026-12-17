@@ -26,6 +26,7 @@ export function Programacao({ schedule }: Props) {
                 <div className={styles.diaMarcador} />
                 <div className={styles.diaTitulo}>{dia.titulo}</div>
               </div>
+
               <ul className={styles.atividadesLista}>
                 {dia.activities.map((atv, idx) =>
                   atv.aviso ? (

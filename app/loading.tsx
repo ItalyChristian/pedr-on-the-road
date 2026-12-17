@@ -1,6 +1,7 @@
 import { DefaultHeaderSkeleton } from "@/src/layout/components/DefaultHeaderSkeleton";
 import { Skeleton } from "@/src/shared/components/Skeleton";
 import * as styles from "@/src/shared/components/Skeleton/styles.css";
+import { colors } from "@/src/shared/styles/colors.css";
 
 export default function HomeLoading() {
   return (
@@ -12,7 +13,7 @@ export default function HomeLoading() {
       {/* Hero skeleton */}
       <section
         style={{
-          background: "#2a3f35",
+          background: colors.darkGreen,
           padding: "110px 24px",
           display: "flex",
           flexDirection: "column",
@@ -23,30 +24,30 @@ export default function HomeLoading() {
         <Skeleton
           width="min(80%, 700px)"
           height={44}
-          style={{ background: "#3d5a4c" }}
+          style={{ background: colors.green }}
         />
         <Skeleton
           width="min(60%, 520px)"
           height={20}
-          style={{ background: "#3d5a4c" }}
+          style={{ background: colors.green }}
         />
         <Skeleton
           width="min(50%, 420px)"
           height={20}
-          style={{ background: "#3d5a4c" }}
+          style={{ background: colors.green }}
         />
         <div style={{ display: "flex", gap: 12, marginTop: 16 }}>
           <Skeleton
             width={190}
             height={48}
             variant="pill"
-            style={{ background: "#c1663f", opacity: 0.6 }}
+            style={{ background: colors.terracota, opacity: 0.6 }}
           />
           <Skeleton
             width={190}
             height={48}
             variant="pill"
-            style={{ background: "#3d5a4c" }}
+            style={{ background: colors.green }}
           />
         </div>
       </section>
@@ -114,7 +115,7 @@ export default function HomeLoading() {
       {/* Faixa CTA */}
       <section
         style={{
-          background: "#3d5a4c",
+          background: colors.green,
           padding: "64px 24px",
           display: "flex",
           flexDirection: "column",
@@ -125,18 +126,18 @@ export default function HomeLoading() {
         <Skeleton
           width="min(70%, 480px)"
           height={30}
-          style={{ background: "#2a3f35" }}
+          style={{ background: colors.darkGreen }}
         />
         <Skeleton
           width="min(60%, 400px)"
           height={16}
-          style={{ background: "#2a3f35" }}
+          style={{ background: colors.darkGreen }}
         />
         <Skeleton
           width={180}
           height={48}
           variant="pill"
-          style={{ background: "#c1663f", opacity: 0.6 }}
+          style={{ background: colors.terracota, opacity: 0.6 }}
         />
       </section>
 
