@@ -54,7 +54,7 @@ export const events: Record<string, EventDetails> = {
         titulo: "Encerramento",
         activities: [
           { hora: "08h00", desc: "Café da manhã comunitário;" },
-          { hora: "09h30", desc: "Activity interativa surpresa;" },
+          { hora: "09h30", desc: "Atividade interativa surpresa;" },
           { hora: "12h30", desc: "Almoço comunitário;" },
           {
             hora: "",

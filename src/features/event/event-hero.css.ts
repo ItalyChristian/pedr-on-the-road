@@ -3,16 +3,18 @@ import { style } from "@vanilla-extract/css";
 export const heroEditorial = style({
   backgroundColor: "#f4efe6",
   borderBottom: "1px solid #e6ddcf",
-  padding: "60px 24px 0",
+  padding: "120px 24px 50px",
 });
 
 export const heroGrid = style({
   maxWidth: 1100,
-  margin: "0 auto",
+
   display: "grid",
   gridTemplateColumns: "1fr 1fr",
   gap: 48,
   alignItems: "center",
+  margin: "0 auto",
+
   "@media": {
     "(max-width: 900px)": {
       gridTemplateColumns: "1fr",
@@ -23,6 +25,7 @@ export const heroGrid = style({
 
 export const heroContent = style({
   paddingBottom: 60,
+
   "@media": {
     "(max-width: 900px)": {
       paddingBottom: 0,
@@ -33,26 +36,30 @@ export const heroContent = style({
 
 export const eventBadge = style({
   display: "inline-block",
-  background: "#c1663f",
+  padding: "6px 1rem",
+  marginBottom: 20,
+
   color: "#fff",
   fontFamily: "'Montserrat', sans-serif",
   fontWeight: 700,
   fontSize: ".8rem",
   letterSpacing: ".1em",
   textTransform: "uppercase",
-  padding: "6px 16px",
+  background: "#c1663f",
+
   borderRadius: 50,
-  marginBottom: 20,
 });
 
 export const titulo = style({
+  color: "#2a3f35",
   fontFamily: "'Montserrat', sans-serif",
   fontWeight: 900,
   fontSize: "2.8rem",
   lineHeight: 1.1,
-  color: "#2a3f35",
-  marginBottom: 16,
   textTransform: "uppercase",
+
+  marginBottom: 16,
+
   "@media": {
     "(max-width: 900px)": {
       fontSize: "2rem",
@@ -61,8 +68,9 @@ export const titulo = style({
 });
 
 export const descricao = style({
-  fontSize: "1.1rem",
   color: "#555",
+  fontSize: "1.1rem",
+
   marginBottom: 32,
 });
 
@@ -70,6 +78,7 @@ export const eventMeta = style({
   display: "flex",
   flexDirection: "column",
   gap: 16,
+
   marginBottom: 40,
   "@media": {
     "(max-width: 900px)": {
@@ -86,11 +95,13 @@ export const metaItem = style({
 });
 
 export const metaIcon = style({
+  width: 40,
+  height: 40,
+
   display: "flex",
   alignItems: "center",
   justifyContent: "center",
-  width: 40,
-  height: 40,
+
   backgroundColor: "#fff",
   borderRadius: "50%",
   color: "#c1663f",
@@ -100,8 +111,9 @@ export const metaIcon = style({
 
 export const metaTextStrong = style({
   display: "block",
-  fontFamily: "'Montserrat', sans-serif",
+
   color: "#2a3f35",
+  fontFamily: "'Montserrat', sans-serif",
   fontSize: ".9rem",
   textTransform: "uppercase",
   letterSpacing: "0.05em",
@@ -128,13 +140,15 @@ export const btn = style({
   justifyContent: "center",
   gap: 8,
   padding: "14px 28px",
-  borderRadius: 50,
+
   fontFamily: "'Montserrat', sans-serif",
   fontWeight: 600,
   fontSize: ".95rem",
   textDecoration: "none",
-  transition: "transform .2s, background-color .2s",
+
   border: "none",
+  borderRadius: 50,
+  transition: "transform .2s, background-color .2s",
   cursor: "pointer",
 });
 
@@ -172,12 +186,13 @@ export const btnOutline = style([
 export const heroImageWrapper = style({
   height: "100%",
   minHeight: 400,
-  borderRadius: "24px 24px 0 0",
+
   overflow: "hidden",
   boxShadow: "0 10px 30px rgba(0,0,0,0.1)",
   backgroundSize: "cover",
   backgroundPosition: "center",
   border: "8px solid #fff",
+  borderRadius: "24px 24px 0 0",
   borderBottom: "none",
   "@media": {
     "(max-width: 900px)": {

@@ -14,9 +14,7 @@ export function OrgBar({ organizacao }: Props) {
             Organização
             <br />e Realização
           </div>
-          <div className={styles.orgLogoText}>
-            Pedr<span className={styles.orgLogoOn}>on</span> the Road
-          </div>
+          <div className={styles.orgLogoText}>Pedron por aí</div>
         </div>
 
         {organizacao.parceiro && (
