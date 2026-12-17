@@ -1,0 +1,71 @@
+import { style } from "@vanilla-extract/css";
+
+export const orgBar = style({
+  backgroundColor: "#fff",
+  borderBottom: "1px solid #e6ddcf",
+  padding: 24,
+});
+
+export const orgBarContainer = style({
+  maxWidth: 1100,
+  margin: "0 auto",
+  display: "flex",
+  alignItems: "center",
+  justifyContent: "space-between",
+  gap: 24,
+  flexWrap: "wrap",
+  "@media": {
+    "(max-width: 900px)": {
+      flexDirection: "column",
+      justifyContent: "center",
+      textAlign: "center",
+    },
+  },
+});
+
+export const orgItem = style({
+  display: "flex",
+  alignItems: "center",
+  gap: 16,
+  "@media": {
+    "(max-width: 900px)": {
+      flexDirection: "column",
+      gap: 8,
+    },
+  },
+});
+
+export const orgLabel = style({
+  fontSize: ".75rem",
+  fontFamily: "'Montserrat', sans-serif",
+  fontWeight: 700,
+  textTransform: "uppercase",
+  letterSpacing: ".1em",
+  color: "#6b6b6b",
+  textAlign: "right",
+  lineHeight: 1.2,
+  "@media": {
+    "(max-width: 900px)": {
+      textAlign: "center",
+    },
+  },
+});
+
+export const orgLogoText = style({
+  fontFamily: "'Montserrat', sans-serif",
+  fontWeight: 800,
+  fontSize: "1.2rem",
+  color: "#2a3f35",
+});
+
+export const orgLogoOn = style({
+  color: "#c1663f",
+});
+
+export const orgParceiro = style({
+  fontFamily: "Georgia, serif",
+  fontStyle: "italic",
+  fontWeight: "bold",
+  fontSize: "1.3rem",
+  color: "#b8860b",
+});
