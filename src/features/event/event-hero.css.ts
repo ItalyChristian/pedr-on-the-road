@@ -82,7 +82,7 @@ export const eventMeta = style({
   marginBottom: 40,
   "@media": {
     "(max-width: 900px)": {
-      alignItems: "center",
+      textAlign: "left",
     },
   },
 });
@@ -127,6 +127,7 @@ export const heroCta = style({
   display: "flex",
   gap: 16,
   flexWrap: "wrap",
+
   "@media": {
     "(max-width: 900px)": {
       justifyContent: "center",

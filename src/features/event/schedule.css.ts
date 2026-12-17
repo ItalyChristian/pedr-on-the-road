@@ -1,7 +1,7 @@
 import { style } from "@vanilla-extract/css";
 
 export const sectionProgramacao = style({
-  padding: "80px 24px",
+  padding: "50px 24px",
   background: "#fff",
 });
 
@@ -16,27 +16,29 @@ export const tituloSecao = style({
 });
 
 export const eyebrow = style({
+  color: "#c1663f",
   fontFamily: "'Montserrat', sans-serif",
   fontSize: ".75rem",
   fontWeight: 700,
   letterSpacing: ".18em",
   textTransform: "uppercase",
-  color: "#c1663f",
-  marginBottom: 10,
+
+  marginBottom: 2,
 });
 
 export const titulo = style({
+  color: "#2a3f35",
   fontFamily: "'Montserrat', sans-serif",
   fontWeight: 800,
   fontSize: "2.2rem",
-  color: "#2a3f35",
 });
 
 export const linha = style({
   width: 70,
   height: 4,
+
   background: "#c1663f",
-  margin: "16px auto 0",
+  margin: "5px auto 0",
   borderRadius: 2,
 });
 
@@ -186,17 +188,20 @@ export const atividadeDesc = style({
 export const avisoAtividade = style({
   marginTop: 16,
   padding: 16,
+
+  fontSize: ".9rem",
+  color: "#2a3f35",
   background: "rgba(193, 102, 63, 0.08)",
   borderLeft: "4px solid #c1663f",
   borderRadius: 4,
-  fontSize: ".9rem",
-  color: "#2a3f35",
 });
 
 export const avisoSimples = style({
-  background: "transparent",
-  borderLeftColor: "#6b6b6b",
-  color: "#6b6b6b",
   padding: 0,
   marginTop: 8,
+  paddingLeft: "0.2rem",
+
+  color: "#6b6b6b",
+  background: "transparent",
+  borderLeftColor: "#6b6b6b",
 });
