@@ -1,9 +1,10 @@
 import type { EventDetails } from "./types";
 
 export const events: Record<string, EventDetails> = {
-  "1": {
+  "primeiro-encontro-de-motorhome-campo-largo-parana": {
     id: 1,
     titulo: "1º Encontro de Motorhome",
+    slug: "primeiro-encontro-de-motorhome-campo-largo-parana",
     descricaoRapida:
       "Venha viver três dias de muita estrada, cultura local e convivência inesquecível em Campo Largo.",
     badge: "Evento em Parceria",
@@ -17,6 +18,14 @@ export const events: Record<string, EventDetails> = {
     organizacao: {
       nome: "Pedron the Road",
       parceiro: "Brilho do Sol",
+    },
+    card: {
+      location: "Campo Largo • 3 dias",
+      description:
+        "Três dias de estrada, cultura local e convivência inesquecível em Campo Largo.",
+      day: "06",
+      monthYear: "Nov 2026",
+      vacancies: "Inscrições abertas",
     },
     schedule: [
       {
@@ -67,8 +76,80 @@ export const events: Record<string, EventDetails> = {
       },
     ],
   },
+  "expotrade-motorhome": {
+    id: 2,
+    titulo: "Expotrade Motorhome",
+    slug: "expotrade-motorhome",
+    descricaoRapida:
+      "O maior encontro da região: exposição de veículos, oficinas e feira de acessórios.",
+    badge: "Próximo Evento",
+    quando: "12 de Dezembro",
+    onde: "Serra Azul",
+    investimento: "Consulte os valores",
+    imagemUrl: "/images/camp1.avif",
+    whatsappUrl: "https://wa.me/5541996257276",
+    imagemAlt: "Motorhomes reunidos no Expotrade Motorhome",
+    organizacao: { nome: "Pedron the Road" },
+    card: {
+      location: "Serra Azul • 3 dias",
+      description:
+        "O maior encontro da região: exposição de veículos, oficinas e feira de acessórios.",
+      day: "12",
+      monthYear: "Dez 2026",
+      vacancies: "Vagas limitadas",
+    },
+    schedule: [],
+  },
+  "rota-do-lago": {
+    id: 3,
+    titulo: "Rota do Lago",
+    slug: "rota-do-lago",
+    descricaoRapida:
+      "Pôr do sol à beira do lago, música ao vivo e roda de conversa entre viajantes.",
+    badge: "Próximo Evento",
+    quando: "24 de Janeiro",
+    onde: "Lagoa Bonita",
+    investimento: "Consulte os valores",
+    imagemUrl: "/images/camp2.avif",
+    whatsappUrl: "https://wa.me/5541996257276",
+    imagemAlt: "Motorhomes reunidos à beira da Lagoa Bonita",
+    organizacao: { nome: "Pedron the Road" },
+    card: {
+      location: "Lagoa Bonita • 2 dias",
+      description:
+        "Pôr do sol à beira do lago, música ao vivo e roda de conversa entre viajantes.",
+      day: "24",
+      monthYear: "Jan 2027",
+      vacancies: "Últimas vagas",
+    },
+    schedule: [],
+  },
+  "festival-da-estrada": {
+    id: 4,
+    titulo: "Festival da Estrada",
+    slug: "festival-da-estrada",
+    descricaoRapida:
+      "Trilhas, fogueira e muita troca de experiências entre mais de 40 motorhomes.",
+    badge: "Próximo Evento",
+    quando: "08 de Fevereiro",
+    onde: "Vale Verde",
+    investimento: "Consulte os valores",
+    imagemUrl: "/images/camp1.avif",
+    whatsappUrl: "https://wa.me/5541996257276",
+    imagemAlt: "Motorhomes reunidos no Festival da Estrada",
+    organizacao: { nome: "Pedron the Road" },
+    card: {
+      location: "Vale Verde • 4 dias",
+      description:
+        "Trilhas, fogueira e muita troca de experiências entre mais de 40 motorhomes.",
+      day: "08",
+      monthYear: "Fev 2027",
+      vacancies: "Inscrições abertas",
+    },
+    schedule: [],
+  },
 };
 
-export function getEventById(id: string): EventDetails | undefined {
-  return events[id];
+export function getEventBySlug(slug: string): EventDetails | undefined {
+  return events[slug];
 }

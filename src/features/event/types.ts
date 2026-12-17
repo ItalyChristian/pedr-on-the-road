@@ -14,6 +14,7 @@ export interface DaySchedule {
 export interface EventDetails {
   id: number;
   titulo: string;
+  slug: string;
   descricaoRapida: string;
   badge: string;
   quando: string;
@@ -27,4 +28,11 @@ export interface EventDetails {
     parceiro?: string;
   };
   schedule: DaySchedule[];
+  card: {
+    location: string;
+    description: string;
+    day: string;
+    monthYear: string;
+    vacancies: string;
+  };
 }
