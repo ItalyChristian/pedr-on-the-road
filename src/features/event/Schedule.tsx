@@ -16,32 +16,34 @@ export function Schedule({ schedule }: Props) {
         </div>
 
         <div className={styles.timeline}>
-          {schedule.map((dia) => (
-            <div key={dia.data} className={styles.diaProgramacao}>
+          {schedule.map((day) => (
+            <div key={day.date} className={styles.diaProgramacao}>
               <div className={styles.diaHeader}>
                 <div className={styles.diaData}>
-                  <div className={styles.diaNumero}>{dia.data}</div>
-                  <div className={styles.diaSemana}>{dia.diaSemana}</div>
+                  <div className={styles.diaNumero}>{day.date}</div>
+                  <div className={styles.diaSemana}>{day.weekDay}</div>
                 </div>
                 <div className={styles.diaMarcador} />
-                <div className={styles.diaTitulo}>{dia.titulo}</div>
+                <div className={styles.diaTitulo}>{day.title}</div>
               </div>
 
               <ul className={styles.atividadesLista}>
-                {dia.activities.map((atv, idx) =>
-                  atv.aviso ? (
+                {day.activities.map((activity, idx) =>
+                  activity.notice ? (
                     <li
                       key={idx}
                       className={`${styles.avisoAtividade} ${
-                        atv.desc === "" ? styles.avisoSimples : ""
+                        activity.description === "" ? styles.avisoSimples : ""
                       }`}
                     >
-                      {atv.aviso}
+                      {activity.notice}
                     </li>
                   ) : (
                     <li key={idx} className={styles.atividade}>
-                      <span className={styles.atividadeHora}>{atv.hora}</span>
-                      <span className={styles.atividadeDesc}>{atv.desc}</span>
+                      <span className={styles.atividadeHora}>{activity.time}</span>
+                      <span className={styles.atividadeDesc}>
+                        {activity.description}
+                      </span>
                     </li>
                   ),
                 )}

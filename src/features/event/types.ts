@@ -1,31 +1,31 @@
 export interface Activity {
-  hora: string;
-  desc: string;
-  aviso?: string;
+  time: string;
+  description: string;
+  notice?: string;
 }
 
 export interface DaySchedule {
-  data: string; // "06/11"
-  diaSemana: string; // "Sexta-feira"
-  titulo: string;
+  date: string;
+  weekDay: string;
+  title: string;
   activities: Activity[];
 }
 
 export interface EventDetails {
-  id: number;
-  titulo: string;
+  id: string;
+  title: string;
   slug: string;
-  descricaoRapida: string;
+  shortDescription: string;
   badge: string;
-  quando: string;
-  onde: string;
-  investimento: string;
-  imagemUrl: string;
-  imagemAlt: string;
+  when: string;
+  where: string;
+  investment: string;
+  imageUrl: string;
+  imageAlt: string;
   whatsappUrl: string;
-  organizacao: {
-    nome: string;
-    parceiro?: string;
+  organization: {
+    name: string;
+    partner?: string;
   };
   schedule?: DaySchedule[];
   card: {
