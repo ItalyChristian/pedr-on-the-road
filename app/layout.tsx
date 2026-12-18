@@ -70,9 +70,9 @@ export default function RootLayout({
         />
       </head>
 
-      <Theme>
-        <body>{children}</body>
-      </Theme>
+      <body>
+        <Theme>{children}</Theme>
+      </body>
     </html>
   );
 }
