@@ -24,7 +24,7 @@ export function OrgBar({ organization }: Props) {
               <br />
               especial de
             </div>
-            <div className={styles.orgParceiro}>{organization.partner}</div>
+            <div className={styles.orgPartner}>{organization.partner}</div>
           </div>
         )}
       </div>

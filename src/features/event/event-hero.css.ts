@@ -75,55 +75,6 @@ export const descricao = style({
   marginBottom: 32,
 });
 
-export const eventMeta = style({
-  display: "flex",
-  flexDirection: "column",
-  gap: 16,
-
-  marginBottom: 40,
-  "@media": {
-    "(max-width: 900px)": {
-      textAlign: "left",
-    },
-  },
-});
-
-export const metaItem = style({
-  display: "flex",
-  alignItems: "center",
-  gap: 12,
-  fontSize: ".95rem",
-});
-
-export const metaIcon = style({
-  width: 40,
-  height: 40,
-
-  display: "flex",
-  alignItems: "center",
-  justifyContent: "center",
-
-  backgroundColor: "#fff",
-  borderRadius: "50%",
-
-  flexShrink: 0,
-  boxShadow: "0 2px 8px rgba(0,0,0,0.05)",
-});
-
-export const metaTextStrong = style({
-  display: "block",
-
-  color: "#2a3f35",
-  fontFamily: "'Montserrat', sans-serif",
-  fontSize: ".9rem",
-  textTransform: "uppercase",
-  letterSpacing: "0.05em",
-});
-
-export const metaTextSpan = style({
-  color: "#6b6b6b",
-});
-
 export const heroCta = style({
   display: "flex",
   gap: 16,

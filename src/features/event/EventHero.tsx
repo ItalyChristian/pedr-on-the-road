@@ -1,8 +1,7 @@
 import Image from "next/image";
-import { FaTicket, FaWhatsapp } from "react-icons/fa6";
-import { ImCalendar } from "react-icons/im";
-import { MdLocationPin } from "react-icons/md";
+import { FaWhatsapp } from "react-icons/fa6";
 import * as styles from "./event-hero.css";
+import { EventInfo } from "./EventInfo";
 import type { EventDetails } from "./types";
 
 interface Props {
@@ -18,37 +17,11 @@ export function EventHero({ event }: Props) {
           <h1 className={styles.titulo}>{event.title}</h1>
           <p className={styles.descricao}>{event.shortDescription}</p>
 
-          <div className={styles.eventMeta}>
-            <div className={styles.metaItem}>
-              <div className={styles.metaIcon}>
-                <ImCalendar />
-              </div>
-              <div>
-                <strong className={styles.metaTextStrong}>Quando</strong>
-                <span className={styles.metaTextSpan}>{event.when}</span>
-              </div>
-            </div>
-            <div className={styles.metaItem}>
-              <div className={styles.metaIcon}>
-                <MdLocationPin />
-              </div>
-              <div>
-                <strong className={styles.metaTextStrong}>Onde</strong>
-                <span className={styles.metaTextSpan}>{event.where}</span>
-              </div>
-            </div>
-            <div className={styles.metaItem}>
-              <div className={styles.metaIcon}>
-                <FaTicket />
-              </div>
-              <div>
-                <strong className={styles.metaTextStrong}>Investimento</strong>
-                <span className={styles.metaTextSpan}>
-                  {event.investment}
-                </span>
-              </div>
-            </div>
-          </div>
+          <EventInfo
+            when={event.when}
+            where={event.where}
+            investment={event.investment}
+          />
 
           <div className={styles.heroCta}>
             <a

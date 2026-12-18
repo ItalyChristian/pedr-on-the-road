@@ -7,27 +7,27 @@ interface Props {
 
 export function Schedule({ schedule }: Props) {
   return (
-    <section className={styles.sectionProgramacao} id="programacao">
+    <section className={styles.sectionSchedule} id="programacao">
       <div className={styles.container}>
-        <div className={styles.tituloSecao}>
+        <div className={styles.sectionTitle}>
           <div className={styles.eyebrow}>Confira os detalhes</div>
-          <h2 className={styles.titulo}>Programação</h2>
-          <div className={styles.linha} />
+          <h2 className={styles.title}>Programação</h2>
+          <div className={styles.underline} />
         </div>
 
         <div className={styles.timeline}>
           {schedule.map((day) => (
-            <div key={day.date} className={styles.diaProgramacao}>
-              <div className={styles.diaHeader}>
-                <div className={styles.diaData}>
-                  <div className={styles.diaNumero}>{day.date}</div>
-                  <div className={styles.diaSemana}>{day.weekDay}</div>
+            <div key={day.date} className={styles.daySchedule}>
+              <div className={styles.dayHeader}>
+                <div className={styles.dayDate}>
+                  <div className={styles.dayNumber}>{day.date}</div>
+                  <div className={styles.dayWeek}>{day.weekDay}</div>
                 </div>
-                <div className={styles.diaMarcador} />
-                <div className={styles.diaTitulo}>{day.title}</div>
+                <div className={styles.dayMarker} />
+                <div className={styles.dayTitle}>{day.title}</div>
               </div>
 
-              <ul className={styles.atividadesLista}>
+              <ul className={styles.activitiesList}>
                 {day.activities.map((activity, idx) =>
                   activity.notice ? (
                     <li
@@ -40,8 +40,10 @@ export function Schedule({ schedule }: Props) {
                     </li>
                   ) : (
                     <li key={idx} className={styles.atividade}>
-                      <span className={styles.atividadeHora}>{activity.time}</span>
-                      <span className={styles.atividadeDesc}>
+                      <span className={styles.activityHour}>
+                        {activity.time}
+                      </span>
+                      <span className={styles.activityDescription}>
                         {activity.description}
                       </span>
                     </li>
