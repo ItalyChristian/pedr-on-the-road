@@ -1,5 +1,5 @@
+import { events } from "@/src/features/event/loadEvents";
 import type { MetadataRoute } from "next";
-import { events } from "@/src/features/event/data-events";
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??

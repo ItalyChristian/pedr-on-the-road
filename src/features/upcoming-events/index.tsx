@@ -1,7 +1,7 @@
+import { events } from "@/src/features/event/loadEvents";
 import { Section } from "@/src/shared/components/Section";
 import { EventCard } from "./Card";
 import { grid } from "./styles.css";
-import { events } from "@/src/features/event/data-events";
 
 export const UpcomingEvents = () => {
   return (
