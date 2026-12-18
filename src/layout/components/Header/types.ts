@@ -8,7 +8,7 @@ export type HeaderLinkProps = {
 };
 
 export type HeaderProps = {
-  links: HeaderLinkProps[];
+  isMain: boolean;
 };
 
 export type HeaderMobileProps = {

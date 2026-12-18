@@ -1,12 +1,12 @@
 import Link from "next/link";
+import data from "./data.json";
 import { HeaderMobile } from "./HeaderMobile";
 import { MobileMenuButton } from "./MobileMenuButton";
 import * as styles from "./styles.css";
 import type { HeaderProps } from "./types";
 
-export const Header = ({ links }: HeaderProps) => {
-  const homeLabel =
-    links.length === 0 ? "Voltar para a página inicial" : "Início";
+export const Header = ({ isMain }: HeaderProps) => {
+  const homeLabel = isMain === true ? "Início" : "Voltar para a página inicial";
 
   return (
     <header className={styles.container}>
@@ -23,25 +23,30 @@ export const Header = ({ links }: HeaderProps) => {
         </Link>
 
         <div className={styles.navContainer}>
-          <Link href="/" className={styles.navLink}>
-            {homeLabel}
+          <Link href="/" className={styles.navLink} aria-current="page">
+            {!isMain && "←"} {homeLabel}
           </Link>
-          {links.map((link) => (
-            <Link
-              key={link.id}
-              href={link.link}
-              className={styles.navLink}
-              target={link.newTab ? "_blank" : "_self"}
-              rel={link.newTab ? "noopener noreferrer" : undefined}
-            >
-              {link.children}
-            </Link>
-          ))}
+
+          {isMain === true ? (
+            <>
+              {data.menuAttributes.map((link, index) => (
+                <Link
+                  key={link.id}
+                  href={link.link}
+                  className={styles.navLink}
+                  target={link.newTab ? "_blank" : "_self"}
+                  rel={link.newTab ? "noopener noreferrer" : undefined}
+                >
+                  {link.children}
+                </Link>
+              ))}
+            </>
+          ) : null}
         </div>
       </nav>
 
       {/* Nav mobile */}
-      <HeaderMobile links={links} />
+      <HeaderMobile links={data.menuAttributes} />
     </header>
   );
 };

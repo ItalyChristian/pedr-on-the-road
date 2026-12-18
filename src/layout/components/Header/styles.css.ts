@@ -69,6 +69,9 @@ export const navContainer = style({
 });
 
 export const navLink = style({
+  display: "inline-flex",
+  gap: "0.2rem",
+
   color: colors.platinum,
   fontFamily: typography.body,
   fontWeight: 600,

@@ -1,5 +1,5 @@
+import { events, getEventBySlug } from "@/src/features/event/data-events";
 import { EventHero } from "@/src/features/event/EventHero";
-import { events, getEventBySlug } from "@/src/features/event/loadEvents";
 import { OrgBar } from "@/src/features/event/OrgBar";
 import { Schedule } from "@/src/features/event/Schedule";
 import { Footer } from "@/src/layout/components/Footer";
@@ -74,7 +74,7 @@ export default async function EventPage({ params }: EventPageProps) {
 
   return (
     <>
-      <Header links={[]} />
+      <Header isMain={false} />
       <main>
         <EventHero event={event} />
         <OrgBar organization={event.organization} />
