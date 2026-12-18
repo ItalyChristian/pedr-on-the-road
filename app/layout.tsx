@@ -1,4 +1,5 @@
 import { siteUrl } from "@/src/shared/utils/constants";
+import { Theme } from "@radix-ui/themes";
 import type { Metadata } from "next";
 import { Inter, Montserrat } from "next/font/google";
 import "../src/shared/styles/globals.css";
@@ -68,7 +69,10 @@ export default function RootLayout({
           fetchPriority="high"
         />
       </head>
-      <body>{children}</body>
+
+      <Theme>
+        <body>{children}</body>
+      </Theme>
     </html>
   );
 }

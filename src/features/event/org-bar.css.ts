@@ -1,3 +1,5 @@
+import { colors } from "@/src/shared/styles/colors.css";
+import { typography } from "@/src/shared/styles/typography";
 import { style } from "@vanilla-extract/css";
 
 export const orgBar = style({
@@ -37,7 +39,7 @@ export const orgItem = style({
 
 export const orgLabel = style({
   fontSize: ".75rem",
-  fontFamily: "'Montserrat', sans-serif",
+  fontFamily: typography.title,
   fontWeight: 700,
   textTransform: "uppercase",
   letterSpacing: ".1em",
@@ -52,10 +54,10 @@ export const orgLabel = style({
 });
 
 export const orgLogoText = style({
-  fontFamily: "'Montserrat', sans-serif",
+  fontFamily: typography.title,
   fontWeight: 800,
   fontSize: "1.2rem",
-  color: "#2a3f35",
+  color: colors.darkGreen,
 });
 
 export const orgPartner = style({

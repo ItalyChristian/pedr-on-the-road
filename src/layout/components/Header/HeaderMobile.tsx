@@ -1,5 +1,6 @@
 "use client";
 
+import { colors } from "@/src/shared/styles/colors.css";
 import { ArrowLeft, X } from "lucide-react";
 import Link from "next/link";
 import {
@@ -32,7 +33,7 @@ export const HeaderMobile = ({ links }: HeaderMobileProps) => {
         popoverTarget="mobile-menu"
         popoverTargetAction="hide"
       >
-        <X className={icon} aria-hidden="true" stroke="#2a3f35" />
+        <X className={icon} aria-hidden="true" stroke={colors.darkGreen} />
       </button>
 
       <Link

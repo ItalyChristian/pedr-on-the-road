@@ -1,4 +1,5 @@
-import { style } from '@vanilla-extract/css';
+import { colors } from "@/src/shared/styles/colors.css";
+import { style } from "@vanilla-extract/css";
 
 export const eventMeta = style({
   display: "flex",
@@ -28,7 +29,7 @@ export const metaIcon = style({
   alignItems: "center",
   justifyContent: "center",
 
-  backgroundColor: "#fff",
+  backgroundColor: "white",
   borderRadius: "50%",
 
   flexShrink: 0,
@@ -38,7 +39,7 @@ export const metaIcon = style({
 export const metaTextStrong = style({
   display: "block",
 
-  color: "#2a3f35",
+  color: colors.darkGreen,
   fontFamily: "'Montserrat', sans-serif",
   fontSize: ".9rem",
   textTransform: "uppercase",

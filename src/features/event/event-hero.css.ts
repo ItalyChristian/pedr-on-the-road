@@ -2,7 +2,7 @@ import { colors } from "@/src/shared/styles/colors.css";
 import { style } from "@vanilla-extract/css";
 
 export const heroEditorial = style({
-  backgroundColor: "#f4efe6",
+  backgroundColor: colors.linen,
   borderBottom: "1px solid #e6ddcf",
   padding: "120px 24px 50px",
 });
@@ -52,7 +52,7 @@ export const eventBadge = style({
 });
 
 export const titulo = style({
-  color: "#2a3f35",
+  color: colors.darkGreen,
   fontFamily: "'Montserrat', sans-serif",
   fontWeight: 900,
   fontSize: "2.8rem",
