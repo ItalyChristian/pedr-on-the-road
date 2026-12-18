@@ -29,9 +29,10 @@ export function EventHero({ event }: Props) {
 
           <div className={styles.heroCta}>
             <a
-              href={event.whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+              // href={event.whatsappUrl}
+              // target="_blank"
+              // rel="noopener noreferrer"
+              href="/inscricao"
               className={linkButtonGreen}
               style={{ gap: "0.2rem" }}
             >

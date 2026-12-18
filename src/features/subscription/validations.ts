@@ -1,0 +1,29 @@
+import { z } from "zod";
+
+export const registrationSchema = z.object({
+  name: z.string().trim().min(3, "Nome deve ter pelo menos 3 caracteres"),
+  whatsapp: z.string().trim().min(10, "WhatsApp inválido").max(15),
+  email: z.string().email("E-mail inválido").optional().or(z.literal("")),
+  eventId: z.string().min(1, "Selecione um evento"),
+  peopleAmount: z.enum(["1", "2", "3"], {
+    message: "Selecione a quantidade de pessoas",
+  }),
+});
+
+export type RegistrationFormValues = z.infer<typeof registrationSchema>;
+
+export const paymentSchema = z.object({
+  receipt: z
+    .instanceof(File, { message: "Envie o comprovante de pagamento" })
+    .refine(
+      (file) => file.size <= 5 * 1024 * 1024,
+      "O arquivo deve ter no máximo 5MB",
+    )
+    .refine(
+      (file) => ["image/jpeg", "image/png", "image/webp"].includes(file.type),
+      "Formato inválido. Envie JPG, PNG ou WebP",
+    ),
+  observation: z.string().optional(),
+});
+
+export type PaymentFormValues = z.infer<typeof paymentSchema>;
