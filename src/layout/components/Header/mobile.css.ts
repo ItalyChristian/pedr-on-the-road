@@ -91,6 +91,19 @@ export const navLinkMobile = style({
   },
 });
 
+export const mobileLogoLink = style({
+  color: colors.darkGreen,
+  fontFamily: typography.title,
+  fontWeight: 800,
+  fontSize: "1.35rem",
+  letterSpacing: "-0.02em",
+  lineHeight: 1,
+  textDecoration: "none",
+  position: "absolute",
+  top: "1.75rem",
+  left: "1.5rem",
+});
+
 export const icon = style({
   width: "1.75rem",
   height: "1.75rem",

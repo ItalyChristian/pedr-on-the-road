@@ -4,7 +4,6 @@ import { OrgBar } from "@/src/features/event/OrgBar";
 import { Schedule } from "@/src/features/event/Schedule";
 import { Footer } from "@/src/layout/components/Footer";
 import { Header } from "@/src/layout/components/Header";
-import data from "@/src/layout/components/Header/data.json";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
@@ -75,7 +74,7 @@ export default async function EventPage({ params }: EventPageProps) {
 
   return (
     <>
-      <Header links={data.menuAttributes} />
+      <Header links={[]} />
       <main>
         <EventHero event={event} />
         <OrgBar organization={event.organization} />
