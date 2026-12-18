@@ -1,4 +1,4 @@
-import { events } from "@/src/features/event/loadEvents";
+import { events } from "@/src/features/event/data-events";
 import { Section } from "@/src/shared/components/Section";
 import { EventCard } from "./Card";
 import { grid } from "./styles.css";

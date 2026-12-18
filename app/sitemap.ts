@@ -1,4 +1,4 @@
-import { events } from "@/src/features/event/loadEvents";
+import { events } from "@/src/features/event/data-events";
 import type { MetadataRoute } from "next";
 
 const siteUrl =

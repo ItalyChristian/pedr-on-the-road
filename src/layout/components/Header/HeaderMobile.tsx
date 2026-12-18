@@ -1,20 +1,20 @@
 "use client";
 
-import { X } from "lucide-react";
+import { ArrowLeft, X } from "lucide-react";
 import Link from "next/link";
 import {
   buttonClose,
   icon,
   menuMobileContainer,
-  navMobile,
-  navLinkMobile,
   mobileLogoLink,
+  navLinkMobile,
+  navMobile,
 } from "./mobile.css";
 import type { HeaderMobileProps } from "./types";
 
 export const HeaderMobile = ({ links }: HeaderMobileProps) => {
   const homeLabel =
-    links.length === 0 ? "Voltar para a página inicial" : "Início";
+    links.length === 0 ? "Início" : "Voltar para a página inicial";
 
   return (
     <div
@@ -47,12 +47,11 @@ export const HeaderMobile = ({ links }: HeaderMobileProps) => {
         <Link
           href="/"
           className={navLinkMobile}
-          onClick={() =>
-            document.getElementById("mobile-menu")?.hidePopover()
-          }
+          onClick={() => document.getElementById("mobile-menu")?.hidePopover()}
         >
-          {homeLabel}
+          {!homeLabel && <ArrowLeft />} {homeLabel}
         </Link>
+
         {links.map((link) => (
           <Link
             key={link.id}
