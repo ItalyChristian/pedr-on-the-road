@@ -1,6 +1,6 @@
 import {
   buttonsContainer,
-  linkButtonOutlined,
+  linkButtonOutlinedWhite,
   linkButtonTerracota,
 } from "@/src/shared/styles/components/link-button.css";
 import Link from "next/link";
@@ -23,7 +23,7 @@ export const Hero = () => {
             Ver próximos eventos
           </Link>
 
-          <Link className={linkButtonOutlined} href="#previous-events">
+          <Link className={linkButtonOutlinedWhite} href="#previous-events">
             Eventos realizados
           </Link>
         </div>

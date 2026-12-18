@@ -1,7 +1,7 @@
 import { Section } from "@/src/shared/components/Section";
 import {
   buttonsContainer,
-  linkButtonOutlined,
+  linkButtonOutlinedWhite,
   linkButtonTerracota,
 } from "@/src/shared/styles/components/link-button.css";
 import Link from "next/link";
@@ -10,9 +10,7 @@ export const Subscribe = () => {
   return (
     <Section.Root id="subscribe" backgroundColor="green">
       <Section.Title text="Quer garantir sua vaga?" txtColor="white" />
-      <Section.Description
-        text="Preencha o formulário de inscrição ou fale diretamente com o Pedron por aí pelo WhatsApp. Respondemos em até 24h."
-      />
+      <Section.Description text="Preencha o formulário de inscrição ou fale diretamente com o Pedron por aí pelo WhatsApp. Respondemos em até 24h." />
 
       <div className={buttonsContainer}>
         <Link href="#inscricao" className={linkButtonTerracota}>
@@ -20,7 +18,7 @@ export const Subscribe = () => {
         </Link>
 
         <a
-          className={linkButtonOutlined}
+          className={linkButtonOutlinedWhite}
           href="https://wa.me/55..."
           target="_blank"
           rel="noopener noreferrer"

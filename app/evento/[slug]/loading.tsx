@@ -99,7 +99,7 @@ export default function EventLoading() {
                 width={190}
                 height={48}
                 variant="pill"
-                style={{ background: "#25D366", opacity: 0.5 }}
+                style={{ background: colors.accentGreen, opacity: 0.5 }}
               />
               <Skeleton width={170} height={48} variant="pill" />
             </div>
