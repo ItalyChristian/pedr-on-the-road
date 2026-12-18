@@ -32,7 +32,7 @@ export const content = style({
 
   "@media": {
     [mediaQueries.smartphone]: {
-      display: "none",
+      display: "flex",
     },
     "(min-width: 769px) and (max-width: 1420px)": {
       maxWidth: "800px",
@@ -60,9 +60,18 @@ export const navContainer = style({
   display: "flex",
   alignItems: "center",
   gap: "2rem",
+
+  "@media": {
+    [mediaQueries.smartphone]: {
+      display: "none",
+    },
+  },
 });
 
 export const navLink = style({
+  display: "inline-flex",
+  gap: "0.2rem",
+
   color: colors.platinum,
   fontFamily: typography.body,
   fontWeight: 600,

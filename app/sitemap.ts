@@ -1,5 +1,5 @@
-import type { MetadataRoute } from "next";
 import { events } from "@/src/features/event/data-events";
+import type { MetadataRoute } from "next";
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??
@@ -18,8 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
         `${siteUrl}/images/pedron.avif`,
       ],
     },
-    ...Object.keys(events).map((slug) => ({
-      url: `${siteUrl}/evento/${slug}`,
+    ...events.map((event) => ({
+      url: `${siteUrl}/evento/${event.slug}`,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),

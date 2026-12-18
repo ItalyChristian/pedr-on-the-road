@@ -4,7 +4,6 @@ import { OrgBar } from "@/src/features/event/OrgBar";
 import { Schedule } from "@/src/features/event/Schedule";
 import { Footer } from "@/src/layout/components/Footer";
 import { Header } from "@/src/layout/components/Header";
-import data from "@/src/layout/components/Header/data.json";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
@@ -13,7 +12,7 @@ interface EventPageProps {
 }
 
 export function generateStaticParams() {
-  return Object.keys(events).map((slug) => ({ slug }));
+  return events.map((event) => ({ slug: event.slug }));
 }
 
 export async function generateMetadata({
@@ -31,8 +30,8 @@ export async function generateMetadata({
   }
 
   const eventUrl = `/evento/${slug}`;
-  const eventTitle = `${event.titulo} — ${event.quando}`;
-  const eventDescription = `${event.descricaoRapida} Local: ${event.onde}. Investimento: ${event.investimento}.`;
+  const eventTitle = `${event.title} — ${event.when}`;
+  const eventDescription = `${event.shortDescription} Local: ${event.where}. Investimento: ${event.investment}.`;
 
   return {
     title: eventTitle,
@@ -49,10 +48,10 @@ export async function generateMetadata({
       description: eventDescription,
       images: [
         {
-          url: event.imagemUrl,
+          url: event.imageUrl,
           width: 1200,
           height: 630,
-          alt: event.imagemAlt,
+          alt: event.imageAlt,
         },
       ],
     },
@@ -60,7 +59,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: eventTitle,
       description: eventDescription,
-      images: [event.imagemUrl],
+      images: [event.imageUrl],
     },
   };
 }
@@ -75,10 +74,10 @@ export default async function EventPage({ params }: EventPageProps) {
 
   return (
     <>
-      <Header links={data.menuAttributes} />
+      <Header isMain={false} />
       <main>
         <EventHero event={event} />
-        <OrgBar organizacao={event.organizacao} />
+        <OrgBar organization={event.organization} />
         {event.schedule && <Schedule schedule={event.schedule} />}
       </main>
       <Footer />

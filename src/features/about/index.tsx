@@ -26,10 +26,10 @@ export const About = () => {
           </h3>
 
           <p>
-            Há mais de 15 anos a família Silva percorre estradas em busca de
-            novos horizontes. O que começou como uma viagem de fim de semana se
-            transformou em um estilo de vida — e, mais tarde, em uma missão de
-            conectar pessoas.
+            Há mais de 15 anos o <strong>Pedron</strong> percorre estradas
+            <strong>por aí</strong> em busca de novos horizontes. O que começou
+            como uma viagem de fim de semana se transformou em um estilo de vida
+            — e, mais tarde, em uma missão de conectar pessoas.
           </p>
           <p>
             Cada encontro organizado nasce do carinho por essa comunidade de
