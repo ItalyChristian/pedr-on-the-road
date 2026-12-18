@@ -4,6 +4,19 @@ import { colors } from "../colors.css";
 import { flexCenter } from "../grid-system.css";
 import { typography } from "../typography";
 
+export const buttonsContainer = style([
+  flexCenter,
+  {
+    gap: "1rem",
+
+    "@media": {
+      [mediaQueries.smartphone]: {
+        flexDirection: "column",
+      },
+    },
+  },
+]);
+
 export const linkButton = style({
   display: "inline-flex",
   alignItems: "center",
@@ -32,7 +45,17 @@ export const linkButtonVariants = styleVariants({
       transform: "translateY(-2px)",
     },
   },
-  witheOutlined: {
+  green: {
+    backgroundColor: colors.accentGreen,
+    color: "black",
+
+    ":hover": {
+      backgroundColor: "#1EBE5D",
+      transform: "translateY(-2px)",
+    },
+  },
+
+  whiteOutlined: {
     border: "2px solid #fff",
     backgroundColor: "transparent",
 
@@ -42,26 +65,32 @@ export const linkButtonVariants = styleVariants({
       transform: "translateY(-2px)",
     },
   },
+  greenOutlined: {
+    border: `2px solid ${colors.darkGreen}`,
+    backgroundColor: "transparent",
+    color: colors.darkGreen,
+
+    ":hover": {
+      color: "white",
+      backgroundColor: colors.darkGreen,
+      transform: "translateY(-2px)",
+    },
+  },
 });
 
 export const linkButtonTerracota = style([
   linkButton,
   linkButtonVariants.terracota,
 ]);
-export const linkButtonOutlined = style([
+
+export const linkButtonGreen = style([linkButton, linkButtonVariants.green]);
+
+export const linkButtonOutlinedWhite = style([
   linkButton,
-  linkButtonVariants.witheOutlined,
+  linkButtonVariants.whiteOutlined,
 ]);
 
-export const buttonsContainer = style([
-  flexCenter,
-  {
-    gap: "1rem",
-
-    "@media": {
-      [mediaQueries.smartphone]: {
-        flexDirection: "column",
-      },
-    },
-  },
+export const linkButtonOutlinedGreen = style([
+  linkButton,
+  linkButtonVariants.greenOutlined,
 ]);

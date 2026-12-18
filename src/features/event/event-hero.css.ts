@@ -87,55 +87,6 @@ export const heroCta = style({
   },
 });
 
-export const btn = style({
-  display: "inline-flex",
-  alignItems: "center",
-  justifyContent: "center",
-  gap: 8,
-  padding: "14px 28px",
-
-  fontFamily: "'Montserrat', sans-serif",
-  fontWeight: 600,
-  fontSize: ".95rem",
-  textDecoration: "none",
-
-  border: "none",
-  borderRadius: 50,
-  transition: "transform .2s, background-color .2s",
-  cursor: "pointer",
-});
-
-export const btnWhatsapp = style([
-  btn,
-  {
-    background: "#25D366",
-    color: "black",
-    boxShadow: "0 4px 14px rgba(37, 211, 102, 0.3)",
-    selectors: {
-      "&:hover": {
-        background: "#1EBE5D",
-        transform: "translateY(-2px)",
-      },
-    },
-  },
-]);
-
-export const btnOutline = style([
-  btn,
-  {
-    background: "transparent",
-    color: "#2a3f35",
-    border: "2px solid #2a3f35",
-    selectors: {
-      "&:hover": {
-        background: "#2a3f35",
-        color: "#fff",
-        transform: "translateY(-2px)",
-      },
-    },
-  },
-]);
-
 export const heroImageWrapper = style({
   height: "100%",
   minHeight: 400,
