@@ -5,7 +5,8 @@ import * as styles from "./styles.css";
 import type { HeaderProps } from "./types";
 
 export const Header = ({ links }: HeaderProps) => {
-  if (links.length === 0) return null;
+  const homeLabel =
+    links.length === 0 ? "Voltar para a página inicial" : "Início";
 
   return (
     <header className={styles.container}>
@@ -22,14 +23,16 @@ export const Header = ({ links }: HeaderProps) => {
         </Link>
 
         <div className={styles.navContainer}>
-          {links.map((link, index) => (
+          <Link href="/" className={styles.navLink}>
+            {homeLabel}
+          </Link>
+          {links.map((link) => (
             <Link
               key={link.id}
               href={link.link}
               className={styles.navLink}
               target={link.newTab ? "_blank" : "_self"}
               rel={link.newTab ? "noopener noreferrer" : undefined}
-              aria-current={index === 0 ? "page" : undefined}
             >
               {link.children}
             </Link>

@@ -8,10 +8,14 @@ import {
   menuMobileContainer,
   navMobile,
   navLinkMobile,
+  mobileLogoLink,
 } from "./mobile.css";
 import type { HeaderMobileProps } from "./types";
 
 export const HeaderMobile = ({ links }: HeaderMobileProps) => {
+  const homeLabel =
+    links.length === 0 ? "Voltar para a página inicial" : "Início";
+
   return (
     <div
       id="mobile-menu"
@@ -31,7 +35,24 @@ export const HeaderMobile = ({ links }: HeaderMobileProps) => {
         <X className={icon} aria-hidden="true" stroke="#2a3f35" />
       </button>
 
+      <Link
+        href="/"
+        className={mobileLogoLink}
+        aria-label="Pedron por aí — página inicial"
+      >
+        Pedron por aí
+      </Link>
+
       <nav className={navMobile} aria-label="Navegação mobile">
+        <Link
+          href="/"
+          className={navLinkMobile}
+          onClick={() =>
+            document.getElementById("mobile-menu")?.hidePopover()
+          }
+        >
+          {homeLabel}
+        </Link>
         {links.map((link) => (
           <Link
             key={link.id}

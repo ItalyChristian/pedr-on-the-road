@@ -1,15 +1,14 @@
 {
   "menuAttributes": [
-    { "id": 1, "children": "Início", "link": "/", "newTab": false },
     {
-      "id": 2,
+      "id": 1,
       "children": "Próximos Eventos",
       "link": "#upcoming-events",
       "newTab": false
     },
-    { "id": 3, "children": "Sobre Nós", "link": "#about", "newTab": false },
+    { "id": 2, "children": "Sobre Nós", "link": "#about", "newTab": false },
     {
-      "id": 4,
+      "id": 3,
       "children": "Eventos Realizados",
       "link": "#previous-events",
       "newTab": false
