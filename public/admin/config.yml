@@ -1,0 +1,77 @@
+backend:
+  name: github
+  repo: ItalyChristian/pedr-on-the-road
+  branch: main
+
+media_folder: "public/images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  # ===== Próximos Eventos =====
+  - name: "upcoming-events"
+    label: "Próximos Eventos"
+    folder: "content/upcoming-events"
+    create: true
+    slug: "{{slug}}"
+    extension: "json"
+    format: "json"
+    fields:
+      - { label: "ID", name: "id", widget: "string" }
+      - { label: "Título", name: "title", widget: "string" }
+      - { label: "Descrição curta", name: "shortDescription", widget: "text" }
+      - { label: "Selo", name: "badge", widget: "string" }
+      - { label: "Quando", name: "when", widget: "string" }
+      - { label: "Onde", name: "where", widget: "string" }
+      - { label: "Investimento", name: "investment", widget: "string" }
+      - { label: "Imagem", name: "imageUrl", widget: "image" }
+      - { label: "Texto alternativo da imagem", name: "imageAlt", widget: "string" }
+      - { label: "Link do WhatsApp", name: "whatsappUrl", widget: "string" }
+      - label: "Organização"
+        name: "organization"
+        widget: "object"
+        fields:
+          - { label: "Nome", name: "name", widget: "string" }
+          - { label: "Parceiro", name: "partner", widget: "string", required: false }
+      - label: "Card"
+        name: "card"
+        widget: "object"
+        fields:
+          - { label: "Local", name: "location", widget: "string" }
+          - { label: "Descrição", name: "description", widget: "text" }
+          - { label: "Dia", name: "day", widget: "string" }
+          - { label: "Mês/Ano", name: "monthYear", widget: "string" }
+          - { label: "Vagas", name: "vacancies", widget: "string" }
+      - label: "Programação"
+        name: "schedule"
+        widget: "list"
+        required: false
+        fields:
+          - { label: "Data", name: "date", widget: "string" }
+          - { label: "Dia da semana", name: "weekDay", widget: "string" }
+          - { label: "Título", name: "title", widget: "string" }
+          - label: "Atividades"
+            name: "activities"
+            widget: "list"
+            fields:
+              - { label: "Hora", name: "time", widget: "string", required: false }
+              - { label: "Descrição", name: "description", widget: "text", required: false }
+              - { label: "Aviso", name: "notice", widget: "text", required: false }
+
+  # ===== Galeria / Eventos Realizados =====
+  - name: "gallery"
+    label: "Eventos Realizados"
+    folder: "content/gallery"
+    create: true
+    slug: "{{slug}}"
+    extension: "json"
+    format: "json"
+    fields:
+      - { label: "Título do Evento", name: "title", widget: "string" }
+      - { label: "Data", name: "date", widget: "string" }
+      - { label: "Imagem", name: "imageUrl", widget: "image" }
+      - {
+          label: "Link (opcional)",
+          name: "href",
+          widget: "string",
+          required: false,
+        }

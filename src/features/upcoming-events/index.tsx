@@ -1,6 +1,6 @@
+import { events } from "@/src/features/event/data-events";
 import { Section } from "@/src/shared/components/Section";
 import { EventCard } from "./Card";
-import { events } from "@/src/features/event/data-events";
 import { grid } from "./styles.css";
 
 export const UpcomingEvents = () => {
@@ -13,15 +13,15 @@ export const UpcomingEvents = () => {
       />
 
       <div className={grid}>
-        {Object.values(events).map((event) => (
+        {events.map((event) => (
           <EventCard
             key={event.slug}
-            title={event.titulo}
+            title={event.title}
             location={event.card.location}
             description={event.card.description}
             day={event.card.day}
             monthYear={event.card.monthYear}
-            imageUrl={event.imagemUrl}
+            imageUrl={event.imageUrl}
             href={`/evento/${event.slug}`}
             vacancies={event.card.vacancies}
           />

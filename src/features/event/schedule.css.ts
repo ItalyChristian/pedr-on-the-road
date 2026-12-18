@@ -1,7 +1,7 @@
 import { colors } from "@/src/shared/styles/colors.css";
 import { style } from "@vanilla-extract/css";
 
-export const sectionProgramacao = style({
+export const sectionSchedule = style({
   padding: "50px 24px",
   background: "#fff",
 });
@@ -11,7 +11,7 @@ export const container = style({
   margin: "0 auto",
 });
 
-export const tituloSecao = style({
+export const sectionTitle = style({
   textAlign: "center",
   marginBottom: 56,
 });
@@ -27,14 +27,14 @@ export const eyebrow = style({
   marginBottom: 2,
 });
 
-export const titulo = style({
+export const title = style({
   color: colors.darkGreen,
   fontFamily: "'Montserrat', sans-serif",
   fontWeight: 800,
   fontSize: "2.2rem",
 });
 
-export const linha = style({
+export const underline = style({
   width: 70,
   height: 4,
 
@@ -69,12 +69,12 @@ export const timeline = style({
   },
 });
 
-export const diaProgramacao = style({
+export const daySchedule = style({
   position: "relative",
   marginBottom: 48,
 });
 
-export const diaHeader = style({
+export const dayHeader = style({
   display: "flex",
   alignItems: "center",
   gap: 24,
@@ -88,7 +88,7 @@ export const diaHeader = style({
   },
 });
 
-export const diaData = style({
+export const dayDate = style({
   width: 90,
   textAlign: "right",
   flexShrink: 0,
@@ -103,7 +103,7 @@ export const diaData = style({
   },
 });
 
-export const diaNumero = style({
+export const dayNumber = style({
   fontFamily: "'Montserrat', sans-serif",
   fontWeight: 800,
   fontSize: "1.8rem",
@@ -111,7 +111,7 @@ export const diaNumero = style({
   lineHeight: 1,
 });
 
-export const diaSemana = style({
+export const dayWeek = style({
   fontFamily: "'Montserrat', sans-serif",
   fontWeight: 700,
   fontSize: ".75rem",
@@ -120,7 +120,7 @@ export const diaSemana = style({
   color: colors.terracota,
 });
 
-export const diaMarcador = style({
+export const dayMarker = style({
   width: 16,
   height: 16,
   flexShrink: 0,
@@ -141,7 +141,7 @@ export const diaMarcador = style({
   },
 });
 
-export const diaTitulo = style({
+export const dayTitle = style({
   color: colors.darkGreen,
   fontFamily: "'Montserrat', sans-serif",
   fontWeight: 700,
@@ -154,7 +154,7 @@ export const diaTitulo = style({
   },
 });
 
-export const atividadesLista = style({
+export const activitiesList = style({
   listStyle: "none",
   paddingLeft: 144,
 
@@ -179,7 +179,7 @@ export const atividade = style({
   },
 });
 
-export const atividadeHora = style({
+export const activityHour = style({
   width: 50,
   flexShrink: 0,
 
@@ -188,7 +188,7 @@ export const atividadeHora = style({
   fontWeight: 700,
 });
 
-export const atividadeDesc = style({
+export const activityDescription = style({
   color: colors.graffiti,
 });
 

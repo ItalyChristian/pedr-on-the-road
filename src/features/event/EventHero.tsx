@@ -1,8 +1,11 @@
+import {
+  linkButtonGreen,
+  linkButtonOutlinedGreen,
+} from "@/src/shared/styles/components/link-button.css";
 import Image from "next/image";
-import { FaTicket, FaWhatsapp } from "react-icons/fa6";
-import { ImCalendar } from "react-icons/im";
-import { MdLocationPin } from "react-icons/md";
+import { FaWhatsapp } from "react-icons/fa6";
 import * as styles from "./event-hero.css";
+import { EventInfo } from "./EventInfo";
 import type { EventDetails } from "./types";
 
 interface Props {
@@ -15,52 +18,27 @@ export function EventHero({ event }: Props) {
       <div className={styles.heroGrid}>
         <div className={styles.heroContent}>
           <div className={styles.eventBadge}>{event.badge}</div>
-          <h1 className={styles.titulo}>{event.titulo}</h1>
-          <p className={styles.descricao}>{event.descricaoRapida}</p>
+          <h1 className={styles.titulo}>{event.title}</h1>
+          <p className={styles.descricao}>{event.shortDescription}</p>
 
-          <div className={styles.eventMeta}>
-            <div className={styles.metaItem}>
-              <div className={styles.metaIcon}>
-                <ImCalendar />
-              </div>
-              <div>
-                <strong className={styles.metaTextStrong}>Quando</strong>
-                <span className={styles.metaTextSpan}>{event.quando}</span>
-              </div>
-            </div>
-            <div className={styles.metaItem}>
-              <div className={styles.metaIcon}>
-                <MdLocationPin />
-              </div>
-              <div>
-                <strong className={styles.metaTextStrong}>Onde</strong>
-                <span className={styles.metaTextSpan}>{event.onde}</span>
-              </div>
-            </div>
-            <div className={styles.metaItem}>
-              <div className={styles.metaIcon}>
-                <FaTicket />
-              </div>
-              <div>
-                <strong className={styles.metaTextStrong}>Investimento</strong>
-                <span className={styles.metaTextSpan}>
-                  {event.investimento}
-                </span>
-              </div>
-            </div>
-          </div>
+          <EventInfo
+            when={event.when}
+            where={event.where}
+            investment={event.investment}
+          />
 
           <div className={styles.heroCta}>
             <a
               href={event.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className={styles.btnWhatsapp}
+              className={linkButtonGreen}
+              style={{ gap: "0.2rem" }}
             >
               <FaWhatsapp />
               Fazer Inscrição
             </a>
-            <a href="#programacao" className={styles.btnOutline}>
+            <a href="#programacao" className={linkButtonOutlinedGreen}>
               Ver Programação
             </a>
           </div>
@@ -68,8 +46,8 @@ export function EventHero({ event }: Props) {
 
         <div className={styles.heroImageWrapper}>
           <Image
-            src={event.imagemUrl}
-            alt={event.imagemAlt}
+            src={event.imageUrl}
+            alt={event.imageAlt}
             fill
             priority
             sizes="(max-width: 900px) 100vw, 50vw"

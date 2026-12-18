@@ -58,7 +58,7 @@ export const orgLogoText = style({
   color: "#2a3f35",
 });
 
-export const orgParceiro = style({
+export const orgPartner = style({
   fontFamily: "Georgia, serif",
   fontStyle: "italic",
   fontWeight: "bold",
