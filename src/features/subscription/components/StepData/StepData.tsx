@@ -43,6 +43,7 @@ export function StepData({ form, onNext }: Props) {
                   className={formStyles.input}
                   placeholder="Ex.: Helena Pedron"
                   color={errors.name ? "red" : undefined}
+                  maxLength={60}
                 />
               )}
             />
@@ -65,6 +66,7 @@ export function StepData({ form, onNext }: Props) {
                     size="3"
                     radius="large"
                     color={errors.whatsapp ? "red" : undefined}
+                    maxLength={11}
                   />
                 )}
               />
@@ -86,6 +88,7 @@ export function StepData({ form, onNext }: Props) {
                     placeholder="helenalinda@email.com"
                     size="3"
                     radius="large"
+                    maxLength={35}
                   />
                 )}
               />
