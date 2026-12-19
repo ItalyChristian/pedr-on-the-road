@@ -1,3 +1,4 @@
+import { mediaQueries } from "@/src/shared/styles/breakpoints";
 import { colors } from "@/src/shared/styles/colors.css";
 import { style } from "@vanilla-extract/css";
 
@@ -59,7 +60,7 @@ export const timeline = style({
     },
   },
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       selectors: {
         "&::before": {
           left: 16,
@@ -80,7 +81,7 @@ export const dayHeader = style({
   gap: 24,
   marginBottom: 24,
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       flexDirection: "column",
       alignItems: "flex-start",
       gap: 12,
@@ -93,7 +94,7 @@ export const dayDate = style({
   textAlign: "right",
   flexShrink: 0,
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       textAlign: "left",
       display: "flex",
       alignItems: "baseline",
@@ -133,7 +134,7 @@ export const dayMarker = style({
   zIndex: 1,
 
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       position: "absolute",
       left: 9,
       top: 8,
@@ -148,7 +149,7 @@ export const dayTitle = style({
   fontSize: "1.2rem",
 
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       paddingLeft: 40,
     },
   },
@@ -159,7 +160,7 @@ export const activitiesList = style({
   paddingLeft: 144,
 
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       paddingLeft: 40,
       marginTop: 16,
     },
@@ -172,7 +173,7 @@ export const atividade = style({
   marginBottom: 14,
   fontSize: ".95rem",
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       flexDirection: "column",
       gap: 4,
     },

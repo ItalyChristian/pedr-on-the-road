@@ -1,3 +1,4 @@
+import { mediaQueries } from "@/src/shared/styles/breakpoints";
 import { colors } from "@/src/shared/styles/colors.css";
 import { style } from "@vanilla-extract/css";
 
@@ -8,7 +9,7 @@ export const eventMeta = style({
 
   marginBottom: 40,
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       textAlign: "left",
     },
   },
