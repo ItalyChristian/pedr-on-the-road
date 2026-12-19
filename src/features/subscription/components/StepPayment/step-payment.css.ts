@@ -88,21 +88,6 @@ export const alertBox = style({
   borderRadius: 8,
 });
 
-export const field = style({
-  display: "flex",
-  flexDirection: "column",
-  gap: 6,
-
-  marginBottom: 20,
-});
-
-export const label = style({
-  color: colors.darkGreen,
-  fontFamily: typography.title,
-  fontWeight: 600,
-  fontSize: ".85rem",
-});
-
 export const uploadBox = style({
   padding: 24,
 
@@ -120,9 +105,4 @@ export const uploadBox = style({
       background: "#fdf8f4",
     },
   },
-});
-
-export const error = style({
-  color: "#dc2626",
-  fontSize: ".8rem",
 });
