@@ -41,7 +41,7 @@ export function StepData({ form, onNext }: Props) {
                 <TextField.Root
                   {...field}
                   className={formStyles.input}
-                  placeholder="Ex.: Maria Silva"
+                  placeholder="Ex.: Helena Pedron"
                   color={errors.name ? "red" : undefined}
                 />
               )}
@@ -83,7 +83,7 @@ export function StepData({ form, onNext }: Props) {
                   <TextField.Root
                     {...field}
                     className={formStyles.input}
-                    placeholder="voce@email.com"
+                    placeholder="helenalinda@email.com"
                     size="3"
                     radius="large"
                   />
@@ -130,7 +130,7 @@ export function StepData({ form, onNext }: Props) {
                     onValueChange={field.onChange}
                   >
                     <Select.Trigger className={formStyles.selectTrigger} />
-                    <Select.Content>
+                    <Select.Content position="popper" sideOffset={6}>
                       <Select.Item value="1">1 pessoa — R$ 120</Select.Item>
                       <Select.Item value="2">
                         2 pessoas (casal) — R$ 240
