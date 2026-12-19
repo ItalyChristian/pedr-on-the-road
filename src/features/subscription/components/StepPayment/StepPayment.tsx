@@ -10,8 +10,8 @@ import { generate, qrSvg } from "@m4rquin/pix-brcode";
 import { Button, Flex, TextField } from "@radix-ui/themes";
 import { useMemo } from "react";
 import { Controller } from "react-hook-form";
-import { IoWarningOutline } from "react-icons/io5";
 import { PIX_CITY, PIX_KEY, PIX_NAME } from "../../constants";
+import { AlertBox } from "./AlertBox";
 import * as styles from "./step-payment.css";
 import type { usePaymentForm } from "./usePaymentForm";
 
@@ -48,6 +48,8 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
         Escaneie o QR Code abaixo ou use o Pix Copia e Cola para pagar.
       </p>
 
+      <AlertBox />
+
       {/* 2) QR Code: o SVG gerado entra aqui */}
       <div className={styles.qrWrapper}>
         <div dangerouslySetInnerHTML={{ __html: svg }} />
@@ -65,17 +67,6 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
         >
           Copiar código
         </Button>
-      </div>
-
-      <div className={styles.alertBox}>
-        <strong>
-          <IoWarningOutline /> Antes de pagar, confira:
-        </strong>
-        <p>
-          No app do seu banco, verifique se o nome do beneficiário é{" "}
-          <strong>Pedron the Road</strong>. Se não for, não confirme o
-          pagamento.
-        </p>
       </div>
 
       <form onSubmit={form.handleSubmit(onNext)}>
