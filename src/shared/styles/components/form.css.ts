@@ -102,18 +102,41 @@ export const uploadBox = style({
 
 export const selectTrigger = style({
   width: "100%",
-  padding: "12px 14px",
+  height: 48,
+  padding: "0 14px",
   border: "1.5px solid #dcd3c4",
   borderRadius: 10,
   fontFamily: typography.body,
   fontSize: ".95rem",
-  color: "#2b2b2b",
+  color: colors.graffiti,
   background: "#fff",
+  boxSizing: "border-box",
+  display: "flex",
+  alignItems: "center",
+  justifyContent: "space-between",
+  gap: 8,
   transition: "border-color .2s",
   selectors: {
     "&:focus": {
       outline: "none",
       borderColor: colors.terracota,
     },
+    "&:focus-visible": {
+      outline: "none",
+      borderColor: colors.terracota,
+    },
   },
+});
+
+globalStyle(`${selectTrigger} > span`, {
+  overflow: "hidden",
+  textOverflow: "ellipsis",
+  whiteSpace: "nowrap",
+  flex: 1,
+  textAlign: "left",
+});
+
+globalStyle(`${selectTrigger} svg`, {
+  flexShrink: 0,
+  color: colors.smokeyGrey,
 });
