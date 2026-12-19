@@ -29,25 +29,14 @@ export const qrWrapper = style({
   display: "flex",
   flexDirection: "column",
   alignItems: "center",
-  marginBottom: 24,
-});
+  justifyContent: "center",
 
-export const qrCode = style({
-  width: 240,
-  height: 240,
-
-  padding: 12,
-
-  background: "white",
-  border: "2px solid #e6ddcf",
-  borderRadius: 12,
+  marginBottom: "1rem",
 });
 
 export const qrHint = style({
   color: "#6b6b6b",
   fontSize: ".85rem",
-
-  marginTop: 8,
 });
 
 export const pixBox = style({
