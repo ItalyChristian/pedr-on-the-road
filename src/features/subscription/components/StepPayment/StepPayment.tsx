@@ -1,7 +1,11 @@
 "use client";
 
-import { colors } from "@/src/shared/styles/colors.css";
 import * as formStyles from "@/src/shared/styles/components/form.css";
+import {
+  buttonsContainer,
+  linkButtonOutlinedGreen,
+  linkButtonTerracota,
+} from "@/src/shared/styles/components/link-button.css";
 import { generate, qrSvg } from "@m4rquin/pix-brcode";
 import { Button, Flex, TextField } from "@radix-ui/themes";
 import { useMemo } from "react";
@@ -46,10 +50,7 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
 
       {/* 2) QR Code: o SVG gerado entra aqui */}
       <div className={styles.qrWrapper}>
-        <div
-          className={styles.qrCode}
-          dangerouslySetInnerHTML={{ __html: svg }}
-        />
+        <div dangerouslySetInnerHTML={{ __html: svg }} />
         <p className={styles.qrHint}>Escaneie com o app do seu banco</p>
       </div>
 
@@ -118,26 +119,19 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
             />
           </div>
 
-          <Flex gap="3">
+          <div className={buttonsContainer}>
             <Button
               type="button"
-              variant="soft"
               size="4"
-              radius="full"
               onClick={onBack}
-              style={{ flex: 1 }}
+              className={linkButtonOutlinedGreen}
             >
               ← Voltar
             </Button>
-            <Button
-              type="submit"
-              size="4"
-              radius="full"
-              style={{ flex: 1, background: colors.terracota }}
-            >
+            <Button type="submit" className={linkButtonTerracota} size="4">
               Enviar comprovante e finalizar →
             </Button>
-          </Flex>
+          </div>
         </Flex>
       </form>
     </div>
