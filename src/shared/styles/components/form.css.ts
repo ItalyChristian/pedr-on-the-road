@@ -1,4 +1,5 @@
 import { globalStyle, style } from "@vanilla-extract/css";
+import { mediaQueries } from "../breakpoints";
 import { colors } from "../colors.css";
 import { typography } from "../typography";
 
@@ -21,7 +22,7 @@ export const row = style({
   gridTemplateColumns: "1fr 1fr",
   gap: 16,
   "@media": {
-    "(max-width: 600px)": {
+    [mediaQueries.smartphone]: {
       gridTemplateColumns: "1fr",
     },
   },

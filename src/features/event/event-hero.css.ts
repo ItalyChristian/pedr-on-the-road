@@ -1,3 +1,4 @@
+import { mediaQueries } from "@/src/shared/styles/breakpoints";
 import { colors } from "@/src/shared/styles/colors.css";
 import { style } from "@vanilla-extract/css";
 
@@ -17,7 +18,7 @@ export const heroGrid = style({
   margin: "0 auto",
 
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       gridTemplateColumns: "1fr",
       gap: 32,
     },
@@ -28,7 +29,7 @@ export const heroContent = style({
   paddingBottom: 60,
 
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       paddingBottom: 0,
       textAlign: "center",
     },
@@ -62,7 +63,7 @@ export const titulo = style({
   marginBottom: 16,
 
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       fontSize: "2rem",
     },
   },
@@ -81,7 +82,7 @@ export const heroCta = style({
   flexWrap: "wrap",
 
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       justifyContent: "center",
     },
   },
@@ -99,7 +100,7 @@ export const heroImageWrapper = style({
   borderRadius: 24,
 
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       minHeight: 300,
       marginBottom: 24,
     },

@@ -1,3 +1,4 @@
+import { mediaQueries } from "@/src/shared/styles/breakpoints";
 import { colors } from "@/src/shared/styles/colors.css";
 import { typography } from "@/src/shared/styles/typography";
 import { style } from "@vanilla-extract/css";
@@ -17,7 +18,7 @@ export const orgBarContainer = style({
   gap: 24,
   flexWrap: "wrap",
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       flexDirection: "column",
       justifyContent: "center",
       textAlign: "center",
@@ -30,7 +31,7 @@ export const orgItem = style({
   alignItems: "center",
   gap: 16,
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       flexDirection: "column",
       gap: 8,
     },
@@ -47,7 +48,7 @@ export const orgLabel = style({
   textAlign: "right",
   lineHeight: 1.2,
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       textAlign: "center",
     },
   },
