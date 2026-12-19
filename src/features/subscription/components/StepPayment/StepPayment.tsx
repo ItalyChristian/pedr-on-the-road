@@ -1,6 +1,7 @@
 "use client";
 
 import { colors } from "@/src/shared/styles/colors.css";
+import * as formStyles from "@/src/shared/styles/components/form.css";
 import { generate, qrSvg } from "@m4rquin/pix-brcode";
 import { Button, Flex, TextField } from "@radix-ui/themes";
 import { useMemo } from "react";
@@ -78,8 +79,8 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
 
       <form onSubmit={form.handleSubmit(onNext)}>
         <Flex direction="column" gap="4">
-          <div className={styles.field}>
-            <label className={styles.label}>Envie o comprovante *</label>
+          <div className={formStyles.field}>
+            <label className={formStyles.label}>Envie o comprovante *</label>
             <Controller
               name="receipt"
               control={control}
@@ -95,14 +96,14 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
               )}
             />
             {errors.receipt && (
-              <span className={styles.error}>
+              <span className={formStyles.error}>
                 {errors.receipt.message as string}
               </span>
             )}
           </div>
 
-          <div className={styles.field}>
-            <label className={styles.label}>Observação (opcional)</label>
+          <div className={formStyles.field}>
+            <label className={formStyles.label}>Observação (opcional)</label>
             <Controller
               name="observation"
               control={control}

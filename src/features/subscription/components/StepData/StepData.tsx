@@ -1,7 +1,10 @@
 "use client";
 
-import { colors } from "@/src/shared/styles/colors.css";
 import * as formStyles from "@/src/shared/styles/components/form.css";
+import {
+  buttonsContainer,
+  linkButtonTerracota,
+} from "@/src/shared/styles/components/link-button.css";
 import { Button, Flex, Select, TextField } from "@radix-ui/themes";
 import { Controller } from "react-hook-form";
 import { RegistrationFormValues } from "../../validations";
@@ -37,9 +40,8 @@ export function StepData({ form, onNext }: Props) {
               render={({ field }) => (
                 <TextField.Root
                   {...field}
+                  className={formStyles.input}
                   placeholder="Ex.: Maria Silva"
-                  size="3"
-                  radius="large"
                   color={errors.name ? "red" : undefined}
                 />
               )}
@@ -58,6 +60,7 @@ export function StepData({ form, onNext }: Props) {
                 render={({ field }) => (
                   <TextField.Root
                     {...field}
+                    className={formStyles.input}
                     placeholder="(41) 99999-9999"
                     size="3"
                     radius="large"
@@ -79,6 +82,7 @@ export function StepData({ form, onNext }: Props) {
                 render={({ field }) => (
                   <TextField.Root
                     {...field}
+                    className={formStyles.input}
                     placeholder="voce@email.com"
                     size="3"
                     radius="large"
@@ -139,14 +143,16 @@ export function StepData({ form, onNext }: Props) {
             </div>
           </div>
 
-          <Button
-            type="submit"
-            size="4"
-            radius="full"
-            style={{ background: colors.terracota }}
-          >
-            Continuar para pagamento →
-          </Button>
+          <div className={buttonsContainer}>
+            <Button
+              type="submit"
+              size="4"
+              radius="full"
+              className={linkButtonTerracota}
+            >
+              Continuar para pagamento →
+            </Button>
+          </div>
         </Flex>
       </form>
     </div>
