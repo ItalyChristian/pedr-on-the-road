@@ -7,7 +7,9 @@ import {
   linkButtonTerracota,
 } from "@/src/shared/styles/components/link-button.css";
 import { Button, Flex, Select, TextField } from "@radix-ui/themes";
+import clsx from "clsx";
 import { Controller } from "react-hook-form";
+import { IMaskInput } from "react-imask";
 import { formatCurrency } from "../../formatCurrency";
 import { RegistrationFormValues } from "../../validations";
 import * as styles from "./step-data.css";
@@ -53,7 +55,6 @@ export function StepData({
                   {...field}
                   className={formStyles.input}
                   placeholder="Ex.: Helena Pedron"
-                  color={errors.name ? "red" : undefined}
                   maxLength={60}
                 />
               )}
@@ -70,14 +71,19 @@ export function StepData({
                 name="whatsapp"
                 control={control}
                 render={({ field }) => (
-                  <TextField.Root
-                    {...field}
-                    className={formStyles.input}
+                  <IMaskInput
+                    name={field.name}
+                    value={field.value}
+                    ref={field.ref}
+                    onBlur={field.onBlur}
+                    mask="(00) 00000-0000"
+                    type="tel"
+                    className={clsx(
+                      formStyles.input,
+                      errors.whatsapp && formStyles.inputError,
+                    )}
                     placeholder="(41) 99999-9999"
-                    size="3"
-                    radius="large"
-                    color={errors.whatsapp ? "red" : undefined}
-                    maxLength={11}
+                    onAccept={(value) => field.onChange(value)}
                   />
                 )}
               />
