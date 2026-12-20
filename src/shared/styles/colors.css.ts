@@ -15,6 +15,7 @@ export const colors = createGlobalTheme(":root", {
 
   accentGreen: "#25D366",
   red: "#dc2626",
+  blue: "#1e40af",
 });
 
 export type Colors = typeof colors;
