@@ -1,8 +1,12 @@
 import { z } from "zod";
 
 export const registrationSchema = z.object({
-  name: z.string().trim().min(3, "Nome deve ter pelo menos 3 caracteres"),
-  whatsapp: z.string().trim().min(10, "WhatsApp inválido"),
+  name: z
+    .string()
+    .trim()
+    .min(3, "Nome deve ter pelo menos 3 caracteres")
+    .max(60),
+  whatsapp: z.string().trim().min(10, "WhatsApp inválido").max(11),
   email: z.string().email("E-mail inválido").optional().or(z.literal("")),
   eventId: z.string().min(1, "Selecione um evento"),
   peopleAmount: z.enum(["1", "2", "3"], {
