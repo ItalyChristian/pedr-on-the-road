@@ -70,7 +70,7 @@ export const statusPill = style({
   gap: 8,
   padding: "8px 16px",
 
-  color: "#1e40af",
+  color: colors.blue,
   fontFamily: typography.title,
   fontWeight: 700,
   fontSize: ".8rem",
