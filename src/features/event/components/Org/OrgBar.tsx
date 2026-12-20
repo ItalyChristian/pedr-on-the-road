@@ -1,5 +1,5 @@
+import type { EventDetails } from "../../types";
 import * as styles from "./org-bar.css";
-import type { EventDetails } from "./types";
 
 interface Props {
   organization: EventDetails["organization"];
