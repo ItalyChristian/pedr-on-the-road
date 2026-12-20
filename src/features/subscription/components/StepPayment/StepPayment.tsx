@@ -1,0 +1,136 @@
+"use client";
+
+import * as formStyles from "@/src/shared/styles/components/form.css";
+import {
+  buttonsContainer,
+  linkButtonOutlinedGreen,
+  linkButtonTerracota,
+} from "@/src/shared/styles/components/link-button.css";
+import { generate, qrSvg } from "@m4rquin/pix-brcode";
+import { Button, Flex, TextField } from "@radix-ui/themes";
+import clsx from "clsx";
+import { useMemo } from "react";
+import { Controller } from "react-hook-form";
+import { PIX_CITY, PIX_KEY, PIX_NAME } from "../../constants";
+import { AlertBox } from "./AlertBox";
+import * as styles from "./step-payment.css";
+import type { usePaymentForm } from "./usePaymentForm";
+
+interface Props {
+  form: ReturnType<typeof usePaymentForm>;
+  onNext: () => void;
+  onBack: () => void;
+  amount: number;
+}
+
+export function StepPayment({ form, onNext, onBack, amount }: Props) {
+  const {
+    control,
+    formState: { errors },
+  } = form;
+
+  // 1) Gera o payload e o SVG uma vez por valor (useMemo)
+  const { payload, svg } = useMemo(() => {
+    const payload = generate({
+      key: PIX_KEY,
+      name: PIX_NAME,
+      city: PIX_CITY,
+      amount,
+      txid: `PEDRON${Date.now()}`,
+    });
+    const svg = qrSvg(payload, { size: 240, ecc: "M" });
+    return { payload, svg };
+  }, [amount]);
+
+  return (
+    <div className={styles.card}>
+      <h1 className={styles.title}>Pagamento via PIX</h1>
+      <p className={styles.sub}>
+        Escaneie o QR Code abaixo ou use o Pix Copia e Cola para pagar.
+      </p>
+
+      <AlertBox />
+
+      {/* 2) QR Code: o SVG gerado entra aqui */}
+      <div className={styles.qrWrapper}>
+        <div dangerouslySetInnerHTML={{ __html: svg }} />
+        <p className={styles.qrHint}>Escaneie com o app do seu banco</p>
+      </div>
+
+      {/* 3) Pix Copia e Cola: o payload entra aqui */}
+      <div className={styles.pixBox}>
+        <strong>Pix Copia e Cola</strong>
+        <code className={styles.pixCode}>{payload}</code>
+        <Button
+          variant="soft"
+          size="2"
+          onClick={() => navigator.clipboard.writeText(payload)}
+        >
+          Copiar código
+        </Button>
+      </div>
+
+      <form onSubmit={form.handleSubmit(onNext)}>
+        <Flex direction="column" gap="4">
+          <div className={formStyles.field}>
+            <label className={formStyles.label}>Envie o comprovante *</label>
+            <Controller
+              name="receipt"
+              control={control}
+              render={({ field }) => (
+                <label className={styles.uploadBox}>
+                  📤 Clique para enviar a imagem do comprovante (JPG ou PNG)
+                  <input
+                    type="file"
+                    accept="image/jpeg,image/png,image/webp"
+                    onChange={(e) => field.onChange(e.target.files?.[0])}
+                  />
+                </label>
+              )}
+            />
+            {errors.receipt && (
+              <span className={formStyles.error}>
+                {errors.receipt.message as string}
+              </span>
+            )}
+          </div>
+
+          <div className={formStyles.field}>
+            <label className={formStyles.label}>Observação (opcional)</label>
+            <Controller
+              name="observation"
+              control={control}
+              render={({ field }) => (
+                <TextField.Root
+                  {...field}
+                  placeholder="Ex.: pagamento em nome de João"
+                  size="3"
+                  radius="large"
+                  maxLength={100}
+                />
+              )}
+            />
+          </div>
+
+          <div className={buttonsContainer}>
+            <Button
+              type="button"
+              size="4"
+              onClick={onBack}
+              className={clsx(linkButtonOutlinedGreen, styles.backButton)}
+            >
+              Voltar
+            </Button>
+            <Button
+              type="submit"
+              className={clsx(linkButtonTerracota, styles.mainButton)}
+              size="4"
+            >
+              Enviar comprovante e finalizar
+            </Button>
+          </div>
+        </Flex>
+      </form>
+    </div>
+  );
+}

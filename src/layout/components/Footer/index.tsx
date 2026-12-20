@@ -18,7 +18,7 @@ export const Footer = () => {
         </a> */}
       </div>
 
-      <p style={{ color: colors.quillGrey, opacity: 0.9 }}>
+      <p style={{ color: colors.iron, opacity: 0.9 }}>
         © 2026 Pedron Por Aí Eventos e Experiências · CNPJ: 00.000.000/0001-00
       </p>
     </footer>

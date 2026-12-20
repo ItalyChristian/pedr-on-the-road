@@ -1,0 +1,169 @@
+"use client";
+
+import type { EventDetails } from "@/src/features/event/types";
+import * as formStyles from "@/src/shared/styles/components/form.css";
+import {
+  buttonsContainer,
+  linkButtonTerracota,
+} from "@/src/shared/styles/components/link-button.css";
+import { Button, Flex, Select, TextField } from "@radix-ui/themes";
+import clsx from "clsx";
+import { Controller } from "react-hook-form";
+import { IMaskInput } from "react-imask";
+import { formatCurrency } from "../../formatCurrency";
+import { RegistrationFormValues } from "../../validations";
+import * as styles from "./step-data.css";
+import type { useRegistrationForm } from "./useRegistrationForm";
+
+interface Props {
+  form: ReturnType<typeof useRegistrationForm>;
+  onNext: (values: RegistrationFormValues) => void;
+  eventTitle: string;
+  subscriptionPrices: EventDetails["subscriptionPrices"];
+}
+
+export function StepData({
+  form,
+  onNext,
+  eventTitle,
+  subscriptionPrices,
+}: Props) {
+  const {
+    control,
+    formState: { errors },
+  } = form;
+
+  return (
+    <div className={styles.card}>
+      <h1 className={styles.title}>Inscrição no Evento</h1>
+      <p className={styles.sub}>Preencha seus dados para reservar sua vaga.</p>
+
+      <form onSubmit={form.handleSubmit(onNext)}>
+        <Flex direction="column" gap="4">
+          <div className={formStyles.field}>
+            <span className={formStyles.label}>Evento</span>
+            <strong>{eventTitle}</strong>
+          </div>
+
+          <div className={formStyles.field}>
+            <label className={formStyles.label}>Nome completo *</label>
+            <Controller
+              name="name"
+              control={control}
+              render={({ field }) => (
+                <TextField.Root
+                  {...field}
+                  className={formStyles.input}
+                  placeholder="Ex.: Helena Pedron"
+                  maxLength={60}
+                />
+              )}
+            />
+            {errors.name && (
+              <span className={formStyles.error}>{errors.name.message}</span>
+            )}
+          </div>
+
+          <div className={formStyles.row}>
+            <div className={formStyles.field}>
+              <label className={formStyles.label}>WhatsApp *</label>
+              <Controller
+                name="whatsapp"
+                control={control}
+                render={({ field }) => (
+                  <IMaskInput
+                    name={field.name}
+                    value={field.value}
+                    ref={field.ref}
+                    onBlur={field.onBlur}
+                    mask="(00) 00000-0000"
+                    type="tel"
+                    className={clsx(
+                      formStyles.input,
+                      errors.whatsapp && formStyles.inputError,
+                    )}
+                    placeholder="(41) 99999-9999"
+                    onAccept={(value) => field.onChange(value)}
+                  />
+                )}
+              />
+              {errors.whatsapp && (
+                <span className={formStyles.error}>
+                  {errors.whatsapp.message}
+                </span>
+              )}
+            </div>
+            <div className={formStyles.field}>
+              <label className={formStyles.label}>E-mail</label>
+              <Controller
+                name="email"
+                control={control}
+                render={({ field }) => (
+                  <TextField.Root
+                    {...field}
+                    className={formStyles.input}
+                    placeholder="helenalinda@email.com"
+                    size="3"
+                    radius="large"
+                    maxLength={35}
+                  />
+                )}
+              />
+            </div>
+          </div>
+
+          <div className={formStyles.row}>
+            <div className={formStyles.field}>
+              <label className={formStyles.label}>
+                Quantidade de pessoas *
+              </label>
+              <Controller
+                name="peopleAmount"
+                control={control}
+                render={({ field }) => (
+                  <Select.Root
+                    value={field.value}
+                    onValueChange={field.onChange}
+                  >
+                    <Select.Trigger
+                      className={formStyles.selectTrigger}
+                      placeholder="Selecione"
+                    />
+                    <Select.Content position="popper" sideOffset={6}>
+                      <Select.Item value="1">
+                        1 pessoa — {formatCurrency(subscriptionPrices.single)}
+                      </Select.Item>
+                      <Select.Item value="2">
+                        2 pessoas (casal) —{" "}
+                        {formatCurrency(subscriptionPrices.couple)}
+                      </Select.Item>
+                      <Select.Item value="3">
+                        3 pessoas — {formatCurrency(subscriptionPrices.three)}
+                      </Select.Item>
+                    </Select.Content>
+                  </Select.Root>
+                )}
+              />
+              {errors.peopleAmount && (
+                <span className={formStyles.error}>
+                  {errors.peopleAmount.message}
+                </span>
+              )}
+            </div>
+          </div>
+
+          <div className={buttonsContainer}>
+            <Button
+              type="submit"
+              size="4"
+              radius="full"
+              className={linkButtonTerracota}
+            >
+              Continuar para pagamento
+            </Button>
+          </div>
+        </Flex>
+      </form>
+    </div>
+  );
+}

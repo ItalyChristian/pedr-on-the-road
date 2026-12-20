@@ -6,6 +6,11 @@
   "when": "06, 07 e 08 de Novembro",
   "where": "Espaço Nova Estância - Campo Largo, PR",
   "investment": "R$ 240 por casal (Jantar Dançante Incluso)",
+  "subscriptionPrices": {
+    "single": 120,
+    "couple": 240,
+    "three": 360
+  },
   "imageUrl": "/images/camp1.avif",
   "whatsappUrl": "https://wa.me/5541996257276",
   "imageAlt": "Motorhome estacionado em área de camping arborizada durante o 1º Encontro de Motorhome em Campo Largo",

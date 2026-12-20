@@ -35,7 +35,7 @@ export const EventCard = ({
         <p className={styles.description}>{description}</p>
 
         <Link href={href} className={styles.inscriptionButton}>
-          Fazer inscrição →
+          Ver detalhes deste evento
         </Link>
 
         <div className={styles.vacancies}>

@@ -1,9 +1,11 @@
+import { mediaQueries } from "@/src/shared/styles/breakpoints";
 import { colors } from "@/src/shared/styles/colors.css";
+import { typography } from "@/src/shared/styles/typography";
 import { style } from "@vanilla-extract/css";
 
 export const sectionSchedule = style({
   padding: "50px 24px",
-  background: "#fff",
+  background: "white",
 });
 
 export const container = style({
@@ -18,7 +20,7 @@ export const sectionTitle = style({
 
 export const eyebrow = style({
   color: colors.terracota,
-  fontFamily: "'Montserrat', sans-serif",
+  fontFamily: typography.title,
   fontSize: ".75rem",
   fontWeight: 700,
   letterSpacing: ".18em",
@@ -29,7 +31,7 @@ export const eyebrow = style({
 
 export const title = style({
   color: colors.darkGreen,
-  fontFamily: "'Montserrat', sans-serif",
+  fontFamily: typography.title,
   fontWeight: 800,
   fontSize: "2.2rem",
 });
@@ -59,7 +61,7 @@ export const timeline = style({
     },
   },
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       selectors: {
         "&::before": {
           left: 16,
@@ -80,7 +82,7 @@ export const dayHeader = style({
   gap: 24,
   marginBottom: 24,
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       flexDirection: "column",
       alignItems: "flex-start",
       gap: 12,
@@ -93,7 +95,7 @@ export const dayDate = style({
   textAlign: "right",
   flexShrink: 0,
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       textAlign: "left",
       display: "flex",
       alignItems: "baseline",
@@ -104,7 +106,7 @@ export const dayDate = style({
 });
 
 export const dayNumber = style({
-  fontFamily: "'Montserrat', sans-serif",
+  fontFamily: typography.title,
   fontWeight: 800,
   fontSize: "1.8rem",
   color: colors.darkGreen,
@@ -112,7 +114,7 @@ export const dayNumber = style({
 });
 
 export const dayWeek = style({
-  fontFamily: "'Montserrat', sans-serif",
+  fontFamily: typography.title,
   fontWeight: 700,
   fontSize: ".75rem",
   textTransform: "uppercase",
@@ -133,7 +135,7 @@ export const dayMarker = style({
   zIndex: 1,
 
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       position: "absolute",
       left: 9,
       top: 8,
@@ -143,12 +145,12 @@ export const dayMarker = style({
 
 export const dayTitle = style({
   color: colors.darkGreen,
-  fontFamily: "'Montserrat', sans-serif",
+  fontFamily: typography.title,
   fontWeight: 700,
   fontSize: "1.2rem",
 
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       paddingLeft: 40,
     },
   },
@@ -159,20 +161,20 @@ export const activitiesList = style({
   paddingLeft: 144,
 
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       paddingLeft: 40,
       marginTop: 16,
     },
   },
 });
 
-export const atividade = style({
+export const activity = style({
   display: "flex",
   gap: 16,
   marginBottom: 14,
   fontSize: ".95rem",
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       flexDirection: "column",
       gap: 4,
     },
@@ -180,11 +182,10 @@ export const atividade = style({
 });
 
 export const activityHour = style({
-  width: 50,
   flexShrink: 0,
 
   color: colors.terracota,
-  fontFamily: "'Montserrat', sans-serif",
+  fontFamily: typography.title,
   fontWeight: 700,
 });
 
@@ -192,7 +193,7 @@ export const activityDescription = style({
   color: colors.graffiti,
 });
 
-export const avisoAtividade = style({
+export const activityAdvice = style({
   marginTop: 16,
   padding: 16,
 
@@ -203,7 +204,7 @@ export const avisoAtividade = style({
   borderRadius: 4,
 });
 
-export const avisoSimples = style({
+export const simpleAdvice = style({
   padding: 0,
   marginTop: 8,
   paddingLeft: "0.2rem",

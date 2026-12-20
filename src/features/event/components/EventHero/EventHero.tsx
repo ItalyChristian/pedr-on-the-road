@@ -3,10 +3,9 @@ import {
   linkButtonOutlinedGreen,
 } from "@/src/shared/styles/components/link-button.css";
 import Image from "next/image";
-import { FaWhatsapp } from "react-icons/fa6";
+import type { EventDetails } from "../../types";
+import { EventInfo } from "../EventInfo/EventInfo";
 import * as styles from "./event-hero.css";
-import { EventInfo } from "./EventInfo";
-import type { EventDetails } from "./types";
 
 interface Props {
   event: EventDetails;
@@ -29,13 +28,9 @@ export function EventHero({ event }: Props) {
 
           <div className={styles.heroCta}>
             <a
-              href={event.whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={`/evento/${event.slug}/inscricao`}
               className={linkButtonGreen}
-              style={{ gap: "0.2rem" }}
             >
-              <FaWhatsapp />
               Fazer Inscrição
             </a>
             <a href="#programacao" className={linkButtonOutlinedGreen}>

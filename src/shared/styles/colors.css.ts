@@ -3,7 +3,7 @@ import { createGlobalTheme } from "@vanilla-extract/css";
 export const colors = createGlobalTheme(":root", {
   green: "#3D5A4C",
   darkGreen: "#2a3f35",
-  accentGreen: "#25D366",
+
   linen: "#f4efe6", // bege
   terracota: "#9A3412",
   darkOrange: "#A8542F",
@@ -11,7 +11,12 @@ export const colors = createGlobalTheme(":root", {
   smokeyGrey: "#6b6b6b",
 
   platinum: "#E8E8E8",
-  quillGrey: "#cfd8d2", // cinza quase branco
+  iron: "#cfd8d2", // cinza quase branco
+  quillGrey: "#dcd3c4",
+
+  accentGreen: "#25D366",
+  red: "#dc2626",
+  blue: "#1e40af",
 });
 
 export type Colors = typeof colors;

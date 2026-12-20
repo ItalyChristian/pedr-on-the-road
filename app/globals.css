@@ -1,5 +1,78 @@
 @import "tailwindcss";
 
+:root,
+.light,
+.light-theme {
+  --red-1: #eeeceb;
+  --red-2: #ede6e4;
+  --red-3: #e9d9d4;
+  --red-4: #e9cbc2;
+  --red-5: #e5bdb1;
+  --red-6: #dfae9f;
+  --red-7: #d79a87;
+  --red-8: #cd7e67;
+  --red-9: #9a3412;
+  --red-10: #892300;
+  --red-11: #96300d;
+  --red-12: #54281b;
+
+  --red-a1: #d6e0ff33;
+  --red-a2: #420ab30a;
+  --red-a3: #80052718;
+  --red-a4: #ae090128;
+  --red-a5: #b317013b;
+  --red-a6: #b11e014f;
+  --red-a7: #ae22026a;
+  --red-a8: #ae23008d;
+  --red-a9: #932501ec;
+  --red-a10: #892300;
+  --red-a11: #912500f1;
+  --red-a12: #3f0f01e2;
+
+  --red-contrast: #fff;
+  --red-surface: #ebe4e4cc;
+  --red-indicator: #9a3412;
+  --red-track: #9a3412;
+}
+
+@supports (color: color(display-p3 1 1 1)) {
+  @media (color-gamut: p3) {
+    :root,
+    .light,
+    .light-theme {
+      --red-1: oklch(94.4% 0.0026 37.3);
+      --red-2: oklch(92.9% 0.0078 37.3);
+      --red-3: oklch(89.7% 0.0184 37.3);
+      --red-4: oklch(86.5% 0.0362 37.3);
+      --red-5: oklch(83.1% 0.0491 37.3);
+      --red-6: oklch(79.1% 0.0621 37.3);
+      --red-7: oklch(74% 0.0792 37.3);
+      --red-8: oklch(67.1% 0.1041 37.3);
+      --red-9: oklch(47% 0.143 37.3);
+      --red-10: oklch(41.7% 0.143 37.3);
+      --red-11: oklch(45.8% 0.143 37.3);
+      --red-12: oklch(33.5% 0.069 37.3);
+
+      --red-a1: color(display-p3 0.8392 0.8706 1 / 0.167);
+      --red-a2: color(display-p3 0.2314 0.0118 0.6 / 0.038);
+      --red-a3: color(display-p3 0.3765 0.0039 0.1059 / 0.088);
+      --red-a4: color(display-p3 0.5765 0.0588 0.0039 / 0.156);
+      --red-a5: color(display-p3 0.6078 0.1059 0.0039 / 0.226);
+      --red-a6: color(display-p3 0.5882 0.1098 0.0039 / 0.299);
+      --red-a7: color(display-p3 0.5961 0.1373 0.0039 / 0.403);
+      --red-a8: color(display-p3 0.5961 0.1333 0 / 0.533);
+      --red-a9: color(display-p3 0.4941 0.1216 0 / 0.866);
+      --red-a10: color(display-p3 0.4588 0.1098 0 / 0.927);
+      --red-a11: color(display-p3 0.4863 0.1216 0 / 0.884);
+      --red-a12: color(display-p3 0.2118 0.051 0 / 0.871);
+
+      --red-contrast: #fff;
+      --red-surface: color(display-p3 0.9137 0.8941 0.8941 / 0.8);
+      --red-indicator: oklch(47% 0.143 37.3);
+      --red-track: oklch(47% 0.143 37.3);
+    }
+  }
+}
 /* :root {
   --background: #ffffff;
   --foreground: #171717;

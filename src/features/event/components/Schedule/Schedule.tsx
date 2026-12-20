@@ -1,5 +1,5 @@
+import type { DaySchedule } from "../../types";
 import * as styles from "./schedule.css";
-import type { DaySchedule } from "./types";
 
 interface Props {
   schedule: DaySchedule[];
@@ -32,14 +32,14 @@ export function Schedule({ schedule }: Props) {
                   activity.notice ? (
                     <li
                       key={idx}
-                      className={`${styles.avisoAtividade} ${
-                        activity.description === "" ? styles.avisoSimples : ""
+                      className={`${styles.activityAdvice} ${
+                        activity.description === "" ? styles.simpleAdvice : ""
                       }`}
                     >
                       {activity.notice}
                     </li>
                   ) : (
-                    <li key={idx} className={styles.atividade}>
+                    <li key={idx} className={styles.activity}>
                       <span className={styles.activityHour}>
                         {activity.time}
                       </span>

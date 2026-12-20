@@ -20,6 +20,11 @@ export interface EventDetails {
   when: string;
   where: string;
   investment: string;
+  subscriptionPrices: {
+    single: number;
+    couple: number;
+    three: number;
+  };
   imageUrl: string;
   imageAlt: string;
   whatsappUrl: string;

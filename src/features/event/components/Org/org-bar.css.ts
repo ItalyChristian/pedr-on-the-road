@@ -1,3 +1,6 @@
+import { mediaQueries } from "@/src/shared/styles/breakpoints";
+import { colors } from "@/src/shared/styles/colors.css";
+import { typography } from "@/src/shared/styles/typography";
 import { style } from "@vanilla-extract/css";
 
 export const orgBar = style({
@@ -15,7 +18,7 @@ export const orgBarContainer = style({
   gap: 24,
   flexWrap: "wrap",
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       flexDirection: "column",
       justifyContent: "center",
       textAlign: "center",
@@ -28,7 +31,7 @@ export const orgItem = style({
   alignItems: "center",
   gap: 16,
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       flexDirection: "column",
       gap: 8,
     },
@@ -37,7 +40,7 @@ export const orgItem = style({
 
 export const orgLabel = style({
   fontSize: ".75rem",
-  fontFamily: "'Montserrat', sans-serif",
+  fontFamily: typography.title,
   fontWeight: 700,
   textTransform: "uppercase",
   letterSpacing: ".1em",
@@ -45,17 +48,17 @@ export const orgLabel = style({
   textAlign: "right",
   lineHeight: 1.2,
   "@media": {
-    "(max-width: 900px)": {
+    [mediaQueries.tablet]: {
       textAlign: "center",
     },
   },
 });
 
 export const orgLogoText = style({
-  fontFamily: "'Montserrat', sans-serif",
+  fontFamily: typography.title,
   fontWeight: 800,
   fontSize: "1.2rem",
-  color: "#2a3f35",
+  color: colors.darkGreen,
 });
 
 export const orgPartner = style({

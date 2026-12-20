@@ -35,7 +35,7 @@ export default function EventLoading() {
       </header>
 
       {/* Hero editorial */}
-      <section style={{ background: "#f4efe6", padding: "60px 24px 0" }}>
+      <section style={{ background: colors.linen, padding: "60px 24px 0" }}>
         <div
           style={{
             maxWidth: 1100,
