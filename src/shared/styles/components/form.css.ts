@@ -42,7 +42,7 @@ export const error = style({
 export const input = style({
   width: "100%",
   padding: "12px 14px",
-  border: "1.5px solid #dcd3c4",
+  border: `1.5px solid ${colors.quillGrey}`,
   borderRadius: 10,
   fontFamily: typography.body,
   fontSize: ".95rem",
@@ -62,7 +62,7 @@ export const inputWrapper = style({
 globalStyle(`${field} .rt-TextFieldRoot`, {
   width: "100%",
   height: 48,
-  border: "1.5px solid #dcd3c4",
+  border: `1.5px solid ${colors.quillGrey}`,
   borderRadius: 10,
   backgroundColor: "#fff",
   boxShadow: "none",
@@ -87,7 +87,7 @@ globalStyle(`${input}:focus`, {
 });
 
 export const uploadBox = style({
-  border: "2px dashed #dcd3c4",
+  border: `2px dashed ${colors.quillGrey}`,
   borderRadius: 10,
   padding: 24,
   textAlign: "center",
@@ -109,7 +109,7 @@ export const selectTrigger = style({
   width: "100%",
   height: 48,
   padding: "0 14px",
-  border: "1.5px solid #dcd3c4",
+  border: `1.5px solid ${colors.quillGrey}`,
   borderRadius: 10,
   fontFamily: typography.body,
   fontSize: ".95rem",

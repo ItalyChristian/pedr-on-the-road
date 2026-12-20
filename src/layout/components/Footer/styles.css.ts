@@ -11,7 +11,7 @@ export const wrapper = style([
     gap: "0.5rem",
     paddingBlock: "2rem",
 
-    color: colors.quillGrey,
+    color: colors.iron,
     fontSize: "0.9rem",
     backgroundColor: colors.darkGreen,
 

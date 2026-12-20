@@ -11,7 +11,8 @@ export const colors = createGlobalTheme(":root", {
   smokeyGrey: "#6b6b6b",
 
   platinum: "#E8E8E8",
-  quillGrey: "#cfd8d2", // cinza quase branco
+  iron: "#cfd8d2", // cinza quase branco
+  quillGrey: "#dcd3c4",
 
   accentGreen: "#25D366",
   red: "#dc2626",

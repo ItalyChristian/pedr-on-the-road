@@ -20,7 +20,7 @@ export const title = style({
 });
 
 export const sub = style({
-  color: "#6b6b6b",
+  color: colors.smokeyGrey,
   fontSize: ".95rem",
   marginBottom: 28,
 });
@@ -35,7 +35,7 @@ export const qrWrapper = style({
 });
 
 export const qrHint = style({
-  color: "#6b6b6b",
+  color: colors.smokeyGrey,
   fontSize: ".85rem",
 });
 
@@ -80,11 +80,11 @@ export const alertBox = style({
 export const uploadBox = style({
   padding: 24,
 
-  color: "#6b6b6b",
+  color: colors.smokeyGrey,
   fontSize: ".9rem",
   textAlign: "center",
 
-  border: "2px dashed #dcd3c4",
+  border: `2px dashed ${colors.quillGrey}`,
   borderRadius: 10,
   cursor: "pointer",
   transition: "border-color .2s, background .2s",
