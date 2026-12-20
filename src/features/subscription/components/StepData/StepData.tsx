@@ -1,5 +1,6 @@
 "use client";
 
+import type { EventDetails } from "@/src/features/event/types";
 import * as formStyles from "@/src/shared/styles/components/form.css";
 import {
   buttonsContainer,
@@ -7,6 +8,7 @@ import {
 } from "@/src/shared/styles/components/link-button.css";
 import { Button, Flex, Select, TextField } from "@radix-ui/themes";
 import { Controller } from "react-hook-form";
+import { formatCurrency } from "../../formatCurrency";
 import { RegistrationFormValues } from "../../validations";
 import * as styles from "./step-data.css";
 import type { useRegistrationForm } from "./useRegistrationForm";
@@ -15,9 +17,15 @@ interface Props {
   form: ReturnType<typeof useRegistrationForm>;
   onNext: (values: RegistrationFormValues) => void;
   eventTitle: string;
+  subscriptionPrices: EventDetails["subscriptionPrices"];
 }
 
-export function StepData({ form, onNext, eventTitle }: Props) {
+export function StepData({
+  form,
+  onNext,
+  eventTitle,
+  subscriptionPrices,
+}: Props) {
   const {
     control,
     formState: { errors },
@@ -111,17 +119,30 @@ export function StepData({ form, onNext, eventTitle }: Props) {
                     value={field.value}
                     onValueChange={field.onChange}
                   >
-                    <Select.Trigger className={formStyles.selectTrigger} />
+                    <Select.Trigger
+                      className={formStyles.selectTrigger}
+                      placeholder="Selecione"
+                    />
                     <Select.Content position="popper" sideOffset={6}>
-                      <Select.Item value="1">1 pessoa — R$ 120</Select.Item>
-                      <Select.Item value="2">
-                        2 pessoas (casal) — R$ 240
+                      <Select.Item value="1">
+                        1 pessoa — {formatCurrency(subscriptionPrices.single)}
                       </Select.Item>
-                      <Select.Item value="3">3 pessoas — R$ 360</Select.Item>
+                      <Select.Item value="2">
+                        2 pessoas (casal) —{" "}
+                        {formatCurrency(subscriptionPrices.couple)}
+                      </Select.Item>
+                      <Select.Item value="3">
+                        3 pessoas — {formatCurrency(subscriptionPrices.three)}
+                      </Select.Item>
                     </Select.Content>
                   </Select.Root>
                 )}
               />
+              {errors.peopleAmount && (
+                <span className={formStyles.error}>
+                  {errors.peopleAmount.message}
+                </span>
+              )}
             </div>
           </div>
 

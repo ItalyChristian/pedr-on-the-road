@@ -4,6 +4,7 @@ import type { EventDetails } from "@/src/features/event/types";
 import { colors } from "@/src/shared/styles/colors.css";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { formatCurrency } from "../formatCurrency";
 import type { RegistrationFormValues } from "../validations";
 import { RegistrationStepper } from "./RegistrationStepper/RegistrationStepper";
 import { StepConfirmation } from "./StepConfirmation/StepConfirmation";
@@ -28,13 +29,17 @@ export const SubscriptionStepper = ({ event }: Props) => {
   const dataForm = useRegistrationForm(event.slug);
   const paymentForm = usePaymentForm();
 
+  const getSubscriptionPrice = (
+    peopleAmount: RegistrationFormValues["peopleAmount"],
+  ) => {
+    if (peopleAmount === "1") return event.subscriptionPrices.single;
+    if (peopleAmount === "2") return event.subscriptionPrices.couple;
+    return event.subscriptionPrices.three;
+  };
+
   const handleDataNext = (values: RegistrationFormValues) => {
-    const valorLabel =
-      values.peopleAmount === "1"
-        ? "R$ 120"
-        : values.peopleAmount === "2"
-          ? "R$ 240 (casal)"
-          : "R$ 360";
+    const peopleLabel = values.peopleAmount === "2" ? " (casal)" : "";
+    const valorLabel = `${formatCurrency(getSubscriptionPrice(values.peopleAmount))}${peopleLabel}`;
 
     setDadosConfirmacao({
       nome: values.name,
@@ -48,9 +53,10 @@ export const SubscriptionStepper = ({ event }: Props) => {
     setStep(3);
   };
 
-  const valorPorPessoa = 120;
-  const amountRaw = Number(dataForm.watch("peopleAmount") ?? "2");
-  const amount = amountRaw * valorPorPessoa;
+  const selectedPeopleAmount = dataForm.watch("peopleAmount");
+  const amount = selectedPeopleAmount
+    ? getSubscriptionPrice(selectedPeopleAmount)
+    : 0;
 
   return (
     <main
@@ -68,6 +74,7 @@ export const SubscriptionStepper = ({ event }: Props) => {
             form={dataForm}
             onNext={handleDataNext}
             eventTitle={event.title}
+            subscriptionPrices={event.subscriptionPrices}
           />
         )}
         {step === 2 && (
