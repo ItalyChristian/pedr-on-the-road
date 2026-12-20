@@ -6,7 +6,10 @@ export const registrationSchema = z.object({
     .trim()
     .min(3, "Nome deve ter pelo menos 3 caracteres")
     .max(60),
-  whatsapp: z.string().trim().min(10, "WhatsApp inválido").max(11),
+  whatsapp: z
+    .string()
+    .trim()
+    .regex(/^\(\d{2}\) \d{5}-\d{4}$/, "WhatsApp inválido"),
   email: z.string().email("E-mail inválido").optional().or(z.literal("")),
   eventId: z.string().min(1, "Selecione um evento"),
   peopleAmount: z.enum(["1", "2", "3"], {

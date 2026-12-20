@@ -51,6 +51,10 @@ export const input = style({
   transition: "border-color .2s",
 });
 
+export const inputError = style({
+  borderColor: colors.red,
+});
+
 export const inputWrapper = style({
   width: "100%",
 });
