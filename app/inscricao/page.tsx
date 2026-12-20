@@ -6,7 +6,9 @@ export default function InscricaoPage() {
   return (
     <>
       <Header isMain={false} />
-      <SubscriptionStepper />
+      <main>
+        <SubscriptionStepper />
+      </main>
       <Footer />
     </>
   );
