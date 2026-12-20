@@ -2,7 +2,7 @@ import { SubscriptionStepper } from "@/src/features/subscription/components/Subs
 import { Footer } from "@/src/layout/components/Footer";
 import { Header } from "@/src/layout/components/Header";
 
-export default function InscricaoPage() {
+export default function EventSubscriptionPage() {
   return (
     <>
       <Header isMain={false} />
