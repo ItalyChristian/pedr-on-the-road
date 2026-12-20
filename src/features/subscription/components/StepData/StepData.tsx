@@ -159,7 +159,7 @@ export function StepData({
               radius="full"
               className={linkButtonTerracota}
             >
-              Continuar para pagamento →
+              Continuar para pagamento
             </Button>
           </div>
         </Flex>

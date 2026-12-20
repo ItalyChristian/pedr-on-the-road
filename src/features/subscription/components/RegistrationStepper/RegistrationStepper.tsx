@@ -20,7 +20,7 @@ export function RegistrationStepper({ currentStep }: Props) {
             }`}
           >
             <span className={styles.stepNum}>{step.num}</span>
-            {step.label}
+            <span className={styles.stepLabel}>{step.label}</span>
           </div>
           {index < steps.length - 1 && <div className={styles.stepLine} />}
         </div>

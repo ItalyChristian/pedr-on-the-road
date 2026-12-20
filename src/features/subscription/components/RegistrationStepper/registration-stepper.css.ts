@@ -1,3 +1,4 @@
+import { mediaQueries } from "@/src/shared/styles/breakpoints";
 import { colors } from "@/src/shared/styles/colors.css";
 import { typography } from "@/src/shared/styles/typography";
 import { style } from "@vanilla-extract/css";
@@ -41,7 +42,7 @@ export const stepNum = style({
   fontWeight: 700,
   fontSize: ".8rem",
   borderRadius: "50%",
-  background: "#dcd3c4",
+  background: colors.quillGrey,
 
   selectors: {
     [`${stepAtivo} &`]: {
@@ -53,9 +54,19 @@ export const stepNum = style({
   },
 });
 
+export const stepLabel = style({
+  color: colors.smokeyGrey,
+
+  "@media": {
+    [mediaQueries.smartphone]: {
+      display: "none",
+    },
+  },
+});
+
 export const stepLine = style({
   width: 40,
   height: 2,
   alignSelf: "center",
-  background: "#dcd3c4",
+  background: colors.quillGrey,
 });

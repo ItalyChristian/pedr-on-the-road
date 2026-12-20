@@ -64,7 +64,7 @@ export default function SubscriptionLoading() {
                     height={28}
                     variant="circle"
                     style={{
-                      background: i === 0 ? colors.terracota : "#dcd3c4",
+                      background: i === 0 ? colors.terracota : colors.quillGrey,
                       opacity: i === 0 ? 0.7 : 1,
                     }}
                   />
@@ -75,7 +75,7 @@ export default function SubscriptionLoading() {
                     style={{
                       width: 40,
                       height: 2,
-                      background: "#dcd3c4",
+                      background: colors.quillGrey,
                       margin: "0 8px",
                     }}
                   />
