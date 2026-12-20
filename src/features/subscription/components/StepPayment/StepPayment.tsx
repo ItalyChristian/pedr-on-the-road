@@ -8,6 +8,7 @@ import {
 } from "@/src/shared/styles/components/link-button.css";
 import { generate, qrSvg } from "@m4rquin/pix-brcode";
 import { Button, Flex, TextField } from "@radix-ui/themes";
+import clsx from "clsx";
 import { useMemo } from "react";
 import { Controller } from "react-hook-form";
 import { PIX_CITY, PIX_KEY, PIX_NAME } from "../../constants";
@@ -116,12 +117,16 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
               type="button"
               size="4"
               onClick={onBack}
-              className={linkButtonOutlinedGreen}
+              className={clsx(linkButtonOutlinedGreen, styles.backButton)}
             >
-              ← Voltar
+              Voltar
             </Button>
-            <Button type="submit" className={linkButtonTerracota} size="4">
-              Enviar comprovante e finalizar →
+            <Button
+              type="submit"
+              className={clsx(linkButtonTerracota, styles.mainButton)}
+              size="4"
+            >
+              Enviar comprovante e finalizar
             </Button>
           </div>
         </Flex>

@@ -1,3 +1,4 @@
+import { mediaQueries } from "@/src/shared/styles/breakpoints";
 import { colors } from "@/src/shared/styles/colors.css";
 import { typography } from "@/src/shared/styles/typography";
 import { style } from "@vanilla-extract/css";
@@ -92,6 +93,22 @@ export const uploadBox = style({
     "&:hover": {
       borderColor: colors.terracota,
       background: "#fdf8f4",
+    },
+  },
+});
+
+export const mainButton = style({
+  "@media": {
+    [mediaQueries.tablet]: {
+      order: 1,
+    },
+  },
+});
+
+export const backButton = style({
+  "@media": {
+    [mediaQueries.tablet]: {
+      order: 2,
     },
   },
 });
