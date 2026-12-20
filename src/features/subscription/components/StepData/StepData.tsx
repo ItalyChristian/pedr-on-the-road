@@ -14,9 +14,10 @@ import type { useRegistrationForm } from "./useRegistrationForm";
 interface Props {
   form: ReturnType<typeof useRegistrationForm>;
   onNext: (values: RegistrationFormValues) => void;
+  eventTitle: string;
 }
 
-export function StepData({ form, onNext }: Props) {
+export function StepData({ form, onNext, eventTitle }: Props) {
   const {
     control,
     formState: { errors },
@@ -25,13 +26,15 @@ export function StepData({ form, onNext }: Props) {
   return (
     <div className={styles.card}>
       <h1 className={styles.title}>Inscrição no Evento</h1>
-      <p className={styles.sub}>
-        Preencha seus dados para reservar sua vaga no 1º Encontro de Motorhome
-        de Campo Largo.
-      </p>
+      <p className={styles.sub}>Preencha seus dados para reservar sua vaga.</p>
 
       <form onSubmit={form.handleSubmit(onNext)}>
         <Flex direction="column" gap="4">
+          <div className={formStyles.field}>
+            <span className={formStyles.label}>Evento</span>
+            <strong>{eventTitle}</strong>
+          </div>
+
           <div className={formStyles.field}>
             <label className={formStyles.label}>Nome completo *</label>
             <Controller
@@ -96,30 +99,6 @@ export function StepData({ form, onNext }: Props) {
           </div>
 
           <div className={formStyles.row}>
-            <div className={formStyles.field}>
-              <label className={formStyles.label}>Evento *</label>
-              <Controller
-                name="eventId"
-                control={control}
-                render={({ field }) => (
-                  <Select.Root
-                    value={field.value}
-                    onValueChange={field.onChange}
-                  >
-                    <Select.Trigger className={formStyles.selectTrigger} />
-                    <Select.Content>
-                      <Select.Item value="1">
-                        1º Encontro de Motorhome — Campo Largo (06 a 08/11)
-                      </Select.Item>
-                      <Select.Item value="2">
-                        Rota do Lago — Lagoa Bonita (24 a 25/01)
-                      </Select.Item>
-                    </Select.Content>
-                  </Select.Root>
-                )}
-              />
-            </div>
-
             <div className={formStyles.field}>
               <label className={formStyles.label}>
                 Quantidade de pessoas *

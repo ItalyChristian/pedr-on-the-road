@@ -7,14 +7,14 @@ import {
   type RegistrationFormValues,
 } from "../../validations";
 
-export function useRegistrationForm() {
+export function useRegistrationForm(eventId: string) {
   return useForm<RegistrationFormValues>({
     resolver: zodResolver(registrationSchema),
     defaultValues: {
       name: "",
       whatsapp: "",
       email: "",
-      eventId: "1",
+      eventId,
       peopleAmount: "2",
     },
     mode: "onBlur",
