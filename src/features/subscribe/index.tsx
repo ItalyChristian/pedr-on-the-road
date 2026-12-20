@@ -2,28 +2,25 @@ import { Section } from "@/src/shared/components/Section";
 import {
   buttonsContainer,
   linkButtonOutlinedWhite,
-  linkButtonTerracota,
 } from "@/src/shared/styles/components/link-button.css";
-import Link from "next/link";
 
 export const Subscribe = () => {
   return (
     <Section.Root id="subscribe" backgroundColor="green">
-      <Section.Title text="Quer garantir sua vaga?" txtColor="white" />
-      <Section.Description text="Preencha o formulário de inscrição ou fale diretamente com o Pedron por aí pelo WhatsApp. Respondemos em até 24h." />
+      <Section.Title
+        text="Quer ficar por dentro das novidades?"
+        txtColor="white"
+      />
+      <Section.Description text="Entre em um de nossos grupos no WhatsApp e receba as notícias em primeira mão." />
 
       <div className={buttonsContainer}>
-        <Link href="#inscricao" className={linkButtonTerracota}>
-          Inscrever-se agora
-        </Link>
-
         <a
           className={linkButtonOutlinedWhite}
           href="https://wa.me/55..."
           target="_blank"
           rel="noopener noreferrer"
         >
-          Falar no WhatsApp
+          Entrar no grupo
         </a>
       </div>
     </Section.Root>
