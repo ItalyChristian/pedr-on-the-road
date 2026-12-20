@@ -105,6 +105,7 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
                   placeholder="Ex.: pagamento em nome de João"
                   size="3"
                   radius="large"
+                  maxLength={100}
                 />
               )}
             />
