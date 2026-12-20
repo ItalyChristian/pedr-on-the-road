@@ -3,9 +3,9 @@ import {
   linkButtonOutlinedGreen,
 } from "@/src/shared/styles/components/link-button.css";
 import Image from "next/image";
+import type { EventDetails } from "../../types";
+import { EventInfo } from "../EventInfo/EventInfo";
 import * as styles from "./event-hero.css";
-import { EventInfo } from "./EventInfo";
-import type { EventDetails } from "./types";
 
 interface Props {
   event: EventDetails;

@@ -1,7 +1,7 @@
+import { EventHero } from "@/src/features/event/components/EventHero/EventHero";
+import { OrgBar } from "@/src/features/event/components/Org/OrgBar";
+import { Schedule } from "@/src/features/event/components/Schedule/Schedule";
 import { events, getEventBySlug } from "@/src/features/event/data-events";
-import { EventHero } from "@/src/features/event/EventHero";
-import { OrgBar } from "@/src/features/event/OrgBar";
-import { Schedule } from "@/src/features/event/Schedule";
 import { Footer } from "@/src/layout/components/Footer";
 import { Header } from "@/src/layout/components/Header";
 import type { Metadata } from "next";

@@ -1,5 +1,5 @@
+import type { DaySchedule } from "../../types";
 import * as styles from "./schedule.css";
-import type { DaySchedule } from "./types";
 
 interface Props {
   schedule: DaySchedule[];
