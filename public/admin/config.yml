@@ -23,6 +23,13 @@ collections:
       - { label: "Quando", name: "when", widget: "string" }
       - { label: "Onde", name: "where", widget: "string" }
       - { label: "Investimento", name: "investment", widget: "string" }
+      - label: "Valores da inscrição"
+        name: "subscriptionPrices"
+        widget: "object"
+        fields:
+          - { label: "1 pessoa", name: "single", widget: "number", value_type: "int" }
+          - { label: "2 pessoas (casal)", name: "couple", widget: "number", value_type: "int" }
+          - { label: "3 pessoas", name: "three", widget: "number", value_type: "int" }
       - { label: "Imagem", name: "imageUrl", widget: "image" }
       - { label: "Texto alternativo da imagem", name: "imageAlt", widget: "string" }
       - { label: "Link do WhatsApp", name: "whatsappUrl", widget: "string" }
