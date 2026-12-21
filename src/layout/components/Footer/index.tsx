@@ -6,10 +6,20 @@ export const Footer = () => {
   return (
     <footer className={styles.wrapper}>
       <div className={styles.links}>
-        <a href="#" className={styles.link}>
+        <a
+          href="https://www.instagram.com/pedronporai"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={styles.link}
+        >
           <ImInstagram className={styles.icon} /> Instagram
         </a>
-        <a href="#" className={styles.link}>
+        <a
+          href="https://www.facebook.com/aguinaldo.pedron"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={styles.link}
+        >
           <ImFacebook2 className={styles.icon} />
           Facebook
         </a>

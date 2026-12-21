@@ -6,13 +6,13 @@ import * as styles from "./styles.css";
 export const FamilyMember = () => {
   return (
     <Section.Root id="father-section">
-      <Section.Title text="Conheça Agnaldo Pedron" />
+      <Section.Title text="Conheça Aguinaldo Pedron" />
 
       <div className={styles.contentWrapper}>
         <div className={styles.imageContainer}>
           <Image
             src="/images/pedron.avif"
-            alt="Agnaldo Pedron ao lado de um motorhome"
+            alt="Aguinaldo Pedron ao lado de um motorhome"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
             style={{ objectFit: "cover" }}
@@ -27,8 +27,8 @@ export const FamilyMember = () => {
           </span>
 
           <p className={styles.descriptionTxt}>
-            Com mais de 20 anos de estrada, o Sr. Agnaldo é referência quando o
-            assunto é personalização e conforto em motorhomes. Como embaixador
+            Com mais de 20 anos de estrada, o Sr. Aguinaldo é referência quando
+            o assunto é personalização e conforto em motorhomes. Como embaixador
             oficial, representa duas das marcas mais respeitadas do setor —
             sempre com a mesma paixão do primeiro dia.
           </p>
@@ -46,10 +46,10 @@ export const FamilyMember = () => {
             <p className={styles.cardCtaTitle}>Solicite um orçamento</p>
             <p className={styles.cardCtaText}>
               Quer uma janela personalizada ou um artigo sob medida para seu
-              motorhome? Fale diretamente com a empresa do Sr. Agnaldo.
+              motorhome? Fale diretamente com a empresa do Sr. Aguinaldo.
             </p>
             <a
-              href="https://www.empresaexemplo.com.br"
+              href="#"
               target="_blank"
               rel="noopener"
               className={linkButtonTerracota}
