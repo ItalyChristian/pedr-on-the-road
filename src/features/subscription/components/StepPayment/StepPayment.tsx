@@ -6,14 +6,14 @@ import {
   linkButtonOutlinedGreen,
   linkButtonTerracota,
 } from "@/src/shared/styles/components/link-button.css";
-import { generate, qrSvg } from "@m4rquin/pix-brcode";
 import { Button, Flex, TextField } from "@radix-ui/themes";
 import clsx from "clsx";
 import { useMemo } from "react";
 import { Controller } from "react-hook-form";
-import { PIX_CITY, PIX_KEY, PIX_NAME } from "../../constants";
+import { createPixQrSvg } from "../../constants";
 import { AlertBox } from "./AlertBox";
 import * as styles from "./step-payment.css";
+
 import type { usePaymentForm } from "./usePaymentForm";
 
 interface Props {
@@ -30,17 +30,7 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
   } = form;
 
   // 1) Gera o payload e o SVG uma vez por valor (useMemo)
-  const { payload, svg } = useMemo(() => {
-    const payload = generate({
-      key: PIX_KEY,
-      name: PIX_NAME,
-      city: PIX_CITY,
-      amount,
-      txid: `PEDRON${Date.now()}`,
-    });
-    const svg = qrSvg(payload, { size: 240, ecc: "M" });
-    return { payload, svg };
-  }, [amount]);
+  const { payload, svg } = useMemo(() => createPixQrSvg(amount), [amount]);
 
   return (
     <div className={styles.card}>
