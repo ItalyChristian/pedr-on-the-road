@@ -1,5 +1,5 @@
 backend:
-  name: github
+  name: git-gateway
   repo: ItalyChristian/pedr-on-the-road
   branch: main
 
@@ -27,18 +27,42 @@ collections:
         name: "subscriptionPrices"
         widget: "object"
         fields:
-          - { label: "1 pessoa", name: "single", widget: "number", value_type: "int" }
-          - { label: "2 pessoas (casal)", name: "couple", widget: "number", value_type: "int" }
-          - { label: "3 pessoas", name: "three", widget: "number", value_type: "int" }
+          - {
+              label: "1 pessoa",
+              name: "single",
+              widget: "number",
+              value_type: "int",
+            }
+          - {
+              label: "2 pessoas (casal)",
+              name: "couple",
+              widget: "number",
+              value_type: "int",
+            }
+          - {
+              label: "3 pessoas",
+              name: "three",
+              widget: "number",
+              value_type: "int",
+            }
       - { label: "Imagem", name: "imageUrl", widget: "image" }
-      - { label: "Texto alternativo da imagem", name: "imageAlt", widget: "string" }
+      - {
+          label: "Texto alternativo da imagem",
+          name: "imageAlt",
+          widget: "string",
+        }
       - { label: "Link do WhatsApp", name: "whatsappUrl", widget: "string" }
       - label: "Organização"
         name: "organization"
         widget: "object"
         fields:
           - { label: "Nome", name: "name", widget: "string" }
-          - { label: "Parceiro", name: "partner", widget: "string", required: false }
+          - {
+              label: "Parceiro",
+              name: "partner",
+              widget: "string",
+              required: false,
+            }
       - label: "Card"
         name: "card"
         widget: "object"
@@ -60,9 +84,24 @@ collections:
             name: "activities"
             widget: "list"
             fields:
-              - { label: "Hora", name: "time", widget: "string", required: false }
-              - { label: "Descrição", name: "description", widget: "text", required: false }
-              - { label: "Aviso", name: "notice", widget: "text", required: false }
+              - {
+                  label: "Hora",
+                  name: "time",
+                  widget: "string",
+                  required: false,
+                }
+              - {
+                  label: "Descrição",
+                  name: "description",
+                  widget: "text",
+                  required: false,
+                }
+              - {
+                  label: "Aviso",
+                  name: "notice",
+                  widget: "text",
+                  required: false,
+                }
 
   # ===== Galeria / Eventos Realizados =====
   - name: "gallery"
