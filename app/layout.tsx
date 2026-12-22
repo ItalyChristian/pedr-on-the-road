@@ -74,7 +74,7 @@ export default function RootLayout({
       <body>
         <Theme
           appearance="light"
-          accentColor="tomato"
+          accentColor="sky"
           grayColor="sand"
           radius="large"
         >
