@@ -6,7 +6,7 @@ export const DefaultHeaderSkeleton = () => {
     <header
       style={{
         background: colors.darkGreen,
-        padding: "0 24px",
+        padding: "0 1.5rem",
         height: 74,
       }}
     >

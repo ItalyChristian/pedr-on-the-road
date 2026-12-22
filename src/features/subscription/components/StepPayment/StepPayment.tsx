@@ -8,12 +8,13 @@ import {
 } from "@/src/shared/styles/components/link-button.css";
 import { Button, Flex, TextField } from "@radix-ui/themes";
 import clsx from "clsx";
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import { Controller } from "react-hook-form";
 import { createPixQrSvg } from "../../constants";
 import { AlertBox } from "./AlertBox";
 import * as styles from "./step-payment.css";
 
+import { ImageUp } from "lucide-react";
 import type { usePaymentForm } from "./usePaymentForm";
 
 interface Props {
@@ -28,6 +29,8 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
     control,
     formState: { errors },
   } = form;
+
+  const [isUploading, setIsUploading] = useState(false);
 
   // 1) Gera o payload e o SVG uma vez por valor (useMemo)
   const { payload, svg } = useMemo(() => createPixQrSvg(amount), [amount]);
@@ -68,12 +71,40 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
               name="receipt"
               control={control}
               render={({ field }) => (
-                <label className={styles.uploadBox}>
-                  📤 Clique para enviar a imagem do comprovante (JPG ou PNG)
+                <label
+                  className={clsx(
+                    styles.uploadBox,
+                    isUploading && styles.uploadBoxLoading,
+                  )}
+                >
+                  {isUploading ? (
+                    <div style={{ display: "inline-flex", gap: "0.5rem" }}>
+                      <span className={styles.spinnerDark} />
+                      Processando comprovante…
+                    </div>
+                  ) : (
+                    <div style={{ display: "inline-flex", gap: "0.5rem" }}>
+                      <ImageUp />
+                      <p>
+                        Clique para enviar a imagem do comprovante (JPG ou PNG)
+                      </p>
+                    </div>
+                  )}
                   <input
                     type="file"
                     accept="image/jpeg,image/png,image/webp"
-                    onChange={(e) => field.onChange(e.target.files?.[0])}
+                    onChange={(e) => {
+                      const file = e.target.files?.[0];
+                      if (file) {
+                        setIsUploading(true);
+                        setTimeout(() => {
+                          field.onChange(file);
+                          setIsUploading(false);
+                        }, 1200);
+                      } else {
+                        field.onChange(undefined);
+                      }
+                    }}
                   />
                 </label>
               )}
@@ -101,6 +132,37 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
               )}
             />
           </div>
+
+          <div className={formStyles.checkboxField}>
+            <Controller
+              name="pixResponsibility"
+              control={control}
+              render={({ field }) => (
+                <>
+                  <input
+                    type="checkbox"
+                    id="pixResponsibility"
+                    className={formStyles.checkbox}
+                    checked={field.value}
+                    onChange={(e) => field.onChange(e.target.checked)}
+                  />
+                  <label
+                    htmlFor="pixResponsibility"
+                    className={formStyles.checkboxLabel}
+                  >
+                    Confirmo que conferi os dados do beneficiário no app do meu
+                    banco antes de pagar e que sou responsável pelas informações
+                    do comprovante enviado.
+                  </label>
+                </>
+              )}
+            />
+          </div>
+          {errors.pixResponsibility && (
+            <span className={formStyles.error}>
+              {errors.pixResponsibility.message}
+            </span>
+          )}
 
           <div className={buttonsContainer}>
             <Button

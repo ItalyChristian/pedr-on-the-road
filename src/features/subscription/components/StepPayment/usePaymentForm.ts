@@ -10,6 +10,7 @@ export function usePaymentForm() {
     defaultValues: {
       receipt: undefined,
       observation: "",
+      pixResponsibility: false,
     },
     mode: "onBlur",
   });

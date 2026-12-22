@@ -19,7 +19,7 @@ export const title = style({
 });
 
 export const sub = style({
-  color: "#6b6b6b",
+  color: colors.smokeyGrey,
   fontSize: ".95rem",
   marginBottom: 28,
 });

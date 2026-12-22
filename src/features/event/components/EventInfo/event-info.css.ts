@@ -48,5 +48,5 @@ export const metaTextStrong = style({
 });
 
 export const metaTextSpan = style({
-  color: "#6b6b6b",
+  color: colors.smokeyGrey,
 });

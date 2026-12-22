@@ -1,4 +1,3 @@
-import { colors } from "@/src/shared/styles/colors.css";
 import { ImFacebook2, ImInstagram } from "react-icons/im";
 import * as styles from "./styles.css";
 
@@ -23,12 +22,9 @@ export const Footer = () => {
           <ImFacebook2 className={styles.icon} />
           Facebook
         </a>
-        {/* <a href="#" className={styles.link}>
-          💬 WhatsApp
-        </a> */}
       </div>
 
-      <p style={{ color: colors.iron, opacity: 0.9 }}>
+      <p className={styles.bottom}>
         © 2026 Pedron Por Aí Eventos e Experiências · CNPJ: 00.000.000/0001-00
       </p>
     </footer>

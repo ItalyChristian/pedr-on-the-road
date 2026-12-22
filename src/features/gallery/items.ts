@@ -4,7 +4,7 @@ export const galleryItems = [
     title: "Expotrade",
     date: "Dezembro de 2026",
     imageUrl: "/images/camp1.avif",
-    href: "https://www.expotrade.com.br/",
+    href: "https://pedr-on-the-road.netlify.app/",
   },
   {
     id: 2,

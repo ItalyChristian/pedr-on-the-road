@@ -1,3 +1,4 @@
+import { mediaQueries } from "@/src/shared/styles/breakpoints";
 import { colors } from "@/src/shared/styles/colors.css";
 import {
   flexCenter,
@@ -35,4 +36,15 @@ export const icon = style({
   color: colors.linen,
   fill: colors.linen,
   fontSize: "1.5rem",
+});
+
+export const bottom = style({
+  color: colors.iron,
+  opacity: 0.9,
+
+  "@media": {
+    [mediaQueries.smartphone]: {
+      paddingInline: "1rem",
+    },
+  },
 });

@@ -63,7 +63,7 @@ export const SubscriptionStepper = ({ event }: Props) => {
       style={{
         background: colors.linen,
         minHeight: "100vh",
-        padding: "40px 24px 80px",
+        padding: "40px 1.5rem 80px",
       }}
     >
       <div style={{ maxWidth: 820, margin: "0 auto" }}>

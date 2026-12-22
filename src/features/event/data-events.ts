@@ -9,11 +9,13 @@ function loadEvents(): EventDetails[] {
     .filter((filename) => filename.endsWith(".json"))
     .map((filename) => {
       const content = readFileSync(path.join(directory, filename), "utf8");
-      const event = JSON.parse(content) as Omit<EventDetails, "slug">;
+      const event = JSON.parse(content) as Omit<EventDetails, "id" | "slug">;
+      const slug = filename.replace(/\.json$/, "");
 
       return {
         ...event,
-        slug: filename.replace(/\.json$/, ""),
+        id: slug,
+        slug,
       };
     });
 }
