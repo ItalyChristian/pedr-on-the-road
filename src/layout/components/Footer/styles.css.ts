@@ -20,7 +20,18 @@ export const wrapper = style([
   },
 ]);
 
-export const links = style([flexCenter, { gap: "1rem" }]);
+export const links = style([
+  flexCenter,
+  {
+    gap: "1rem",
+
+    "@media": {
+      [mediaQueries.smartphone]: {
+        flexDirection: "column",
+      },
+    },
+  },
+]);
 
 export const link = style({
   display: "flex",
