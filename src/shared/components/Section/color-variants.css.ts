@@ -9,7 +9,7 @@ export const bgVariants = styleVariants({
     backgroundColor: "white",
   },
   green: {
-    backgroundColor: colors.green,
+    backgroundColor: colors.darkGreen,
   },
 });
 

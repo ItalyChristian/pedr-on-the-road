@@ -46,11 +46,11 @@ export const linkButtonVariants = styleVariants({
     },
   },
   green: {
-    backgroundColor: colors.green,
+    backgroundColor: colors.darkGreen,
     color: "white",
 
     ":hover": {
-      backgroundColor: colors.darkGreen,
+      backgroundColor: colors.green,
       transform: "translateY(-2px)",
     },
   },

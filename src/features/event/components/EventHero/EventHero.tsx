@@ -31,7 +31,7 @@ export function EventHero({ event }: Props) {
               href={`/evento/${event.slug}/inscricao`}
               className={linkButtonGreen}
             >
-              Fazer Inscrição
+              Inscrever-se
             </a>
             <a href="#programacao" className={linkButtonOutlinedGreen}>
               Ver Programação

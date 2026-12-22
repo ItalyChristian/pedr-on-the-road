@@ -101,10 +101,10 @@ export const inscriptionButton = style([
     gap: "8px",
     padding: "12px 20px",
 
-    backgroundColor: colors.green,
+    backgroundColor: colors.darkGreen,
 
     ":hover": {
-      backgroundColor: colors.darkGreen,
+      backgroundColor: colors.green,
       transform: "translateY(-1px)",
     },
   },
