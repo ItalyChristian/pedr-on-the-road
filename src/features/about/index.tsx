@@ -1,6 +1,6 @@
 import { Section } from "@/src/shared/components/Section";
 import Image from "next/image";
-import familia from "./familia.avif";
+import familia from "./familia.webp";
 import * as styles from "./styles.css";
 
 export const About = () => {
@@ -16,7 +16,7 @@ export const About = () => {
             width={900}
             height={600}
             sizes="(max-width: 768px) 100vw, 50vw"
-            style={{ width: "100%", height: "100%", objectFit: "cover" }}
+            className={styles.image}
           />
         </div>
 
@@ -26,7 +26,7 @@ export const About = () => {
           </h3>
 
           <p>
-            Há mais de 15 anos o <strong>Pedron</strong> percorre estradas{' '}
+            Há 27 anos a família <strong>Pedron</strong> percorre estradas{" "}
             <strong>por aí</strong> em busca de novos horizontes. O que começou
             como uma viagem de fim de semana se transformou em um estilo de vida
             — e, mais tarde, em uma missão de conectar pessoas.
