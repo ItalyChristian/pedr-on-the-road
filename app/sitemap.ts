@@ -15,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         `${siteUrl}/images/banner.avif`,
         `${siteUrl}/images/camp1.avif`,
         `${siteUrl}/images/camp2.avif`,
-        `${siteUrl}/images/pedron.avif`,
+        `${siteUrl}/images/pedron.webp`,
       ],
     },
     ...events.map((event) => ({
