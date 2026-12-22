@@ -54,11 +54,16 @@ export const orgLabel = style({
   },
 });
 
-export const orgLogoText = style({
-  fontFamily: typography.title,
-  fontWeight: 800,
-  fontSize: "1.2rem",
-  color: colors.darkGreen,
+export const orgLogo = style({
+  width: 240,
+  maxWidth: "100%",
+  height: "auto",
+  objectFit: "contain",
+  "@media": {
+    [mediaQueries.tablet]: {
+      width: 180,
+    },
+  },
 });
 
 export const orgPartner = style({
