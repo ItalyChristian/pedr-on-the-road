@@ -31,7 +31,7 @@ export const content = style([
 ]);
 
 export const title = style({
-  maxWidth: "800px",
+  maxWidth: "600px",
 
   color: "white",
   fontWeight: 800,

@@ -11,11 +11,11 @@ export const Hero = () => {
     <div id="hero" className={styles.wrapper}>
       <div className={styles.content}>
         <h1 className={styles.title}>
-          Encontros que movem histórias sobre rodas
+          Conectando Pessoas, Caminhos e Histórias
         </h1>
         <p className={styles.description}>
-          Somos a família Pedron — conectamos viajantes de motorhome da região
-          em eventos memoráveis. Venha fazer parte dessa estrada.
+          Somos a família Pedron — conectamos viajantes de motorhome de todo o
+          Brasil em eventos memoráveis. Venha fazer parte dessa estrada.
         </p>
 
         <div className={buttonsContainer}>
