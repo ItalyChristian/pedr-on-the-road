@@ -16,7 +16,6 @@ collections:
     extension: "json"
     format: "json"
     fields:
-      - { label: "ID", name: "id", widget: "string" }
       - { label: "Título", name: "title", widget: "string" }
       - { label: "Descrição curta", name: "shortDescription", widget: "text" }
       - { label: "Selo", name: "badge", widget: "string" }
