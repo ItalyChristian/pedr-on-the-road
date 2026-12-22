@@ -148,3 +148,8 @@ export const image = style({
     },
   },
 });
+
+export const icon = style({
+  color: "white",
+  fill: "white",
+});
