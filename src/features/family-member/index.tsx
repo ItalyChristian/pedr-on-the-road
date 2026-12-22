@@ -15,7 +15,7 @@ export const FamilyMember = () => {
             alt="Aguinaldo Pedron dentro de seu motorhome"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
-            style={{ objectFit: "cover" }}
+            className={styles.image}
           />
         </div>
 
