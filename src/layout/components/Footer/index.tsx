@@ -1,5 +1,5 @@
 import { currentYear } from "@/src/shared/utils/constants";
-import { ImFacebook2, ImInstagram } from "react-icons/im";
+import { FaFacebookF, FaInstagram, FaTiktok, FaYoutube } from "react-icons/fa";
 import * as styles from "./styles.css";
 
 export const Footer = () => {
@@ -12,7 +12,7 @@ export const Footer = () => {
           rel="noopener noreferrer"
           className={styles.link}
         >
-          <ImInstagram className={styles.icon} /> Instagram
+          <FaInstagram className={styles.icon} /> Instagram
         </a>
         <a
           href="https://www.facebook.com/aguinaldo.pedron"
@@ -20,8 +20,26 @@ export const Footer = () => {
           rel="noopener noreferrer"
           className={styles.link}
         >
-          <ImFacebook2 className={styles.icon} />
+          <FaFacebookF className={styles.icon} />
           Facebook
+        </a>
+        <a
+          href="https://www.youtube.com/@pedronporai1402"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={styles.link}
+        >
+          <FaYoutube className={styles.icon} />
+          Youtube
+        </a>
+        <a
+          href="https://www.tiktok.com/@pedronporai"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={styles.link}
+        >
+          <FaTiktok className={styles.icon} />
+          Tiktok
         </a>
       </div>
 
