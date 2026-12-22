@@ -4,6 +4,10 @@ import { EventCard } from "./Card";
 import { grid } from "./styles.css";
 
 export const UpcomingEvents = () => {
+  if (events.length === 0) {
+    return null;
+  }
+
   return (
     <Section.Root id="upcoming-events" backgroundColor="linen">
       <Section.Title text="Próximos Eventos" />
