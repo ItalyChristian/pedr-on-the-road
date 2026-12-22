@@ -37,7 +37,7 @@ export const links = style([
 export const link = style({
   display: "flex",
   alignItems: "center",
-  gap: "0.5rem",
+  gap: "0.2rem",
 
   color: colors.linen,
   textDecoration: "none",
