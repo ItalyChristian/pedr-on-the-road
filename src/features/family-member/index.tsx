@@ -33,7 +33,7 @@ export const FamilyMember = () => {
             sempre com a mesma paixão do primeiro dia.
           </p>
           <p className={styles.descriptionTxt}>
-            Além disso, produz artesanalmente janelas e outros artigos sob
+            Além disso, atua na fabricação industrial de janelas e outros artigos sob
             medida para motorhomes, unindo técnica e cuidado em cada peça.
           </p>
 
