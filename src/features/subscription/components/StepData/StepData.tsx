@@ -56,6 +56,7 @@ export function StepData({
                   className={formStyles.input}
                   placeholder="Ex.: Helena Pedron"
                   maxLength={60}
+                  aria-invalid={!!errors.name}
                 />
               )}
             />
@@ -84,6 +85,7 @@ export function StepData({
                     )}
                     placeholder="(41) 99999-9999"
                     onAccept={(value) => field.onChange(value)}
+                    aria-invalid={!!errors.whatsapp}
                   />
                 )}
               />
