@@ -40,7 +40,7 @@ export const About = () => {
             uma porta para histórias, amizades e lugares que ficam para sempre.
           </p>
           <p>
-            Hoje, somos reconhecidos regionalmente pelos encontros acolhedores e
+            Hoje, somos reconhecidos nacionalmente pelos encontros acolhedores e
             organizados que realizamos ao longo do ano.
           </p>
         </span>
