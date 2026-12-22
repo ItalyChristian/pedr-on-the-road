@@ -15,7 +15,7 @@ export const AlertBox = () => {
       </strong>
       <p>
         No app do seu banco, verifique se o nome do beneficiário é{" "}
-        <strong>Pedron the Road</strong>. <br />
+        <strong>Pedron por aí</strong>. <br />
         Se não for, não confirme o pagamento.
       </p>
     </div>

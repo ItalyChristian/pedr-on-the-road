@@ -102,6 +102,37 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
             />
           </div>
 
+          <div className={formStyles.checkboxField}>
+            <Controller
+              name="pixResponsibility"
+              control={control}
+              render={({ field }) => (
+                <>
+                  <input
+                    type="checkbox"
+                    id="pixResponsibility"
+                    className={formStyles.checkbox}
+                    checked={field.value}
+                    onChange={(e) => field.onChange(e.target.checked)}
+                  />
+                  <label
+                    htmlFor="pixResponsibility"
+                    className={formStyles.checkboxLabel}
+                  >
+                    Confirmo que conferi os dados do beneficiário no app do meu
+                    banco antes de pagar e que sou responsável pelas informações
+                    do comprovante enviado.
+                  </label>
+                </>
+              )}
+            />
+          </div>
+          {errors.pixResponsibility && (
+            <span className={formStyles.error}>
+              {errors.pixResponsibility.message}
+            </span>
+          )}
+
           <div className={buttonsContainer}>
             <Button
               type="button"

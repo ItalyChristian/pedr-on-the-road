@@ -15,6 +15,7 @@ export function useRegistrationForm(eventId: string) {
       whatsapp: "",
       email: "",
       eventId,
+      consent: false,
     },
     mode: "onBlur",
   });

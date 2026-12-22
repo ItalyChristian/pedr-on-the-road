@@ -33,10 +33,6 @@ export const error = style({
   fontSize: ".8rem",
 });
 
-// export const selectTrigger = style({
-//   width: "100%",
-// });
-
 /* ===== Inputs ===== */
 
 export const input = style({
@@ -144,4 +140,29 @@ globalStyle(`${selectTrigger} > span`, {
 globalStyle(`${selectTrigger} svg`, {
   flexShrink: 0,
   color: colors.smokeyGrey,
+});
+
+// checkbox
+export const checkboxField = style({
+  display: "flex",
+  alignItems: "flex-start",
+  gap: 10,
+  marginBottom: 20,
+});
+
+export const checkbox = style({
+  width: 18,
+  height: 18,
+  marginTop: 2,
+  accentColor: colors.terracota,
+  cursor: "pointer",
+  flexShrink: 0,
+});
+
+export const checkboxLabel = style({
+  fontFamily: typography.body,
+  fontSize: ".82rem",
+  color: colors.smokeyGrey,
+  lineHeight: 1.5,
+  cursor: "pointer",
 });

@@ -150,6 +150,36 @@ export function StepData({
                 </span>
               )}
             </div>
+
+            <div className={formStyles.checkboxField}>
+              <Controller
+                name="consent"
+                control={control}
+                render={({ field }) => (
+                  <>
+                    <input
+                      type="checkbox"
+                      id="consent"
+                      className={formStyles.checkbox}
+                      checked={field.value}
+                      onChange={(e) => field.onChange(e.target.checked)}
+                    />
+                    <label
+                      htmlFor="consent"
+                      className={formStyles.checkboxLabel}
+                    >
+                      Autorizo o uso dos meus dados (nome, WhatsApp e e-mail)
+                      para receber comunicações sobre esta inscrição,
+                      confirmação de pagamento e informações sobre o evento. Os
+                      dados não serão compartilhados com terceiros.
+                    </label>
+                  </>
+                )}
+              />
+            </div>
+            {errors.consent && (
+              <span className={formStyles.error}>{errors.consent.message}</span>
+            )}
           </div>
 
           <div className={buttonsContainer}>

@@ -10,10 +10,14 @@ export const registrationSchema = z.object({
     .string()
     .trim()
     .regex(/^\(\d{2}\) \d{5}-\d{4}$/, "WhatsApp inválido"),
+
   email: z.string().email("E-mail inválido").optional().or(z.literal("")),
   eventId: z.string().min(1, "Selecione um evento"),
   peopleAmount: z.enum(["1", "2", "3"], {
     message: "Selecione a quantidade de pessoas",
+  }),
+  consent: z.boolean().refine((v) => v === true, {
+    message: "É necessário autorizar o uso dos dados para continuar",
   }),
 });
 
@@ -31,6 +35,9 @@ export const paymentSchema = z.object({
       "Formato inválido. Envie JPG, PNG ou WebP",
     ),
   observation: z.string().optional(),
+  pixResponsibility: z.boolean().refine((v) => v === true, {
+    message: "É necessário confirmar a conferência dos dados do PIX",
+  }),
 });
 
 export type PaymentFormValues = z.infer<typeof paymentSchema>;
