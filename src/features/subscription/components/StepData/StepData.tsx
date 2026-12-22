@@ -128,6 +128,12 @@ export function StepData({
                     <Select.Trigger
                       className={formStyles.selectTrigger}
                       placeholder="Selecione"
+                      id="peopleAmount"
+                      aria-label="Quantidade de pessoas"
+                      aria-describedby={
+                        errors.peopleAmount ? "peopleAmount-error" : undefined
+                      } // associa o texto de erro,  leitor de tela anuncia "Quantidade de pessoas, inválido, [mensagem de erro]"
+                      aria-invalid={!!errors.peopleAmount}
                     />
                     <Select.Content position="popper" sideOffset={6}>
                       <Select.Item value="1">
