@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s | Pedron por aí",
   },
   description:
-    "Encontros e eventos de motorhome para viajantes do Sul do Brasil.",
+    "Encontros e eventos de motorhome para viajantes de todo Brasil.",
   applicationName: "Pedron por aí",
   alternates: {
     canonical: "/",
@@ -36,10 +36,10 @@ export const metadata: Metadata = {
     siteName: "Pedron por aí",
     title: "Pedron por aí — Eventos de Motorhome",
     description:
-      "Encontros e eventos de motorhome para viajantes do Sul do Brasil.",
+      "Encontros e eventos de motorhome para viajantes de todo Brasil.",
     images: [
       {
-        url: "/images/banner.avif",
+        url: "/images/banner.webp",
         width: 1600,
         height: 1068,
         alt: "Motorhomes reunidos em um encontro da família Pedron",
@@ -50,8 +50,8 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Pedron por aí — Eventos de Motorhome",
     description:
-      "Encontros e eventos de motorhome para viajantes do Sul do Brasil.",
-    images: ["/images/banner.avif"],
+      "Encontros e eventos de motorhome para viajantes de todo Brasil.",
+    images: ["/images/banner.webp"],
   },
 };
 

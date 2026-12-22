@@ -12,10 +12,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 1,
       images: [
-        `${siteUrl}/images/banner.avif`,
-        `${siteUrl}/images/camp1.avif`,
-        `${siteUrl}/images/camp2.avif`,
+        `${siteUrl}/images/banner.webp`,
+        `${siteUrl}/images/camp1.webp`,
+        `${siteUrl}/images/camp2.webp`,
+        `${siteUrl}/images/camp3.webp`,
         `${siteUrl}/images/pedron.webp`,
+        `${siteUrl}/images/pedron-logo.webp`,
       ],
     },
     ...events.map((event) => ({
