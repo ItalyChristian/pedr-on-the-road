@@ -27,7 +27,8 @@ export const links = style([
 
     "@media": {
       [mediaQueries.smartphone]: {
-        flexDirection: "column",
+        display: "grid",
+        gridTemplateColumns: "1fr 1fr",
       },
     },
   },
