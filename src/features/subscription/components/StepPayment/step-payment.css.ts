@@ -1,7 +1,7 @@
 import { mediaQueries } from "@/src/shared/styles/breakpoints";
 import { colors } from "@/src/shared/styles/colors.css";
 import { typography } from "@/src/shared/styles/typography";
-import { style } from "@vanilla-extract/css";
+import { keyframes, style } from "@vanilla-extract/css";
 
 export const card = style({
   padding: 36,
@@ -111,4 +111,34 @@ export const backButton = style({
       order: 2,
     },
   },
+});
+
+const spin = keyframes({
+  "0%": { transform: "rotate(0deg)" },
+  "100%": { transform: "rotate(360deg)" },
+});
+
+export const spinner = style({
+  width: 18,
+  height: 18,
+  border: "2px solid rgba(255,255,255,0.4)",
+  borderTopColor: "#fff",
+  borderRadius: "50%",
+  animation: `${spin} 0.7s linear infinite`,
+  display: "inline-block",
+  flexShrink: 0,
+});
+
+export const spinnerDark = style([
+  spinner,
+  {
+    border: "2px solid rgba(154,52,18,0.25)",
+    borderTopColor: colors.terracota,
+  },
+]);
+
+export const uploadBoxLoading = style({
+  opacity: 0.7,
+  cursor: "wait",
+  pointerEvents: "none",
 });
