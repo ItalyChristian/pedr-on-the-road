@@ -44,7 +44,7 @@ export function EventHero({ event }: Props) {
             src={event.imageUrl}
             alt={event.imageAlt}
             fill
-            priority
+            fetchPriority="high"
             sizes="(max-width: 900px) 100vw, 50vw"
             className={styles.heroImage}
           />

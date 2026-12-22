@@ -66,7 +66,7 @@ export default function RootLayout({
         <link
           rel="preload"
           as="image"
-          href="/images/banner.avif"
+          href="/images/banner.webp"
           fetchPriority="high"
         />
       </head>
