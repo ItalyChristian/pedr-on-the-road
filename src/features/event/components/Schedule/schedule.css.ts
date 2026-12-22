@@ -4,7 +4,7 @@ import { typography } from "@/src/shared/styles/typography";
 import { style } from "@vanilla-extract/css";
 
 export const sectionSchedule = style({
-  padding: "50px 24px",
+  padding: "50px 1.5rem",
   background: "white",
 });
 

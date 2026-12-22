@@ -7,7 +7,7 @@ export const card = style({
 
   background: "white",
   borderRadius: 16,
-  boxShadow: "0 6px 24px rgba(0,0,0,.08)",
+  boxShadow: "0 6px 1.5rem rgba(0,0,0,.08)",
 });
 
 export const cardHeader = style({
@@ -34,13 +34,13 @@ export const title = style({
 });
 
 export const sub = style({
-  color: "#6b6b6b",
+  color: colors.smokeyGrey,
   fontSize: ".95rem",
 });
 
 export const table = style({
   width: "100%",
-  margin: "24px 0",
+  margin: "1.5rem 0",
 
   fontSize: ".9rem",
   borderCollapse: "collapse",
@@ -53,7 +53,7 @@ export const td = style({
 });
 
 export const th = style({
-  color: "#6b6b6b",
+  color: colors.smokeyGrey,
   fontFamily: typography.title,
   fontSize: ".75rem",
   textTransform: "uppercase",
@@ -68,7 +68,7 @@ export const statusPill = style({
   display: "inline-flex",
   alignItems: "center",
   gap: 8,
-  padding: "8px 16px",
+  padding: "8px 1rem",
 
   color: colors.blue,
   fontFamily: typography.title,

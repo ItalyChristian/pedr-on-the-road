@@ -1,4 +1,3 @@
-// src/features/upcoming-events/data.ts
 import fs from "fs";
 import path from "path";
 

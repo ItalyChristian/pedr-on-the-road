@@ -11,7 +11,7 @@ export default function SubscriptionLoading() {
       <header
         style={{
           background: colors.darkGreen,
-          padding: "0 24px",
+          padding: "0 1.5rem",
           height: 74,
         }}
       >
@@ -43,7 +43,7 @@ export default function SubscriptionLoading() {
         style={{
           background: colors.linen,
           minHeight: "100vh",
-          padding: "40px 24px 80px",
+          padding: "40px 1.5rem 80px",
         }}
       >
         <div style={{ maxWidth: 820, margin: "0 auto" }}>
@@ -90,7 +90,7 @@ export default function SubscriptionLoading() {
               background: "#ffffff",
               borderRadius: 16,
               padding: 36,
-              boxShadow: "0 6px 24px rgba(0,0,0,.08)",
+              boxShadow: "0 6px 1.5rem rgba(0,0,0,.08)",
             }}
           >
             <Skeleton width={240} height={28} style={{ marginBottom: 8 }} />

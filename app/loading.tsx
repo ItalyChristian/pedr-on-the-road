@@ -14,7 +14,7 @@ export default function HomeLoading() {
       <section
         style={{
           background: colors.darkGreen,
-          padding: "110px 24px",
+          padding: "110px 1.5rem",
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
@@ -53,7 +53,7 @@ export default function HomeLoading() {
       </section>
 
       {/* Próximos eventos */}
-      <section style={{ padding: "80px 24px" }}>
+      <section style={{ padding: "80px 1.5rem" }}>
         <div style={{ maxWidth: 1100, margin: "0 auto" }}>
           <div style={{ textAlign: "center", marginBottom: 48 }}>
             <Skeleton
@@ -116,7 +116,7 @@ export default function HomeLoading() {
       <section
         style={{
           background: colors.green,
-          padding: "64px 24px",
+          padding: "64px 1.5rem",
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
@@ -142,7 +142,7 @@ export default function HomeLoading() {
       </section>
 
       {/* Sobre */}
-      <section style={{ padding: "80px 24px" }}>
+      <section style={{ padding: "80px 1.5rem" }}>
         <div style={{ maxWidth: 1100, margin: "0 auto" }}>
           <div style={{ textAlign: "center", marginBottom: 48 }}>
             <Skeleton
@@ -178,7 +178,7 @@ export default function HomeLoading() {
       </section>
 
       {/* Galeria */}
-      <section style={{ padding: "80px 24px", background: "#fff" }}>
+      <section style={{ padding: "80px 1.5rem", background: "#fff" }}>
         <div style={{ maxWidth: 1100, margin: "0 auto" }}>
           <div style={{ textAlign: "center", marginBottom: 48 }}>
             <Skeleton

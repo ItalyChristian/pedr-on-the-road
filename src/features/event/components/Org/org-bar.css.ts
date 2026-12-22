@@ -44,7 +44,7 @@ export const orgLabel = style({
   fontWeight: 700,
   textTransform: "uppercase",
   letterSpacing: ".1em",
-  color: "#6b6b6b",
+  color: colors.smokeyGrey,
   textAlign: "right",
   lineHeight: 1.2,
   "@media": {

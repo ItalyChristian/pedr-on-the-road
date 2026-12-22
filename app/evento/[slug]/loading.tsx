@@ -9,7 +9,11 @@ export default function EventLoading() {
 
       {/* Header */}
       <header
-        style={{ background: colors.darkGreen, padding: "0 24px", height: 74 }}
+        style={{
+          background: colors.darkGreen,
+          padding: "0 1.5rem",
+          height: 74,
+        }}
       >
         <div
           style={{
@@ -35,7 +39,7 @@ export default function EventLoading() {
       </header>
 
       {/* Hero editorial */}
-      <section style={{ background: colors.linen, padding: "60px 24px 0" }}>
+      <section style={{ background: colors.linen, padding: "60px 1.5rem 0" }}>
         <div
           style={{
             maxWidth: 1100,
@@ -139,7 +143,7 @@ export default function EventLoading() {
       </section>
 
       {/* Programação */}
-      <section style={{ padding: "80px 24px", background: "#fff" }}>
+      <section style={{ padding: "80px 1.5rem", background: "#fff" }}>
         <div style={{ maxWidth: 900, margin: "0 auto" }}>
           <div style={{ textAlign: "center", marginBottom: 56 }}>
             <Skeleton

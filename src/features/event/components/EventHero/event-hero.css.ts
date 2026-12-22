@@ -5,7 +5,7 @@ import { style } from "@vanilla-extract/css";
 export const heroEditorial = style({
   backgroundColor: colors.linen,
   borderBottom: "1px solid #e6ddcf",
-  padding: "120px 24px 50px",
+  padding: "7.5rem 1.5rem 50px",
 });
 
 export const heroGrid = style({
