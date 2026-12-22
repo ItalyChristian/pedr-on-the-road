@@ -11,11 +11,11 @@ export const FamilyMember = () => {
       <div className={styles.contentWrapper}>
         <div className={styles.imageContainer}>
           <Image
-            src="/images/pedron.avif"
-            alt="Aguinaldo Pedron ao lado de um motorhome"
+            src="/images/pedron.webp"
+            alt="Aguinaldo Pedron dentro de seu motorhome"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
-            style={{ objectFit: "cover" }}
+            className={styles.image}
           />
         </div>
 

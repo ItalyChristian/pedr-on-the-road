@@ -12,7 +12,7 @@ export const wrapper = style({
       color-mix(in srgb, ${colors.darkGreen} 78%, transparent),
       color-mix(in srgb, ${colors.darkGreen} 78%, transparent)
     ),
-    url("/images/banner.avif")
+    url("/images/banner.webp")
   `,
   backgroundPosition: "center",
   backgroundSize: "cover",
@@ -31,7 +31,7 @@ export const content = style([
 ]);
 
 export const title = style({
-  maxWidth: "800px",
+  maxWidth: "600px",
 
   color: "white",
   fontWeight: 800,

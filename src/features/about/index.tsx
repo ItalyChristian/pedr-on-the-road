@@ -1,9 +1,12 @@
 import { Section } from "@/src/shared/components/Section";
+import { currentYear } from "@/src/shared/utils/constants";
 import Image from "next/image";
-import familia from "./familia.avif";
+import familia from "./familia.webp";
 import * as styles from "./styles.css";
 
 export const About = () => {
+  const totalYears = currentYear - 1999;
+
   return (
     <Section.Root id="about" backgroundColor="linen">
       <Section.Title text="Sobre nós" />
@@ -16,7 +19,7 @@ export const About = () => {
             width={900}
             height={600}
             sizes="(max-width: 768px) 100vw, 50vw"
-            style={{ width: "100%", height: "100%", objectFit: "cover" }}
+            className={styles.image}
           />
         </div>
 
@@ -26,10 +29,10 @@ export const About = () => {
           </h3>
 
           <p>
-            Há mais de 15 anos o <strong>Pedron</strong> percorre estradas{' '}
-            <strong>por aí</strong> em busca de novos horizontes. O que começou
-            como uma viagem de fim de semana se transformou em um estilo de vida
-            — e, mais tarde, em uma missão de conectar pessoas.
+            Há {totalYears} anos a família <strong>Pedron</strong> percorre
+            estradas <strong>por aí</strong> em busca de novos horizontes. O que
+            começou como uma viagem de fim de semana se transformou em um estilo
+            de vida — e, mais tarde, em uma missão de conectar pessoas.
           </p>
           <p>
             Cada encontro organizado nasce do carinho por essa comunidade de
@@ -37,7 +40,7 @@ export const About = () => {
             uma porta para histórias, amizades e lugares que ficam para sempre.
           </p>
           <p>
-            Hoje, somos reconhecidos regionalmente pelos encontros acolhedores e
+            Hoje, somos reconhecidos nacionalmente pelos encontros acolhedores e
             organizados que realizamos ao longo do ano.
           </p>
         </span>

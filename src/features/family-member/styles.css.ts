@@ -138,3 +138,13 @@ export const descriptionTxt = style({
     },
   },
 });
+
+export const image = style({
+  objectFit: "cover",
+
+  "@media": {
+    [mediaQueries.tablet]: {
+      objectPosition: "top",
+    },
+  },
+});

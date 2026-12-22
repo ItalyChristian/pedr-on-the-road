@@ -38,3 +38,10 @@ export const imageContainer = style({
   boxShadow: "0 8px 30px rgba(0,0,0,.15)",
   aspectRatio: "4/3",
 });
+
+export const image = style({
+  width: "100%",
+  height: "100%",
+  objectFit: "cover",
+  transform: "scale(1.2)",
+});
