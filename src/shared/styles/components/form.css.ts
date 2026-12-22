@@ -58,7 +58,7 @@ export const inputWrapper = style({
 globalStyle(`${field} .rt-TextFieldRoot`, {
   width: "100%",
   height: 48,
-  border: `1.5px solid ${colors.quillGrey}`,
+  border: `1px solid ${colors.quillGrey}`,
   borderRadius: 10,
   backgroundColor: "#fff",
   boxShadow: "none",
@@ -74,12 +74,12 @@ globalStyle(`${field} .rt-TextFieldInput`, {
 });
 
 globalStyle(`${field} .rt-TextFieldRoot:focus-within`, {
-  borderColor: colors.terracota,
+  borderColor: colors.green,
 });
 
 globalStyle(`${input}:focus`, {
   outline: "none",
-  borderColor: colors.terracota,
+  borderColor: colors.green,
 });
 
 export const uploadBox = style({
