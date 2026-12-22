@@ -1,3 +1,4 @@
+import { currentYear } from "@/src/shared/utils/constants";
 import { ImFacebook2, ImInstagram } from "react-icons/im";
 import * as styles from "./styles.css";
 
@@ -25,7 +26,8 @@ export const Footer = () => {
       </div>
 
       <p className={styles.bottom}>
-        © 2026 Pedron Por Aí Eventos e Experiências · CNPJ: 00.000.000/0001-00
+        © {currentYear} Pedron Por Aí Eventos e Experiências · CNPJ:
+        00.000.000/0001-00
       </p>
     </footer>
   );

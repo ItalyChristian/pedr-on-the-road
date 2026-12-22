@@ -1,9 +1,12 @@
 import { Section } from "@/src/shared/components/Section";
+import { currentYear } from "@/src/shared/utils/constants";
 import Image from "next/image";
 import familia from "./familia.webp";
 import * as styles from "./styles.css";
 
 export const About = () => {
+  const totalYears = currentYear - 1999;
+
   return (
     <Section.Root id="about" backgroundColor="linen">
       <Section.Title text="Sobre nós" />
@@ -26,10 +29,10 @@ export const About = () => {
           </h3>
 
           <p>
-            Há 27 anos a família <strong>Pedron</strong> percorre estradas{" "}
-            <strong>por aí</strong> em busca de novos horizontes. O que começou
-            como uma viagem de fim de semana se transformou em um estilo de vida
-            — e, mais tarde, em uma missão de conectar pessoas.
+            Há {totalYears} anos a família <strong>Pedron</strong> percorre
+            estradas <strong>por aí</strong> em busca de novos horizontes. O que
+            começou como uma viagem de fim de semana se transformou em um estilo
+            de vida — e, mais tarde, em uma missão de conectar pessoas.
           </p>
           <p>
             Cada encontro organizado nasce do carinho por essa comunidade de
