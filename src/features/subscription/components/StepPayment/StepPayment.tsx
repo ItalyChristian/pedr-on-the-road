@@ -11,28 +11,25 @@ import { Button, Flex, TextField, Tooltip } from "@radix-ui/themes";
 import clsx from "clsx";
 import { ImageUp } from "lucide-react";
 import { useMemo, useState } from "react";
-import { Controller } from "react-hook-form";
+import { Controller, useFormContext } from "react-hook-form";
 import { createPixQrSvg } from "../../constants";
 import { AlertBox } from "./AlertBox";
 import * as styles from "./step-payment.css";
-import type { usePaymentForm } from "./usePaymentForm";
 
 interface Props {
-  form: ReturnType<typeof usePaymentForm>;
   onNext: () => void;
   onBack: () => void;
   amount: number;
+  isSubmitting?: boolean;
 }
 
-export function StepPayment({ form, onNext, onBack, amount }: Props) {
+export function StepPayment({ onNext, onBack, amount, isSubmitting }: Props) {
   const {
     control,
     formState: { errors },
-  } = form;
+  } = useFormContext();
 
   const [isUploading, setIsUploading] = useState(false);
-
-  // 1) Gera o payload e o SVG uma vez por valor (useMemo)
   const { payload, svg } = useMemo(() => createPixQrSvg(amount), [amount]);
 
   const [copied, setCopied] = useState(false);
@@ -48,7 +45,7 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
         setTooltipOpen(false);
       }, 2000);
     } catch {
-      // falha silenciosa — mantém o estado atual
+      // falha silenciosa
     }
   };
 
@@ -61,13 +58,11 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
 
       <AlertBox />
 
-      {/* 2) QR Code: o SVG gerado entra aqui */}
       <div className={styles.qrWrapper}>
         <div dangerouslySetInnerHTML={{ __html: svg }} />
         <p className={styles.qrHint}>Escaneie com o app do seu banco</p>
       </div>
 
-      {/* 3) Pix Copia e Cola: o payload entra aqui */}
       <div className={styles.pixBox}>
         <strong>Pix Copia e Cola</strong>
         <code className={styles.pixCode}>{payload}</code>
@@ -91,7 +86,12 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
         </Tooltip>
       </div>
 
-      <form onSubmit={form.handleSubmit(onNext)}>
+      <form
+        onSubmit={(e) => {
+          e.preventDefault();
+          onNext();
+        }}
+      >
         <Flex direction="column" gap="4">
           <div className={formStyles.field}>
             <label className={formStyles.label}>Envie o comprovante *</label>
@@ -188,7 +188,7 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
           </div>
           {errors.pixResponsibility && (
             <span className={formStyles.error}>
-              {errors.pixResponsibility.message}
+              {errors.pixResponsibility.message as string}
             </span>
           )}
 
@@ -205,8 +205,9 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
               type="submit"
               className={clsx(linkButtonTerracota, styles.mainButton)}
               size="4"
+              disabled={isSubmitting}
             >
-              Enviar comprovante e finalizar
+              {isSubmitting ? "Enviando..." : "Enviar comprovante e finalizar"}
             </Button>
           </div>
         </Flex>

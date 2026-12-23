@@ -4,14 +4,16 @@ import type { EventDetails } from "@/src/features/event/types";
 import { colors } from "@/src/shared/styles/colors.css";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { FormProvider } from "react-hook-form";
+import { toast } from "react-toastify";
+import { submitSubscription, uploadReceipt } from "../cloudinary";
 import { formatCurrency } from "../formatCurrency";
-import type { RegistrationFormValues } from "../validations";
+import { useSubscriptionForm } from "../useSubscriptionForm";
+import type { SubscriptionFormValues } from "../validations";
 import { RegistrationStepper } from "./RegistrationStepper/RegistrationStepper";
 import { StepConfirmation } from "./StepConfirmation/StepConfirmation";
 import { StepData } from "./StepData/StepData";
-import { useRegistrationForm } from "./StepData/useRegistrationForm";
 import { StepPayment } from "./StepPayment/StepPayment";
-import { usePaymentForm } from "./StepPayment/usePaymentForm";
 
 interface Props {
   event: EventDetails;
@@ -26,18 +28,31 @@ export const SubscriptionStepper = ({ event }: Props) => {
     valor: "",
   });
 
-  const dataForm = useRegistrationForm(event.slug);
-  const paymentForm = usePaymentForm();
+  const [isSubmitting, setIsSubmitting] = useState(false);
+
+  // UM formulário só para todos os steps
+  const form = useSubscriptionForm(event.slug);
 
   const getSubscriptionPrice = (
-    peopleAmount: RegistrationFormValues["peopleAmount"],
+    peopleAmount: SubscriptionFormValues["peopleAmount"],
   ) => {
     if (peopleAmount === "1") return event.subscriptionPrices.single;
     if (peopleAmount === "2") return event.subscriptionPrices.couple;
     return event.subscriptionPrices.three;
   };
 
-  const handleDataNext = (values: RegistrationFormValues) => {
+  // Step 1: valida apenas os campos do StepData
+  const handleDataNext = async () => {
+    const isValid = await form.trigger([
+      "name",
+      "whatsapp",
+      "email",
+      "peopleAmount",
+      "consent",
+    ]);
+    if (!isValid) return;
+
+    const values = form.getValues();
     const peopleLabel = values.peopleAmount === "2" ? " (casal)" : "";
     const valorLabel = `${formatCurrency(getSubscriptionPrice(values.peopleAmount))}${peopleLabel}`;
 
@@ -49,11 +64,48 @@ export const SubscriptionStepper = ({ event }: Props) => {
     setStep(2);
   };
 
-  const handlePaymentNext = () => {
-    setStep(3);
+  // Step 2: valida os campos do pagamento e envia para Cloudinary + Sheets
+  const handlePaymentNext = async () => {
+    const isValid = await form.trigger([
+      "receipt",
+      "observation",
+      "pixResponsibility",
+    ]);
+    if (!isValid) return;
+
+    const values = form.getValues();
+    const price = getSubscriptionPrice(values.peopleAmount);
+
+    try {
+      setIsSubmitting(true);
+
+      // 1. Upload do comprovante para o Cloudinary
+      const comprovanteUrl = await uploadReceipt(values.receipt);
+
+      // 2. Envio para a planilha via Apps Script
+      await submitSubscription({
+        nome: values.name,
+        whatsapp: values.whatsapp,
+        email: values.email || "",
+        evento: event.title,
+        pessoas: values.peopleAmount,
+        valor: formatCurrency(price),
+        comprovanteUrl,
+        observation: values.observation,
+      });
+
+      toast.success("Inscrição enviada! Aguardando confirmação do pagamento.");
+
+      setStep(3);
+    } catch (err) {
+      console.error(err);
+      toast.error("Erro ao enviar a inscrição. Tente novamente.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
-  const selectedPeopleAmount = dataForm.watch("peopleAmount");
+  const selectedPeopleAmount = form.watch("peopleAmount");
   const amount = selectedPeopleAmount
     ? getSubscriptionPrice(selectedPeopleAmount)
     : 0;
@@ -69,28 +121,28 @@ export const SubscriptionStepper = ({ event }: Props) => {
       <div style={{ maxWidth: 820, margin: "0 auto" }}>
         <RegistrationStepper currentStep={step} />
 
-        {step === 1 && (
-          <StepData
-            form={dataForm}
-            onNext={handleDataNext}
-            eventTitle={event.title}
-            subscriptionPrices={event.subscriptionPrices}
-          />
-        )}
-        {step === 2 && (
-          <StepPayment
-            form={paymentForm}
-            onNext={handlePaymentNext}
-            onBack={() => setStep(1)}
-            amount={amount}
-          />
-        )}
-        {step === 3 && (
-          <StepConfirmation
-            dados={dadosConfirmacao}
-            onBackToSite={() => router.push(`/evento/${event.slug}`)}
-          />
-        )}
+        <FormProvider {...form}>
+          {step === 1 && (
+            <StepData
+              onNext={handleDataNext}
+              eventTitle={event.title}
+              subscriptionPrices={event.subscriptionPrices}
+            />
+          )}
+          {step === 2 && (
+            <StepPayment
+              onNext={handlePaymentNext}
+              onBack={() => setStep(1)}
+              amount={amount}
+            />
+          )}
+          {step === 3 && (
+            <StepConfirmation
+              dados={dadosConfirmacao}
+              onBackToSite={() => router.push(`/evento/${event.slug}`)}
+            />
+          )}
+        </FormProvider>
       </div>
     </main>
   );
