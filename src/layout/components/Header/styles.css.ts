@@ -20,7 +20,7 @@ export const icon = style({
 
 // ===== CONTEÚDO DESKTOP =====
 export const content = style({
-  maxWidth: "1180px",
+  maxWidth: "1280px",
   height: "74px",
 
   display: "flex",
@@ -35,7 +35,7 @@ export const content = style({
       display: "flex",
     },
     "(min-width: 769px) and (max-width: 1420px)": {
-      maxWidth: "800px",
+      maxWidth: "900px",
     },
   },
 });
