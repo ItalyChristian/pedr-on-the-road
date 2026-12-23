@@ -3,7 +3,7 @@
 import * as formStyles from "@/src/shared/styles/components/form.css";
 import {
   buttonsContainer,
-  linkButtonOutlinedGreen,
+  linkButtonOutlinedSky,
   linkButtonTerracota,
 } from "@/src/shared/styles/components/link-button.css";
 import { Button, Flex, TextField } from "@radix-ui/themes";
@@ -169,7 +169,7 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
               type="button"
               size="4"
               onClick={onBack}
-              className={clsx(linkButtonOutlinedGreen, styles.backButton)}
+              className={clsx(linkButtonOutlinedSky, styles.backButton)}
             >
               Voltar
             </Button>

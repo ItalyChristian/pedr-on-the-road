@@ -104,7 +104,7 @@ export const inscriptionButton = style([
     backgroundColor: colors.darkSky,
 
     ":hover": {
-      backgroundColor: colors.green,
+      backgroundColor: colors.sky,
       transform: "translateY(-1px)",
     },
   },

@@ -88,6 +88,6 @@ export const infoBox = style({
   color: "#444",
   fontSize: ".9rem",
   background: colors.linen,
-  borderLeft: `4px solid ${colors.green}`,
+  borderLeft: `4px solid ${colors.sky}`,
   borderRadius: 8,
 });

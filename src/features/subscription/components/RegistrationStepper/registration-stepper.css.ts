@@ -26,7 +26,7 @@ export const stepAtivo = style({
 });
 
 export const stepFeito = style({
-  color: colors.green,
+  color: colors.sky,
 });
 
 export const stepNum = style({
@@ -49,7 +49,7 @@ export const stepNum = style({
       background: colors.terracota,
     },
     [`${stepFeito} &`]: {
-      background: colors.green,
+      background: colors.sky,
     },
   },
 });

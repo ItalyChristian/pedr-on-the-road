@@ -45,12 +45,12 @@ export const linkButtonVariants = styleVariants({
       transform: "translateY(-2px)",
     },
   },
-  green: {
+  sky: {
     backgroundColor: colors.darkSky,
     color: "white",
 
     ":hover": {
-      backgroundColor: colors.green,
+      backgroundColor: colors.sky,
       transform: "translateY(-2px)",
     },
   },
@@ -66,7 +66,7 @@ export const linkButtonVariants = styleVariants({
       transform: "translateY(-2px)",
     },
   },
-  greenOutlined: {
+  skyOutlined: {
     border: `2px solid ${colors.darkSky}`,
     backgroundColor: "transparent",
     color: colors.darkSky,
@@ -84,14 +84,14 @@ export const linkButtonTerracota = style([
   linkButtonVariants.terracota,
 ]);
 
-export const linkButtonGreen = style([linkButton, linkButtonVariants.green]);
+export const linkButtonSky = style([linkButton, linkButtonVariants.sky]);
 
 export const linkButtonOutlinedWhite = style([
   linkButton,
   linkButtonVariants.whiteOutlined,
 ]);
 
-export const linkButtonOutlinedGreen = style([
+export const linkButtonOutlinedSky = style([
   linkButton,
-  linkButtonVariants.greenOutlined,
+  linkButtonVariants.skyOutlined,
 ]);

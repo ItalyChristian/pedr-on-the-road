@@ -24,17 +24,17 @@ export default function HomeLoading() {
         <Skeleton
           width="min(80%, 700px)"
           height={44}
-          style={{ background: colors.green }}
+          style={{ background: colors.sky }}
         />
         <Skeleton
           width="min(60%, 520px)"
           height={20}
-          style={{ background: colors.green }}
+          style={{ background: colors.sky }}
         />
         <Skeleton
           width="min(50%, 420px)"
           height={20}
-          style={{ background: colors.green }}
+          style={{ background: colors.sky }}
         />
         <div style={{ display: "flex", gap: 12, marginTop: 16 }}>
           <Skeleton
@@ -47,7 +47,7 @@ export default function HomeLoading() {
             width={190}
             height={48}
             variant="pill"
-            style={{ background: colors.green }}
+            style={{ background: colors.sky }}
           />
         </div>
       </section>
@@ -115,7 +115,7 @@ export default function HomeLoading() {
       {/* Faixa CTA */}
       <section
         style={{
-          background: colors.green,
+          background: colors.sky,
           padding: "64px 1.5rem",
           display: "flex",
           flexDirection: "column",

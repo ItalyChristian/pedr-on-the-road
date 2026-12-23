@@ -28,12 +28,12 @@ export default function EventLoading() {
           <Skeleton
             width={160}
             height={24}
-            style={{ background: colors.green }}
+            style={{ background: colors.sky }}
           />
           <Skeleton
             width={140}
             height={14}
-            style={{ background: colors.green }}
+            style={{ background: colors.sky }}
           />
         </div>
       </header>

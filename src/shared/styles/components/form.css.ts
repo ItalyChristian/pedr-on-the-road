@@ -74,12 +74,12 @@ globalStyle(`${field} .rt-TextFieldInput`, {
 });
 
 globalStyle(`${field} .rt-TextFieldRoot:focus-within`, {
-  borderColor: colors.green,
+  borderColor: colors.sky,
 });
 
 globalStyle(`${input}:focus`, {
   outline: "none",
-  borderColor: colors.green,
+  borderColor: colors.sky,
 });
 
 export const uploadBox = style({

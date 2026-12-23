@@ -9,7 +9,7 @@ import * as styles from "./styles.css";
 
 export const Subscribe = () => {
   return (
-    <Section.Root id="subscribe" backgroundColor="green">
+    <Section.Root id="subscribe" backgroundColor="sky">
       <Section.Title
         text="Quer ficar por dentro das novidades?"
         txtColor="white"
