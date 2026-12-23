@@ -91,7 +91,7 @@ export const SubscriptionStepper = ({ event }: Props) => {
         pessoas: values.peopleAmount,
         valor: formatCurrency(price),
         comprovanteUrl,
-        observation: values.observation || "",
+        observation: values.observation,
       });
 
       toast.success("Inscrição enviada! Aguardando confirmação do pagamento.");

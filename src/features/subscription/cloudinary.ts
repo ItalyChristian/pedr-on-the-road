@@ -1,8 +1,4 @@
-import {
-  APPS_SCRIPT_URL,
-  CLOUD_NAME,
-  UPLOAD_PRESET,
-} from "@/src/shared/utils/constants";
+import { CLOUD_NAME, UPLOAD_PRESET } from "@/src/shared/utils/constants";
 
 export async function uploadReceipt(file: File): Promise<string> {
   const formData = new FormData();
@@ -29,14 +25,16 @@ export async function submitSubscription(payload: {
   comprovanteUrl: string;
   observation?: string;
 }) {
-  try {
-    await fetch(APPS_SCRIPT_URL, {
-      method: "POST",
-      mode: "no-cors",
-      headers: { "Content-Type": "text/plain;charset=utf-8" },
-      body: JSON.stringify(payload),
-    });
-  } catch (error) {
-    throw error;
+  const res = await fetch("/api/submit", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+
+  if (!res.ok) {
+    const { error } = await res.json().catch(() => ({}));
+    throw new Error(error ?? "Erro ao enviar inscrição");
   }
+
+  return res.json();
 }
