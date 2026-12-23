@@ -80,17 +80,17 @@ export const SubscriptionStepper = ({ event }: Props) => {
       setIsSubmitting(true);
 
       // 1. Upload do comprovante para o Cloudinary
-      const comprovanteUrl = await uploadReceipt(values.receipt);
+      const receiptUrl = await uploadReceipt(values.receipt);
 
       // 2. Envio para a planilha via Apps Script
       await submitSubscription({
-        nome: values.name,
+        name: values.name,
         whatsapp: values.whatsapp,
         email: values.email || "",
-        evento: event.title,
-        pessoas: values.peopleAmount,
-        valor: formatCurrency(price),
-        comprovanteUrl,
+        event: event.title,
+        peopleAmount: values.peopleAmount,
+        price: formatCurrency(price),
+        receiptUrl,
         observation: values.observation,
       });
 
