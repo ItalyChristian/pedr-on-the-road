@@ -3,6 +3,7 @@ import { Theme } from "@radix-ui/themes";
 import "@radix-ui/themes/styles.css";
 import type { Metadata } from "next";
 import { Inter, Montserrat } from "next/font/google";
+import { ToastContainer } from "react-toastify";
 import "../src/shared/styles/globals.css";
 import "./globals.css";
 
@@ -79,6 +80,19 @@ export default function RootLayout({
           radius="large"
         >
           {children}
+
+          <ToastContainer
+            position="bottom-center"
+            autoClose={5000}
+            hideProgressBar={false}
+            newestOnTop={false}
+            closeOnClick={false}
+            rtl={false}
+            pauseOnFocusLoss
+            draggable
+            pauseOnHover
+            theme="light"
+          />
         </Theme>
       </body>
     </html>
