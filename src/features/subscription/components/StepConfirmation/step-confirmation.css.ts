@@ -25,7 +25,7 @@ export const icon = style({
 });
 
 export const title = style({
-  color: colors.darkGreen,
+  color: colors.darkSky,
   fontFamily: typography.title,
   fontWeight: 800,
   fontSize: "1.6rem",
@@ -77,7 +77,7 @@ export const statusPill = style({
   textTransform: "uppercase",
   letterSpacing: ".05em",
 
-  background: "#dbeafe",
+  background: colors.softSky,
   borderRadius: 50,
 });
 
@@ -87,7 +87,7 @@ export const infoBox = style({
 
   color: "#444",
   fontSize: ".9rem",
-  background: colors.linen,
-  borderLeft: `4px solid ${colors.green}`,
+  background: colors.softSky,
+  borderLeft: `4px solid ${colors.sky}`,
   borderRadius: 8,
 });

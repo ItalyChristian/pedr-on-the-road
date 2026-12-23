@@ -24,7 +24,7 @@ export const contentWrapper = style({
 });
 
 export const subheading = style({
-  color: colors.darkGreen,
+  color: colors.darkSky,
   fontWeight: 800,
   fontSize: "1.9rem",
 
@@ -57,7 +57,7 @@ export const imageContainer = style({
 
 export const business = style({
   paddingTop: "1rem",
-  color: colors.darkOrange,
+  color: colors.terracota,
   fontSize: ".9rem",
   fontWeight: 600,
 });
@@ -94,7 +94,7 @@ export const brands = style({
 export const brandTag = style({
   padding: "8px 18px",
 
-  color: colors.darkGreen,
+  color: colors.darkSky,
   fontSize: " .85rem",
   fontWeight: 600,
   fontFamily: typography.title,
@@ -119,7 +119,7 @@ export const cardCta = style({
 });
 
 export const cardCtaTitle = style({
-  color: colors.darkGreen,
+  color: colors.darkSky,
   fontFamily: typography.title,
   fontWeight: 800,
   marginBottom: "8px",
@@ -147,4 +147,9 @@ export const image = style({
       objectPosition: "top",
     },
   },
+});
+
+export const icon = style({
+  color: "white",
+  fill: "white",
 });

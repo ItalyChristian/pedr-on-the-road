@@ -1,6 +1,7 @@
 import { Section } from "@/src/shared/components/Section";
 import { linkButtonTerracota } from "@/src/shared/styles/components/link-button.css";
 import Image from "next/image";
+import { FaWhatsapp } from "react-icons/fa";
 import * as styles from "./styles.css";
 
 export const FamilyMember = () => {
@@ -22,39 +23,45 @@ export const FamilyMember = () => {
         <div className={styles.descriptionContainer}>
           <span>
             <p className={styles.business}>
-              Embaixador de marcas &amp; artesão de janelas para motorhomes
+              Representante de marcas &amp; fabricante de peças e acessórios
+              para motorhomes
             </p>
           </span>
 
           <p className={styles.descriptionTxt}>
-            Com mais de 20 anos de estrada, o Sr. Aguinaldo é referência quando
-            o assunto é personalização e conforto em motorhomes. Como embaixador
-            oficial, representa duas das marcas mais respeitadas do setor —
-            sempre com a mesma paixão do primeiro dia.
+            Com mais de 20 anos de estrada, Aguinaldo é referência quando o
+            assunto é personalização e conforto em motorhomes. Como
+            representante oficial, representa duas das marcas mais respeitadas
+            do setor — sempre com a mesma paixão do primeiro dia.
           </p>
           <p className={styles.descriptionTxt}>
-            Além disso, produz artesanalmente janelas e outros artigos sob
-            medida para motorhomes, unindo técnica e cuidado em cada peça.
+            Além disso, atua na fabricação industrial de janelas, claraboias,
+            portas e suportes sob medida para motorhomes, unindo técnica e
+            cuidado em cada peça.
           </p>
 
           <div className={styles.brands}>
-            <span className={styles.brandTag}>Marca Parceira A</span>
-            <span className={styles.brandTag}>Marca Parceira B</span>
+            <span className={styles.brandTag}>Telamax</span>
+            <span className={styles.brandTag}>Hent</span>
+            <span className={styles.brandTag}>Armacell</span>
+            <span className={styles.brandTag}>Alumifix</span>
           </div>
 
           <div className={styles.cardCta}>
             <p className={styles.cardCtaTitle}>Solicite um orçamento</p>
             <p className={styles.cardCtaText}>
-              Quer uma janela personalizada ou um artigo sob medida para seu
-              motorhome? Fale diretamente com a empresa do Sr. Aguinaldo.
+              Quer personalizar um artigo para seu motorhome? Fale diretamente
+              com o Aguinaldo pelo WhatsApp.
             </p>
             <a
-              href="#"
+              href="https://wa.me/5541996257276"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
               className={linkButtonTerracota}
+              style={{ gap: "0.3rem" }}
             >
-              Visitar site da empresa
+              <FaWhatsapp size={16} className={styles.icon} />
+              Falar no WhatsApp
             </a>
           </div>
         </div>

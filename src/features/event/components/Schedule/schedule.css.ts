@@ -30,7 +30,7 @@ export const eyebrow = style({
 });
 
 export const title = style({
-  color: colors.darkGreen,
+  color: colors.darkSky,
   fontFamily: typography.title,
   fontWeight: 800,
   fontSize: "2.2rem",
@@ -109,7 +109,7 @@ export const dayNumber = style({
   fontFamily: typography.title,
   fontWeight: 800,
   fontSize: "1.8rem",
-  color: colors.darkGreen,
+  color: colors.darkSky,
   lineHeight: 1,
 });
 
@@ -144,7 +144,7 @@ export const dayMarker = style({
 });
 
 export const dayTitle = style({
-  color: colors.darkGreen,
+  color: colors.darkSky,
   fontFamily: typography.title,
   fontWeight: 700,
   fontSize: "1.2rem",
@@ -198,7 +198,7 @@ export const activityAdvice = style({
   padding: 16,
 
   fontSize: ".9rem",
-  color: colors.darkGreen,
+  color: colors.darkSky,
   background: "rgba(193, 102, 63, 0.08)",
   borderLeft: `4px solid  ${colors.smokeyGrey}`,
   borderRadius: 4,

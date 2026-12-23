@@ -5,7 +5,7 @@ import { container, wrapper } from "./styles.css";
 interface SectionRootProps {
   id: string;
   children: React.ReactNode;
-  backgroundColor?: "linen" | "white" | "green";
+  backgroundColor?: "linen" | "white" | "sky";
 }
 
 export const SectionRoot = ({

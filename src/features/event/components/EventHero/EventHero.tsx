@@ -1,6 +1,6 @@
 import {
-  linkButtonGreen,
-  linkButtonOutlinedGreen,
+  linkButtonOutlinedSky,
+  linkButtonSky,
 } from "@/src/shared/styles/components/link-button.css";
 import Image from "next/image";
 import type { EventDetails } from "../../types";
@@ -29,11 +29,11 @@ export function EventHero({ event }: Props) {
           <div className={styles.heroCta}>
             <a
               href={`/evento/${event.slug}/inscricao`}
-              className={linkButtonGreen}
+              className={linkButtonSky}
             >
               Inscrever-se
             </a>
-            <a href="#programacao" className={linkButtonOutlinedGreen}>
+            <a href="#programacao" className={linkButtonOutlinedSky}>
               Ver Programação
             </a>
           </div>

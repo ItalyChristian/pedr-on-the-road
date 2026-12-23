@@ -1,12 +1,12 @@
 import { createGlobalTheme } from "@vanilla-extract/css";
 
 export const colors = createGlobalTheme(":root", {
-  green: "#2596be", // #2596be azul claro // #3D5A4C
-  darkGreen: "#124B60", // 2a3f35
+  sky: "#2596be", // #2596be azul claro // #3D5A4C
+  darkSky: "#124B60", // 2a3f35
+  softSky: "#00b3ee1e",
 
   linen: "#f4efe6", // bege
   terracota: "#9A3412",
-  darkOrange: "#A8542F",
   graffiti: "#2b2b2b",
   smokeyGrey: "#6b6b6b",
 

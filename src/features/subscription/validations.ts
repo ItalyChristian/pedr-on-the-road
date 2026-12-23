@@ -4,7 +4,7 @@ export const registrationSchema = z.object({
   name: z
     .string()
     .trim()
-    .min(3, "Nome deve ter pelo menos 3 caracteres")
+    .min(5, "Nome deve ter pelo menos 5 caracteres")
     .max(60),
   whatsapp: z
     .string()

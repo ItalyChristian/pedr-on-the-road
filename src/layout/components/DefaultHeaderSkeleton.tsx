@@ -5,7 +5,7 @@ export const DefaultHeaderSkeleton = () => {
   return (
     <header
       style={{
-        background: colors.darkGreen,
+        background: colors.darkSky,
         padding: "0 1.5rem",
         height: 74,
       }}
@@ -20,31 +20,19 @@ export const DefaultHeaderSkeleton = () => {
           justifyContent: "space-between",
         }}
       >
-        <Skeleton
-          width={160}
-          height={24}
-          style={{ background: colors.green }}
-        />
+        <Skeleton width={160} height={24} style={{ background: colors.sky }} />
         <div style={{ display: "flex", gap: 24 }}>
-          <Skeleton
-            width={70}
-            height={14}
-            style={{ background: colors.green }}
-          />
+          <Skeleton width={70} height={14} style={{ background: colors.sky }} />
           <Skeleton
             width={110}
             height={14}
-            style={{ background: colors.green }}
+            style={{ background: colors.sky }}
           />
-          <Skeleton
-            width={80}
-            height={14}
-            style={{ background: colors.green }}
-          />
+          <Skeleton width={80} height={14} style={{ background: colors.sky }} />
           <Skeleton
             width={120}
             height={14}
-            style={{ background: colors.green }}
+            style={{ background: colors.sky }}
           />
         </div>
       </div>

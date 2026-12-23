@@ -14,7 +14,7 @@ export const wrapper = style([
 
     color: colors.iron,
     fontSize: "0.9rem",
-    backgroundColor: colors.darkGreen,
+    backgroundColor: colors.darkSky,
 
     textAlign: "center",
   },
@@ -37,7 +37,7 @@ export const links = style([
 export const link = style({
   display: "flex",
   alignItems: "center",
-  gap: "0.5rem",
+  gap: "0.2rem",
 
   color: colors.linen,
   textDecoration: "none",

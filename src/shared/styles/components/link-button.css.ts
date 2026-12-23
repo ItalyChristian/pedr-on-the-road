@@ -41,16 +41,16 @@ export const linkButtonVariants = styleVariants({
     backgroundColor: colors.terracota,
 
     ":hover": {
-      backgroundColor: colors.darkOrange,
+      backgroundColor: "#A8542F",
       transform: "translateY(-2px)",
     },
   },
-  green: {
-    backgroundColor: colors.darkGreen,
+  sky: {
+    backgroundColor: colors.darkSky,
     color: "white",
 
     ":hover": {
-      backgroundColor: colors.green,
+      backgroundColor: colors.sky,
       transform: "translateY(-2px)",
     },
   },
@@ -60,19 +60,20 @@ export const linkButtonVariants = styleVariants({
     backgroundColor: "transparent",
 
     ":hover": {
-      color: colors.darkGreen,
+      color: colors.darkSky,
+      fill: colors.darkSky,
       backgroundColor: "white",
       transform: "translateY(-2px)",
     },
   },
-  greenOutlined: {
-    border: `2px solid ${colors.darkGreen}`,
+  skyOutlined: {
+    border: `2px solid ${colors.darkSky}`,
     backgroundColor: "transparent",
-    color: colors.darkGreen,
+    color: colors.darkSky,
 
     ":hover": {
       color: "white",
-      backgroundColor: colors.darkGreen,
+      backgroundColor: colors.darkSky,
       transform: "translateY(-2px)",
     },
   },
@@ -83,14 +84,14 @@ export const linkButtonTerracota = style([
   linkButtonVariants.terracota,
 ]);
 
-export const linkButtonGreen = style([linkButton, linkButtonVariants.green]);
+export const linkButtonSky = style([linkButton, linkButtonVariants.sky]);
 
 export const linkButtonOutlinedWhite = style([
   linkButton,
   linkButtonVariants.whiteOutlined,
 ]);
 
-export const linkButtonOutlinedGreen = style([
+export const linkButtonOutlinedSky = style([
   linkButton,
-  linkButtonVariants.greenOutlined,
+  linkButtonVariants.skyOutlined,
 ]);

@@ -56,6 +56,7 @@ export function StepData({
                   className={formStyles.input}
                   placeholder="Ex.: Helena Pedron"
                   maxLength={60}
+                  aria-invalid={!!errors.name}
                 />
               )}
             />
@@ -84,6 +85,7 @@ export function StepData({
                     )}
                     placeholder="(41) 99999-9999"
                     onAccept={(value) => field.onChange(value)}
+                    aria-invalid={!!errors.whatsapp}
                   />
                 )}
               />
@@ -128,6 +130,12 @@ export function StepData({
                     <Select.Trigger
                       className={formStyles.selectTrigger}
                       placeholder="Selecione"
+                      id="peopleAmount"
+                      aria-label="Quantidade de pessoas"
+                      aria-describedby={
+                        errors.peopleAmount ? "peopleAmount-error" : undefined
+                      } // associa o texto de erro,  leitor de tela anuncia "Quantidade de pessoas, inválido, [mensagem de erro]"
+                      aria-invalid={!!errors.peopleAmount}
                     />
                     <Select.Content position="popper" sideOffset={6}>
                       <Select.Item value="1">

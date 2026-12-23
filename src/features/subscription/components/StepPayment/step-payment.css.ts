@@ -12,7 +12,7 @@ export const card = style({
 });
 
 export const title = style({
-  color: colors.darkGreen,
+  color: colors.darkSky,
   fontFamily: typography.title,
   fontWeight: 800,
   fontSize: "1.6rem",
@@ -43,22 +43,22 @@ export const qrHint = style({
 export const pixBox = style({
   display: "flex",
   flexDirection: "column",
-  gap: 8,
+  gap: 6,
 
   padding: "16px 18px",
   marginBottom: 20,
 
-  color: "#444",
+  color: colors.graffiti,
   fontSize: ".9rem",
-  background: colors.linen,
-  borderLeft: `4px solid ${colors.terracota}`,
+  background: colors.softSky,
+  borderLeft: `4px solid ${colors.darkSky}`,
   borderRadius: 8,
 });
 
 export const pixCode = style({
   padding: "8px 12px",
 
-  color: colors.terracota,
+  color: colors.darkSky,
   fontSize: ".8rem",
   fontWeight: 700,
   wordBreak: "break-all",
@@ -91,8 +91,8 @@ export const uploadBox = style({
   transition: "border-color .2s, background .2s",
   selectors: {
     "&:hover": {
-      borderColor: colors.terracota,
-      background: "#fdf8f4",
+      borderColor: colors.sky,
+      background: colors.softSky,
     },
   },
 });

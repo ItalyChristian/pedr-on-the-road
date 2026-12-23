@@ -14,9 +14,9 @@ export const AlertBox = () => {
         <IoWarningOutline size={17} /> Antes de pagar, confira:
       </strong>
       <p>
-        No app do seu banco, verifique se o nome do beneficiário é{" "}
-        <strong>Pedron por aí</strong>. <br />
-        Se não for, não confirme o pagamento.
+        • No app do seu banco, verifique se o nome do beneficiário é{" "}
+        <strong>Pedron por aí</strong>. <br />• Se não for, não confirme o
+        pagamento.
       </p>
     </div>
   );

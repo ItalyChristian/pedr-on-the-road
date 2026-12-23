@@ -11,7 +11,7 @@ export const field = style({
 });
 
 export const label = style({
-  color: colors.darkGreen,
+  color: colors.darkSky,
   fontFamily: typography.title,
   fontWeight: 600,
   fontSize: ".85rem",
@@ -58,7 +58,7 @@ export const inputWrapper = style({
 globalStyle(`${field} .rt-TextFieldRoot`, {
   width: "100%",
   height: 48,
-  border: `1.5px solid ${colors.quillGrey}`,
+  border: `1px solid ${colors.quillGrey}`,
   borderRadius: 10,
   backgroundColor: "#fff",
   boxShadow: "none",
@@ -74,12 +74,12 @@ globalStyle(`${field} .rt-TextFieldInput`, {
 });
 
 globalStyle(`${field} .rt-TextFieldRoot:focus-within`, {
-  borderColor: colors.terracota,
+  borderColor: colors.sky,
 });
 
 globalStyle(`${input}:focus`, {
   outline: "none",
-  borderColor: colors.terracota,
+  borderColor: colors.sky,
 });
 
 export const uploadBox = style({
@@ -117,14 +117,15 @@ export const selectTrigger = style({
   justifyContent: "space-between",
   gap: 8,
   transition: "border-color .2s",
+
   selectors: {
     "&:focus": {
       outline: "none",
-      borderColor: colors.terracota,
+      borderColor: colors.sky,
     },
     "&:focus-visible": {
       outline: "none",
-      borderColor: colors.terracota,
+      borderColor: colors.sky,
     },
   },
 });

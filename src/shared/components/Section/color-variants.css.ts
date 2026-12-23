@@ -8,14 +8,14 @@ export const bgVariants = styleVariants({
   white: {
     backgroundColor: "white",
   },
-  green: {
-    backgroundColor: colors.darkGreen,
+  sky: {
+    backgroundColor: colors.darkSky,
   },
 });
 
 export const txtVariants = styleVariants({
-  green: {
-    color: colors.darkGreen,
+  sky: {
+    color: colors.darkSky,
   },
   white: {
     color: "white",

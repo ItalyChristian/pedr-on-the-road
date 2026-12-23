@@ -1,4 +1,4 @@
 export interface SectionTextProps {
   text: string;
-  txtColor?: "white" | "green" | "grey";
+  txtColor?: "white" | "sky" | "grey";
 }

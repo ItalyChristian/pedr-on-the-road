@@ -1,7 +1,7 @@
 "use client";
 
 import { colors } from "@/src/shared/styles/colors.css";
-import { linkButtonGreen } from "@/src/shared/styles/components/link-button.css";
+import { linkButtonSky } from "@/src/shared/styles/components/link-button.css";
 import { Button } from "@radix-ui/themes";
 import { CircleCheckBig, Hourglass } from "lucide-react";
 import * as styles from "./step-confirmation.css";
@@ -59,7 +59,7 @@ export function StepConfirmation({ dados, onBackToSite }: Props) {
 
       <Button
         size="4"
-        className={linkButtonGreen}
+        className={linkButtonSky}
         style={{ width: "100%" }}
         onClick={onBackToSite}
       >

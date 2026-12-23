@@ -5,6 +5,7 @@ globalStyle("*", {
   color: colors.graffiti,
   fontFamily: "var(--font-inter)",
   lineHeight: 1.6,
+  scrollBehavior: "smooth",
 });
 
 globalStyle("body", {
