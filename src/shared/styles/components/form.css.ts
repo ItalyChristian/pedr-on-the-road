@@ -117,14 +117,15 @@ export const selectTrigger = style({
   justifyContent: "space-between",
   gap: 8,
   transition: "border-color .2s",
+
   selectors: {
     "&:focus": {
       outline: "none",
-      borderColor: colors.terracota,
+      borderColor: colors.sky,
     },
     "&:focus-visible": {
       outline: "none",
-      borderColor: colors.terracota,
+      borderColor: colors.sky,
     },
   },
 });
