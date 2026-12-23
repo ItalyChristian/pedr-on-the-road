@@ -23,16 +23,16 @@ export const FamilyMember = () => {
         <div className={styles.descriptionContainer}>
           <span>
             <p className={styles.business}>
-              Embaixador de marcas &amp; fabricante de peças e acessórios para
-              motorhomes
+              Representante de marcas &amp; fabricante de peças e acessórios
+              para motorhomes
             </p>
           </span>
 
           <p className={styles.descriptionTxt}>
             Com mais de 20 anos de estrada, Aguinaldo é referência quando o
-            assunto é personalização e conforto em motorhomes. Como embaixador
-            oficial, representa duas das marcas mais respeitadas do setor —
-            sempre com a mesma paixão do primeiro dia.
+            assunto é personalização e conforto em motorhomes. Como
+            representante oficial, representa duas das marcas mais respeitadas
+            do setor — sempre com a mesma paixão do primeiro dia.
           </p>
           <p className={styles.descriptionTxt}>
             Além disso, atua na fabricação industrial de janelas, claraboias,
@@ -41,8 +41,10 @@ export const FamilyMember = () => {
           </p>
 
           <div className={styles.brands}>
-            <span className={styles.brandTag}>Marca Parceira A</span>
-            <span className={styles.brandTag}>Marca Parceira B</span>
+            <span className={styles.brandTag}>Telamax</span>
+            <span className={styles.brandTag}>Hent</span>
+            <span className={styles.brandTag}>Armacell</span>
+            <span className={styles.brandTag}>Alumifix</span>
           </div>
 
           <div className={styles.cardCta}>
