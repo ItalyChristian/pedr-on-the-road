@@ -41,7 +41,7 @@ export const linkButtonVariants = styleVariants({
     backgroundColor: colors.terracota,
 
     ":hover": {
-      backgroundColor: colors.darkOrange,
+      backgroundColor: "#A8542F",
       transform: "translateY(-2px)",
     },
   },

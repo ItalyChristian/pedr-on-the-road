@@ -57,7 +57,7 @@ export const imageContainer = style({
 
 export const business = style({
   paddingTop: "1rem",
-  color: colors.darkOrange,
+  color: colors.terracota,
   fontSize: ".9rem",
   fontWeight: 600,
 });
