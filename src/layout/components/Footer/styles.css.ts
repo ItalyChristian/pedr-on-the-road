@@ -14,7 +14,7 @@ export const wrapper = style([
 
     color: colors.iron,
     fontSize: "0.9rem",
-    backgroundColor: colors.darkGreen,
+    backgroundColor: colors.darkSky,
 
     textAlign: "center",
   },

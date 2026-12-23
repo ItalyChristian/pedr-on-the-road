@@ -19,7 +19,7 @@ export const grid = style({
 });
 
 export const subheading = style({
-  color: colors.darkGreen,
+  color: colors.darkSky,
   fontWeight: 800,
   fontSize: "1.9rem",
   marginBottom: "1rem",

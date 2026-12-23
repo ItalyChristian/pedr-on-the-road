@@ -10,7 +10,7 @@ export default function SubscriptionLoading() {
       {/* Header */}
       <header
         style={{
-          background: colors.darkGreen,
+          background: colors.darkSky,
           padding: "0 1.5rem",
           height: 74,
         }}

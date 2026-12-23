@@ -46,7 +46,7 @@ export const linkButtonVariants = styleVariants({
     },
   },
   green: {
-    backgroundColor: colors.darkGreen,
+    backgroundColor: colors.darkSky,
     color: "white",
 
     ":hover": {
@@ -60,20 +60,20 @@ export const linkButtonVariants = styleVariants({
     backgroundColor: "transparent",
 
     ":hover": {
-      color: colors.darkGreen,
-      fill: colors.darkGreen,
+      color: colors.darkSky,
+      fill: colors.darkSky,
       backgroundColor: "white",
       transform: "translateY(-2px)",
     },
   },
   greenOutlined: {
-    border: `2px solid ${colors.darkGreen}`,
+    border: `2px solid ${colors.darkSky}`,
     backgroundColor: "transparent",
-    color: colors.darkGreen,
+    color: colors.darkSky,
 
     ":hover": {
       color: "white",
-      backgroundColor: colors.darkGreen,
+      backgroundColor: colors.darkSky,
       transform: "translateY(-2px)",
     },
   },

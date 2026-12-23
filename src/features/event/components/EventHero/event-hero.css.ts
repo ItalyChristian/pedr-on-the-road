@@ -53,7 +53,7 @@ export const eventBadge = style({
 });
 
 export const titulo = style({
-  color: colors.darkGreen,
+  color: colors.darkSky,
   fontFamily: "'Montserrat', sans-serif",
   fontWeight: 900,
   fontSize: "2.8rem",

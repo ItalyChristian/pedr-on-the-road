@@ -33,7 +33,7 @@ export const HeaderMobile = ({ links }: HeaderMobileProps) => {
         popoverTarget="mobile-menu"
         popoverTargetAction="hide"
       >
-        <X className={icon} aria-hidden="true" stroke={colors.darkGreen} />
+        <X className={icon} aria-hidden="true" stroke={colors.darkSky} />
       </button>
 
       <Link

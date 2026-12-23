@@ -79,7 +79,7 @@ export const navMobile = style({
 });
 
 export const navLinkMobile = style({
-  color: colors.darkGreen,
+  color: colors.darkSky,
   fontFamily: typography.title,
   fontWeight: 600,
   fontSize: "1.2rem",
@@ -92,7 +92,7 @@ export const navLinkMobile = style({
 });
 
 export const mobileLogoLink = style({
-  color: colors.darkGreen,
+  color: colors.darkSky,
   fontFamily: typography.title,
   fontWeight: 800,
   fontSize: "1.35rem",

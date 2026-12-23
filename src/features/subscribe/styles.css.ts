@@ -10,7 +10,7 @@ export const icon = style({
 export const hover = style({
   selectors: {
     "&:hover": {
-      color: colors.darkGreen,
+      color: colors.darkSky,
     },
   },
 });
@@ -18,8 +18,8 @@ export const hover = style({
 export const hoverIcon = style({
   selectors: {
     [`${hover}:hover &`]: {
-      color: colors.darkGreen,
-      fill: colors.darkGreen,
+      color: colors.darkSky,
+      fill: colors.darkSky,
     },
   },
 });

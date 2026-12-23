@@ -9,7 +9,7 @@ export const container = style({
   top: 0,
   left: 0,
   zIndex: 100,
-  backgroundColor: colors.darkGreen,
+  backgroundColor: colors.darkSky,
   boxShadow: "0 2px 10px rgba(0,0,0,0.2)",
 });
 

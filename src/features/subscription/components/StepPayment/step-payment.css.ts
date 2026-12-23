@@ -12,7 +12,7 @@ export const card = style({
 });
 
 export const title = style({
-  color: colors.darkGreen,
+  color: colors.darkSky,
   fontFamily: typography.title,
   fontWeight: 800,
   fontSize: "1.6rem",

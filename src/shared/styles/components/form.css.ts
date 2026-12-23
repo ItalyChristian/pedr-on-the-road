@@ -11,7 +11,7 @@ export const field = style({
 });
 
 export const label = style({
-  color: colors.darkGreen,
+  color: colors.darkSky,
   fontFamily: typography.title,
   fontWeight: 600,
   fontSize: ".85rem",

@@ -40,7 +40,7 @@ export const metaIcon = style({
 export const metaTextStrong = style({
   display: "block",
 
-  color: colors.darkGreen,
+  color: colors.darkSky,
   fontFamily: "'Montserrat', sans-serif",
   fontSize: ".9rem",
   textTransform: "uppercase",

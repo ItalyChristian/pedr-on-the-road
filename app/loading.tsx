@@ -13,7 +13,7 @@ export default function HomeLoading() {
       {/* Hero skeleton */}
       <section
         style={{
-          background: colors.darkGreen,
+          background: colors.darkSky,
           padding: "110px 1.5rem",
           display: "flex",
           flexDirection: "column",
@@ -126,12 +126,12 @@ export default function HomeLoading() {
         <Skeleton
           width="min(70%, 480px)"
           height={30}
-          style={{ background: colors.darkGreen }}
+          style={{ background: colors.darkSky }}
         />
         <Skeleton
           width="min(60%, 400px)"
           height={16}
-          style={{ background: colors.darkGreen }}
+          style={{ background: colors.darkSky }}
         />
         <Skeleton
           width={180}

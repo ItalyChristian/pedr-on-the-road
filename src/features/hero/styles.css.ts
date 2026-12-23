@@ -9,8 +9,8 @@ export const wrapper = style({
 
   backgroundImage: `
     linear-gradient(
-      color-mix(in srgb, ${colors.darkGreen} 78%, transparent),
-      color-mix(in srgb, ${colors.darkGreen} 78%, transparent)
+      color-mix(in srgb, ${colors.darkSky} 78%, transparent),
+      color-mix(in srgb, ${colors.darkSky} 78%, transparent)
     ),
     url("/images/banner.webp")
   `,

@@ -66,7 +66,7 @@ export const content = style([
 ]);
 
 export const title = style({
-  color: colors.darkGreen,
+  color: colors.darkSky,
   fontFamily: typography.title,
   fontWeight: 700,
   fontSize: "1.15rem",
@@ -101,7 +101,7 @@ export const inscriptionButton = style([
     gap: "8px",
     padding: "12px 20px",
 
-    backgroundColor: colors.darkGreen,
+    backgroundColor: colors.darkSky,
 
     ":hover": {
       backgroundColor: colors.green,
