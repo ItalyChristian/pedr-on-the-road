@@ -8,37 +8,34 @@ import {
 } from "@/src/shared/styles/components/link-button.css";
 import { Button, Flex, Select, TextField } from "@radix-ui/themes";
 import clsx from "clsx";
-import { Controller } from "react-hook-form";
+import { Controller, useFormContext } from "react-hook-form";
 import { IMaskInput } from "react-imask";
 import { formatCurrency } from "../../formatCurrency";
-import { RegistrationFormValues } from "../../validations";
 import * as styles from "./step-data.css";
-import type { useRegistrationForm } from "./useRegistrationForm";
 
 interface Props {
-  form: ReturnType<typeof useRegistrationForm>;
-  onNext: (values: RegistrationFormValues) => void;
+  onNext: () => void;
   eventTitle: string;
   subscriptionPrices: EventDetails["subscriptionPrices"];
 }
 
-export function StepData({
-  form,
-  onNext,
-  eventTitle,
-  subscriptionPrices,
-}: Props) {
+export function StepData({ onNext, eventTitle, subscriptionPrices }: Props) {
   const {
     control,
     formState: { errors },
-  } = form;
+  } = useFormContext();
 
   return (
     <div className={styles.card}>
       <h1 className={styles.title}>Inscrição no Evento</h1>
       <p className={styles.sub}>Preencha seus dados para reservar sua vaga.</p>
 
-      <form onSubmit={form.handleSubmit(onNext)}>
+      <form
+        onSubmit={(e) => {
+          e.preventDefault();
+          onNext();
+        }}
+      >
         <Flex direction="column" gap="4">
           <div className={formStyles.field}>
             <span className={formStyles.label}>Evento</span>
@@ -61,7 +58,9 @@ export function StepData({
               )}
             />
             {errors.name && (
-              <span className={formStyles.error}>{errors.name.message}</span>
+              <span className={formStyles.error}>
+                {errors.name.message as string}
+              </span>
             )}
           </div>
 
@@ -91,7 +90,7 @@ export function StepData({
               />
               {errors.whatsapp && (
                 <span className={formStyles.error}>
-                  {errors.whatsapp.message}
+                  {errors.whatsapp.message as string}
                 </span>
               )}
             </div>
@@ -134,7 +133,7 @@ export function StepData({
                       aria-label="Quantidade de pessoas"
                       aria-describedby={
                         errors.peopleAmount ? "peopleAmount-error" : undefined
-                      } // associa o texto de erro,  leitor de tela anuncia "Quantidade de pessoas, inválido, [mensagem de erro]"
+                      }
                       aria-invalid={!!errors.peopleAmount}
                     />
                     <Select.Content position="popper" sideOffset={6}>
@@ -154,7 +153,7 @@ export function StepData({
               />
               {errors.peopleAmount && (
                 <span className={formStyles.error}>
-                  {errors.peopleAmount.message}
+                  {errors.peopleAmount.message as string}
                 </span>
               )}
             </div>
@@ -186,7 +185,9 @@ export function StepData({
               />
             </div>
             {errors.consent && (
-              <span className={formStyles.error}>{errors.consent.message}</span>
+              <span className={formStyles.error}>
+                {errors.consent.message as string}
+              </span>
             )}
           </div>
 

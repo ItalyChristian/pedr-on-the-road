@@ -41,3 +41,6 @@ export const paymentSchema = z.object({
 });
 
 export type PaymentFormValues = z.infer<typeof paymentSchema>;
+
+export const subscriptionSchema = registrationSchema.merge(paymentSchema);
+export type SubscriptionFormValues = z.infer<typeof subscriptionSchema>;
