@@ -1,20 +1,20 @@
 "use client";
 
+import { colors } from "@/src/shared/styles/colors.css";
 import * as formStyles from "@/src/shared/styles/components/form.css";
 import {
   buttonsContainer,
   linkButtonOutlinedSky,
   linkButtonTerracota,
 } from "@/src/shared/styles/components/link-button.css";
-import { Button, Flex, TextField } from "@radix-ui/themes";
+import { Button, Flex, TextField, Tooltip } from "@radix-ui/themes";
 import clsx from "clsx";
+import { ImageUp } from "lucide-react";
 import { useMemo, useState } from "react";
 import { Controller } from "react-hook-form";
 import { createPixQrSvg } from "../../constants";
 import { AlertBox } from "./AlertBox";
 import * as styles from "./step-payment.css";
-
-import { ImageUp } from "lucide-react";
 import type { usePaymentForm } from "./usePaymentForm";
 
 interface Props {
@@ -35,6 +35,23 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
   // 1) Gera o payload e o SVG uma vez por valor (useMemo)
   const { payload, svg } = useMemo(() => createPixQrSvg(amount), [amount]);
 
+  const [copied, setCopied] = useState(false);
+  const [tooltipOpen, setTooltipOpen] = useState(false);
+
+  const handleCopy = async () => {
+    try {
+      await navigator.clipboard.writeText(payload);
+      setCopied(true);
+      setTooltipOpen(true);
+      setTimeout(() => {
+        setCopied(false);
+        setTooltipOpen(false);
+      }, 2000);
+    } catch {
+      // falha silenciosa — mantém o estado atual
+    }
+  };
+
   return (
     <div className={styles.card}>
       <h1 className={styles.title}>Pagamento via PIX</h1>
@@ -54,13 +71,24 @@ export function StepPayment({ form, onNext, onBack, amount }: Props) {
       <div className={styles.pixBox}>
         <strong>Pix Copia e Cola</strong>
         <code className={styles.pixCode}>{payload}</code>
-        <Button
-          variant="soft"
-          size="2"
-          onClick={() => navigator.clipboard.writeText(payload)}
+        <Tooltip
+          content={copied ? "Código copiado!" : "Copiar código"}
+          open={tooltipOpen}
+          onOpenChange={setTooltipOpen}
         >
-          Copiar código
-        </Button>
+          <Button
+            style={{
+              background: colors.darkSky,
+              color: "white",
+              cursor: "pointer",
+            }}
+            size="2"
+            onClick={handleCopy}
+            aria-live="polite"
+          >
+            {copied ? "Copiado!" : "Copiar código"}
+          </Button>
+        </Tooltip>
       </div>
 
       <form onSubmit={form.handleSubmit(onNext)}>
