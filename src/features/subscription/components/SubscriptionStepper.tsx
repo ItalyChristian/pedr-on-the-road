@@ -3,7 +3,7 @@
 import type { EventDetails } from "@/src/features/event/types";
 import { colors } from "@/src/shared/styles/colors.css";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { FormProvider } from "react-hook-form";
 import { toast } from "react-toastify";
 import { submitSubscription, uploadReceipt } from "../cloudinary";
@@ -29,6 +29,7 @@ export const SubscriptionStepper = ({ event }: Props) => {
   });
 
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const submissionInProgress = useRef(false);
 
   // UM formulário só para todos os steps
   const form = useSubscriptionForm(event.slug);
@@ -72,13 +73,15 @@ export const SubscriptionStepper = ({ event }: Props) => {
       "pixResponsibility",
     ]);
     if (!isValid) return;
+    if (submissionInProgress.current) return;
+
+    submissionInProgress.current = true;
+    setIsSubmitting(true);
 
     const values = form.getValues();
     const price = getSubscriptionPrice(values.peopleAmount);
 
     try {
-      setIsSubmitting(true);
-
       // 1. Upload do comprovante para o Cloudinary
       const receiptUrl = await uploadReceipt(values.receipt);
 
@@ -101,6 +104,7 @@ export const SubscriptionStepper = ({ event }: Props) => {
       console.error(err);
       toast.error("Erro ao enviar a inscrição. Tente novamente.");
     } finally {
+      submissionInProgress.current = false;
       setIsSubmitting(false);
     }
   };
@@ -134,6 +138,7 @@ export const SubscriptionStepper = ({ event }: Props) => {
               onNext={handlePaymentNext}
               onBack={() => setStep(1)}
               amount={amount}
+              isSubmitting={isSubmitting}
             />
           )}
           {step === 3 && (
