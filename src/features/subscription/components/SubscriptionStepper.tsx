@@ -86,7 +86,7 @@ export const SubscriptionStepper = ({ event }: Props) => {
       await submitSubscription({
         name: values.name,
         whatsapp: values.whatsapp,
-        email: values.email || "",
+        email: values.email,
         event: event.title,
         peopleAmount: values.peopleAmount,
         price: formatCurrency(price),

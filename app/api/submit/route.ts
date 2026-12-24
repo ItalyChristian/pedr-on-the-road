@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 
-export const runtime = "nodejs"; // Apps Script via fetch funciona em nodejs
+export const runtime = "nodejs";
 
 export async function POST(req: NextRequest) {
   const appsScriptUrl = process.env.APPS_SCRIPT_URL;
@@ -20,14 +20,24 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "JSON inválido" }, { status: 400 });
   }
 
-  // Validação mínima do payload (adapte aos campos que você envia)
   if (
     typeof body !== "object" ||
     body === null ||
-    !("nome" in body) ||
+    !("name" in body) ||
+    typeof body.name !== "string" ||
+    !body.name.trim() ||
     !("whatsapp" in body) ||
-    !("evento" in body) ||
-    !("comprovanteUrl" in body)
+    typeof body.whatsapp !== "string" ||
+    !body.whatsapp.trim() ||
+    !("email" in body) ||
+    typeof body.email !== "string" ||
+    !body.email.trim() ||
+    !("event" in body) ||
+    typeof body.event !== "string" ||
+    !body.event.trim() ||
+    !("receiptUrl" in body) ||
+    typeof body.receiptUrl !== "string" ||
+    !body.receiptUrl.trim()
   ) {
     return NextResponse.json(
       { error: "Campos obrigatórios ausentes" },
@@ -35,11 +45,41 @@ export async function POST(req: NextRequest) {
     );
   }
 
+  const peopleAmount =
+    "peopleAmount" in body && typeof body.peopleAmount === "string"
+      ? body.peopleAmount
+      : "";
+  const price =
+    "price" in body && typeof body.price === "string" ? body.price : "";
+  const observation =
+    "observation" in body && typeof body.observation === "string"
+      ? body.observation.trim()
+      : "";
+
+  const payload = {
+    ...body,
+    name: body.name,
+    whatsapp: body.whatsapp,
+    email: body.email.trim(),
+    event: body.event,
+    peopleAmount,
+    price,
+    receiptUrl: body.receiptUrl,
+    observation,
+    // Compatibilidade com versões antigas do Apps Script.
+    nome: body.name,
+    evento: body.event,
+    quantidadePessoas: peopleAmount,
+    valor: price,
+    comprovanteUrl: body.receiptUrl,
+    observacao: observation,
+  };
+
   try {
     const res = await fetch(appsScriptUrl, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(body),
+      body: JSON.stringify(payload),
       // Apps Script às vezes demora; evita timeout curto
       signal: AbortSignal.timeout(15000),
     });

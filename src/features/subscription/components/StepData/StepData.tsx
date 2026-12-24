@@ -95,7 +95,7 @@ export function StepData({ onNext, eventTitle, subscriptionPrices }: Props) {
               )}
             </div>
             <div className={formStyles.field}>
-              <label className={formStyles.label}>E-mail</label>
+              <label className={formStyles.label}>E-mail *</label>
               <Controller
                 name="email"
                 control={control}
@@ -107,9 +107,15 @@ export function StepData({ onNext, eventTitle, subscriptionPrices }: Props) {
                     size="3"
                     radius="large"
                     maxLength={35}
+                    aria-invalid={!!errors.email}
                   />
                 )}
               />
+              {errors.email && (
+                <span className={formStyles.error}>
+                  {errors.email.message as string}
+                </span>
+              )}
             </div>
           </div>
 
