@@ -11,7 +11,11 @@ export const registrationSchema = z.object({
     .trim()
     .regex(/^\(\d{2}\) \d{5}-\d{4}$/, "WhatsApp inválido"),
 
-  email: z.string().email("E-mail inválido").optional().or(z.literal("")),
+  email: z
+    .string()
+    .trim()
+    .min(10, "O e-mail deve ter pelo menos 10 caracteres")
+    .email("E-mail inválido"),
   eventId: z.string().min(1, "Selecione um evento"),
   peopleAmount: z.enum(["1", "2", "3"], {
     message: "Selecione a quantidade de pessoas",

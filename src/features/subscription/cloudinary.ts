@@ -16,13 +16,13 @@ export async function uploadReceipt(file: File): Promise<string> {
 }
 
 export async function submitSubscription(payload: {
-  nome: string;
+  name: string;
   whatsapp: string;
   email: string;
-  evento: string;
-  pessoas: string;
-  valor: string;
-  comprovanteUrl: string;
+  event: string;
+  peopleAmount: string;
+  price: string;
+  receiptUrl: string;
   observation?: string;
 }) {
   const res = await fetch("/api/submit", {
