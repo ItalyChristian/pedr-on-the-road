@@ -84,11 +84,11 @@ export const brands = style({
 
   margin: "20px 0",
 
-  // "@media": {
-  //   "(min-width: 769px) and (max-width: 1024px)": {
-  //     margin: 0,
-  //   },
-  // },
+  "@media": {
+    [mediaQueries.tablet]: {
+      flexWrap: "unset",
+    },
+  },
 });
 
 export const brandTag = style({
@@ -155,4 +155,14 @@ export const image = style({
 export const icon = style({
   color: "white",
   fill: "white",
+});
+
+export const contactButton = style({
+  gap: "0.3rem",
+
+  "@media": {
+    [mediaQueries.tablet]: {
+      width: "100%",
+    },
+  },
 });

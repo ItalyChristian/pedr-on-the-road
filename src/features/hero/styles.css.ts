@@ -40,7 +40,7 @@ export const title = style({
 
   "@media": {
     [mediaQueries.smartphone]: {
-      paddingInline: "0.8rem",
+      paddingInline: "0.7rem",
     },
   },
 });
@@ -54,7 +54,7 @@ export const description = style({
 
   "@media": {
     [mediaQueries.smartphone]: {
-      paddingInline: "0.9rem",
+      paddingInline: "0.7rem",
     },
   },
 });

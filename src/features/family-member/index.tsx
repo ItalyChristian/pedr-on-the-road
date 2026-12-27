@@ -1,5 +1,6 @@
 import { Section } from "@/src/shared/components/Section";
 import { linkButtonTerracota } from "@/src/shared/styles/components/link-button.css";
+import clsx from "clsx";
 import Image from "next/image";
 import { FaWhatsapp } from "react-icons/fa";
 import * as styles from "./styles.css";
@@ -57,8 +58,7 @@ export const FamilyMember = () => {
               href="https://wa.me/5541996257276"
               target="_blank"
               rel="noopener noreferrer"
-              className={linkButtonTerracota}
-              style={{ gap: "0.3rem" }}
+              className={clsx(linkButtonTerracota, styles.contactButton)}
             >
               <FaWhatsapp size={16} className={styles.icon} />
               Falar no WhatsApp
