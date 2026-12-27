@@ -58,7 +58,7 @@ export const imageContainer = style({
 export const business = style({
   paddingTop: "1rem",
   color: colors.terracota,
-  fontSize: ".9rem",
+  fontSize: "1rem",
   fontWeight: 600,
 });
 
@@ -129,9 +129,12 @@ export const cardCtaText = style({
   color: colors.graffiti,
   fontSize: ".92rem",
   marginBottom: "1rem",
+  textAlign: "justify",
 });
 
 export const descriptionTxt = style({
+  textAlign: "justify",
+
   "@media": {
     "(min-width: 769px) and (max-width: 1024px)": {
       maxWidth: "85%",

@@ -40,15 +40,21 @@ export const title = style({
 
   "@media": {
     [mediaQueries.smartphone]: {
-      paddingInline: "0.5rem",
+      paddingInline: "0.8rem",
     },
   },
 });
 
 export const description = style({
-  maxWidth: " 640px",
+  maxWidth: "640px",
 
   color: "white",
   fontSize: "1.12rem",
   opacity: 0.92,
+
+  "@media": {
+    [mediaQueries.smartphone]: {
+      paddingInline: "0.9rem",
+    },
+  },
 });

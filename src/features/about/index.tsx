@@ -28,18 +28,18 @@ export const About = () => {
             Uma família, uma estrada, uma paixão
           </h3>
 
-          <p>
+          <p style={{ textAlign: "justify" }}>
             Há {totalYears} anos a família <strong>Pedron</strong> percorre
             estradas <strong>por aí</strong> em busca de novos horizontes. O que
             começou como uma viagem de fim de semana se transformou em um estilo
             de vida — e, mais tarde, em uma missão de conectar pessoas.
           </p>
-          <p>
+          <p style={{ textAlign: "justify" }}>
             Cada encontro organizado nasce do carinho por essa comunidade de
             viajantes. Acreditamos que um motorhome é mais do que um veículo: é
             uma porta para histórias, amizades e lugares que ficam para sempre.
           </p>
-          <p>
+          <p style={{ textAlign: "justify" }}>
             Hoje, somos reconhecidos nacionalmente pelos encontros acolhedores e
             organizados que realizamos ao longo do ano.
           </p>
