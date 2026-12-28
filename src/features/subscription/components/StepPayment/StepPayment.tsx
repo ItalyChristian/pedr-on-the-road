@@ -106,19 +106,23 @@ export function StepPayment({ onNext, onBack, amount, isSubmitting }: Props) {
                   )}
                 >
                   {isUploading ? (
-                    <div style={{ display: "inline-flex", gap: "0.5rem" }}>
+                    <div className={styles.uploadContent}>
                       <span className={styles.spinnerDark} />
-                      Processando comprovante…
+                      <span className={styles.uploadText}>
+                        Processando comprovante…
+                      </span>
                     </div>
                   ) : (
-                    <div style={{ display: "inline-flex", gap: "0.5rem" }}>
-                      <ImageUp />
-                      <p>
-                        Clique para enviar a imagem do comprovante (JPG ou PNG)
+                    <div className={styles.uploadContent}>
+                      <ImageUp className={styles.inputIcon} />
+                      <p className={styles.uploadText}>
+                        {field.value?.name ??
+                          "Clique para enviar a imagem do comprovante (JPG ou PNG)"}
                       </p>
                     </div>
                   )}
                   <input
+                    className={styles.uploadInput}
                     type="file"
                     accept="image/jpeg,image/png,image/webp"
                     onChange={(e) => {

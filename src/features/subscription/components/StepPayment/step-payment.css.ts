@@ -79,6 +79,7 @@ export const alertBox = style({
 });
 
 export const uploadBox = style({
+  position: "relative",
   padding: 24,
 
   color: colors.smokeyGrey,
@@ -95,6 +96,40 @@ export const uploadBox = style({
       background: colors.softSky,
     },
   },
+  "@media": {
+    [mediaQueries.smartphone]: {
+      padding: "18px 12px",
+    },
+  },
+});
+
+export const uploadContent = style({
+  display: "flex",
+  alignItems: "center",
+  justifyContent: "center",
+  gap: "0.5rem",
+  width: "100%",
+  minWidth: 0,
+});
+
+export const uploadText = style({
+  minWidth: 0,
+  margin: 0,
+  overflowWrap: "anywhere",
+  textAlign: "center",
+});
+
+export const uploadInput = style({
+  position: "absolute",
+  width: 1,
+  height: 1,
+  padding: 0,
+  margin: -1,
+  overflow: "hidden",
+  clip: "rect(0 0 0 0)",
+  clipPath: "inset(50%)",
+  whiteSpace: "nowrap",
+  border: 0,
 });
 
 export const mainButton = style({
@@ -141,4 +176,12 @@ export const uploadBoxLoading = style({
   opacity: 0.7,
   cursor: "wait",
   pointerEvents: "none",
+});
+
+export const inputIcon = style({
+  "@media": {
+    [mediaQueries.smartphone]: {
+      display: "none",
+    },
+  },
 });
