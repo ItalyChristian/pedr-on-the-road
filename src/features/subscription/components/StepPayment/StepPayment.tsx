@@ -211,7 +211,7 @@ export function StepPayment({ onNext, onBack, amount, isSubmitting }: Props) {
               size="4"
               disabled={isSubmitting}
             >
-              {isSubmitting ? "Enviando..." : "Enviar comprovante e finalizar"}
+              {isSubmitting ? "Enviando..." : "Concluir inscrição"}
             </Button>
           </div>
         </Flex>
