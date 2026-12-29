@@ -12,6 +12,8 @@ interface Props {
 }
 
 export function EventHero({ event }: Props) {
+  const isRegistrationOpen = event.card.vacancies === "Inscrições abertas";
+
   return (
     <section className={styles.heroEditorial}>
       <div className={styles.heroGrid}>
@@ -27,12 +29,27 @@ export function EventHero({ event }: Props) {
           />
 
           <div className={styles.heroCta}>
-            <a
-              href={`/evento/${event.slug}/inscricao`}
-              className={linkButtonSky}
-            >
-              Inscrever-se
-            </a>
+            {isRegistrationOpen ? (
+              <a
+                href={`/evento/${event.slug}/inscricao`}
+                className={linkButtonSky}
+              >
+                Inscrever-se
+              </a>
+            ) : (
+              <span
+                className={styles.registrationClosedTooltip}
+                title="Inscrições encerradas"
+              >
+                <button
+                  type="button"
+                  className={styles.registrationClosedButton}
+                  disabled
+                >
+                  Inscrições encerradas
+                </button>
+              </span>
+            )}
             <a href="#programacao" className={linkButtonOutlinedSky}>
               Ver Programação
             </a>

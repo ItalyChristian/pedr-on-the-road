@@ -1,5 +1,6 @@
 import { mediaQueries } from "@/src/shared/styles/breakpoints";
 import { colors } from "@/src/shared/styles/colors.css";
+import { linkButtonSky } from "@/src/shared/styles/components/link-button.css";
 import { style } from "@vanilla-extract/css";
 
 export const heroEditorial = style({
@@ -87,6 +88,27 @@ export const heroCta = style({
     },
   },
 });
+
+export const registrationClosedTooltip = style({
+  display: "inline-flex",
+  cursor: "not-allowed",
+});
+
+export const registrationClosedButton = style([
+  linkButtonSky,
+  {
+    border: "none",
+    backgroundColor: colors.terracota,
+    cursor: "not-allowed",
+    opacity: 0.7,
+    pointerEvents: "none",
+
+    ":hover": {
+      backgroundColor: colors.terracota,
+      transform: "none",
+    },
+  },
+]);
 
 export const heroImageWrapper = style({
   height: "100%",

@@ -2,7 +2,7 @@ import { colors } from "@/src/shared/styles/colors.css";
 import { linkButton } from "@/src/shared/styles/components/link-button.css";
 import { flexColumn } from "@/src/shared/styles/grid-system.css";
 import { typography } from "@/src/shared/styles/typography";
-import { style } from "@vanilla-extract/css";
+import { style, styleVariants } from "@vanilla-extract/css";
 
 export const card = style([
   flexColumn,
@@ -128,5 +128,13 @@ export const vacanciesDot = style({
   display: "inline-block",
 
   borderRadius: "50%",
-  backgroundColor: colors.terracota,
+});
+
+export const vacanciesDotStatus = styleVariants({
+  open: {
+    backgroundColor: colors.accentGreen,
+  },
+  closed: {
+    backgroundColor: colors.terracota,
+  },
 });

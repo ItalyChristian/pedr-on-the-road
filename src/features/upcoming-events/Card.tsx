@@ -13,6 +13,8 @@ export const EventCard = ({
   href,
   vacancies,
 }: EventCardProps) => {
+  const isRegistrationOpen = vacancies === "Inscrições abertas";
+
   return (
     <article className={styles.card}>
       <div className={styles.imageWrapper}>
@@ -39,7 +41,14 @@ export const EventCard = ({
         </Link>
 
         <div className={styles.vacancies}>
-          <span className={styles.vacanciesDot} aria-hidden="true" />
+          <span
+            className={`${styles.vacanciesDot} ${
+              styles.vacanciesDotStatus[
+                isRegistrationOpen ? "open" : "closed"
+              ]
+            }`}
+            aria-hidden="true"
+          />
           {vacancies}
         </div>
       </div>
