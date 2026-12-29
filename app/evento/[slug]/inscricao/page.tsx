@@ -2,7 +2,7 @@ import { getEventBySlug } from "@/src/features/event/data-events";
 import { SubscriptionStepper } from "@/src/features/subscription/components/SubscriptionStepper";
 import { Footer } from "@/src/layout/components/Footer";
 import { Header } from "@/src/layout/components/Header";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 
 interface EventSubscriptionPageProps {
   params: Promise<{ slug: string }>;
@@ -16,6 +16,10 @@ export default async function EventSubscriptionPage({
 
   if (!event) {
     notFound();
+  }
+
+  if (event.card.vacancies !== "Inscrições abertas") {
+    redirect(`/evento/${event.slug}`);
   }
 
   return (
